@@ -1,0 +1,41 @@
+{
+  "name": "blind2-advanced-circuit-chain",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "advanced-circuit",
+    "target_rate": 0.75,
+    "backend": "cpsat",
+    "time_limit": 60
+  },
+  "variants": [],
+  "grid": {
+    "machine": [
+      "assembling-machine-1",
+      "assembling-machine-2",
+      "assembling-machine-3"
+    ]
+  },
+  "rank": "fewest",
+  "asked_by": {
+    "who": "claude-blind2",
+    "date": "2026-11-07",
+    "question": "高级电路链 0.75/s（0.5 包/s 的需求）用哪种组装机：q-chain-advanced-circuit.json 给 AM1 15 台 / AM2 10 台 / AM3 7 台（绿板、铜线上道），各机器 plans() 首个有解的类型能不能在 60 s 盒里解出、单元多大"
+  },
+  "chosen": {
+    "variant": "machine=assembling-machine-2",
+    "blueprint_sha": "c512fd865a0dacd3",
+    "table": "compare/blind2-advanced-circuit-chain.jsonl",
+    "question": "高级电路链 0.75/s（0.5 包/s 的需求）用哪种组装机：q-chain-advanced-circuit.json 给 AM1 15 台 / AM2 10 台 / AM3 7 台（绿板、铜线上道），各机器 plans() 首个有解的类型能不能在 60 s 盒里解出、单元多大",
+    "rank": 1,
+    "key": [
+      10,
+      270,
+      8,
+      35
+    ],
+    "measured_rate": null,
+    "by": "claude-blind2",
+    "date": "2026-11-07",
+    "why": "fewest 第一：AM2 10 台 270 格、50 s；AM3 16 个类型全 time-box（584 s），AM1 18 台 576 格"
+  }
+}

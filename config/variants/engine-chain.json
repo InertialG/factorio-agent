@@ -1,0 +1,99 @@
+{
+  "name": "engine-chain",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "engine-unit",
+    "target_rate": 0.5,
+    "backend": "cpsat",
+    "time_limit": 60
+  },
+  "variants": [
+    {
+      "name": "am1-split2-reach",
+      "params": {
+        "members": [
+          "1:1:5 x2 reach"
+        ]
+      },
+      "note": "事实：AM1 下 1:1:5 x2 = 14 台、产率恰 0.5、每周期 7 台（与已解过的绿瓶 1:1:1:6 x1 的 9 台同量级）；reach 级首解最快（9-portfolio）。lane 型爪臂下界 2，reach 级含长臂爪"
+    },
+    {
+      "name": "am1-single-reach",
+      "params": {
+        "members": [
+          "1:1:10 x1 reach"
+        ]
+      },
+      "note": "事实：机器最少（12 台）且产率恰 0.5；但 12 台单周期是绿瓶 1/s 在 600 s 盒里无解的规模，作为风险成员看它在 60 s 盒里出不出解"
+    },
+    {
+      "name": "am1-direct5-reach",
+      "params": {
+        "members": [
+          "1:1:2 x5 direct reach"
+        ]
+      },
+      "note": "事实：直插型爪臂下界 1、每周期 4 台、产率恰 0.5，模型最小；代价 20 台。作为首解快的保底"
+    },
+    {
+      "name": "am2-single-reach",
+      "params": {
+        "machine": "assembling-machine-2",
+        "members": [
+          "1:1:7 x1 reach"
+        ]
+      },
+      "note": "AM2 的事实文件（engine-unit-0.5-am2.json）：1:1:7 x1 = 9 台、0.525/s，单周期 9 台与绿瓶 0.5 的 1:1:1:6 x1 同规模。机器种类是任务层选择，放进表里比"
+    },
+    {
+      "name": "am2-direct2-reach",
+      "params": {
+        "machine": "assembling-machine-2",
+        "members": [
+          "1:1:4 x2 direct reach"
+        ]
+      },
+      "note": "AM2 事实：1:1:4 x2 direct = 12 台、0.6/s、爪臂下界 1，直插型的保底"
+    },
+    {
+      "name": "am1-open-fewest",
+      "params": {
+        "type_rank": "fewest"
+      },
+      "note": "放开成员（AM1）：16 个类型 × 3 级，按单元机器数取优，对照上面的限制"
+    },
+    {
+      "name": "am2-open-fewest",
+      "params": {
+        "machine": "assembling-machine-2",
+        "type_rank": "fewest"
+      },
+      "note": "放开成员（AM2）：16 个类型 × 3 级"
+    }
+  ],
+  "grid": {},
+  "rank": "fewest",
+  "asked_by": {
+    "who": "claude-opus-5.5 (phase9/blind-engine)",
+    "date": "2026-11-05",
+    "question": "engine-unit 0.5/s 盲测：只读 fgen ask chain 的事实（AM1 与 AM2 各一份），限制成员（拆分、单周期、直插保底）对放开成员，首解墙钟与单元键谁好；belt_inputs 不写（事实里钢板、铁板已是带输入，齿轮与管道两种中间物都能在周期里造）"
+  },
+  "library_rerank": true,
+  "chosen": {
+    "variant": "am2-single-reach",
+    "blueprint_sha": "a0e7cab061a00ec3",
+    "table": "compare/engine-chain.jsonl",
+    "question": "engine-unit 0.5/s 盲测：只读 fgen ask chain 的事实（AM1 与 AM2 各一份），限制成员（拆分、单周期、直插保底）对放开成员，首解墙钟与单元键谁好；belt_inputs 不写（事实里钢板、铁板已是带输入，齿轮与管道两种中间物都能在周期里造）",
+    "rank": 1,
+    "key": [
+      9,
+      216,
+      8,
+      26
+    ],
+    "measured_rate": 0.5,
+    "by": "claude-opus-5.5 (blind)",
+    "date": "2026-11-05",
+    "why": "fewest 第 1：9 台 / 216 格（AM1 最好的 1:1:5 x2 是 14 台 / 336 格），放开的 AM2 成员给同一个蓝图；实测 0.5/s"
+  }
+}

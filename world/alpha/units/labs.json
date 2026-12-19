@@ -1,0 +1,177 @@
+{
+ "deployed": "2026-11-08T14:40:41Z",
+ "family": "lab-bank",
+ "meta": {
+  "blueprint_sha": "26aa5f8ca0701098",
+  "params": {
+   "amount": 1,
+   "belt": "transport-belt",
+   "inserter": "inserter",
+   "lab": "lab",
+   "min_labs": 1,
+   "pack": "automation-science-pack",
+   "pole": "small-electric-pole",
+   "rate": 0.5,
+   "unit_time_s": 5.0
+  },
+  "ports": [
+   {
+    "direction": 12,
+    "kind": "item",
+    "lane": "both",
+    "link": "science.automation-science-pack",
+    "material": "automation-science-pack",
+    "min_rate": 0.5,
+    "port": "labs#0",
+    "rate": 0.6000000000000001,
+    "role": "input",
+    "tile": [
+     30,
+     34
+    ]
+   }
+  ],
+  "product": "automation-science-pack",
+  "rate": 0.5
+ },
+ "name": "labs",
+ "placements": [
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    30.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    29.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    28.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    27.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    26.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    25.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    24.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    23.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    22.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "lab",
+   "position": [
+    29.5,
+    31.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "inserter",
+   "position": [
+    29.5,
+    33.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "lab",
+   "position": [
+    26.5,
+    31.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "inserter",
+   "position": [
+    26.5,
+    33.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "lab",
+   "position": [
+    23.5,
+    31.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "inserter",
+   "position": [
+    23.5,
+    33.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "small-electric-pole",
+   "position": [
+    27.5,
+    33.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "small-electric-pole",
+   "position": [
+    22.5,
+    33.5
+   ]
+  }
+ ],
+ "tick": null
+}

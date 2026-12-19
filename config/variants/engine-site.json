@@ -1,0 +1,71 @@
+{
+  "name": "engine-site",
+  "family": "site",
+  "base": {
+    "terrain": "config/terrain/ore-map-r300.json.gz",
+    "product": "engine-unit",
+    "rate": 0.5,
+    "resources": [
+      "iron-ore"
+    ]
+  },
+  "variants": [],
+  "grid": {
+    "decisions": [
+      {
+        "name": "default",
+        "value": null
+      },
+      {
+        "name": "opus-engine",
+        "value": "config/decisions/opus-engine.json"
+      }
+    ],
+    "chains": [
+      {
+        "name": "am2-single-reach",
+        "value": {
+          "engine-unit": {
+            "machine": "assembling-machine-2",
+            "members": [
+              "1:1:7 x1 reach"
+            ]
+          }
+        }
+      },
+      {
+        "name": "am1-split2-reach",
+        "value": {
+          "engine-unit": {
+            "members": [
+              "1:1:5 x2 reach"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "rank": "compact",
+  "asked_by": {
+    "who": "claude-opus-5.5 (phase9/blind-engine)",
+    "date": "2026-11-05",
+    "question": "发动机站 0.5/s：默认答案（最近的铁矿）与 opus-engine（大而干净的铁矿）× engine-chain 表的两行（am2-single-reach a0e7cab061a00ec3 选中行；am1-split2-reach b258c0918ea73fa3 AM1 的最好行）并排；只开铁矿（配方树里没有铜，decide.ore_demand = iron-ore 4.5/s）；钢板由站点家族的冶炼列（炉子的第二道配方）供"
+  },
+  "chosen": {
+    "variant": "chains=am2-single-reach;decisions=opus-engine",
+    "blueprint_sha": "8230825615c5e0c5",
+    "table": "compare/engine-site.jsonl",
+    "question": "发动机站 0.5/s：默认答案（最近的铁矿）与 opus-engine（大而干净的铁矿）× engine-chain 表的两行（am2-single-reach a0e7cab061a00ec3 选中行；am1-split2-reach b258c0918ea73fa3 AM1 的最好行）并排；只开铁矿（配方树里没有铜，decide.ore_demand = iron-ore 4.5/s）；钢板由站点家族的冶炼列（炉子的第二道配方）供",
+    "rank": 1,
+    "key": [
+      1560,
+      43,
+      72,
+      Infinity
+    ],
+    "measured_rate": 0.525,
+    "by": "claude-opus-5.5 (blind)",
+    "date": "2026-11-05",
+    "why": "compact 第 1：1560 格（默认矿区 4020 格），实测 0.525/s；链参数指向 engine-chain 的 am2-single-reach a0e7cab061a00ec3"
+  }
+}

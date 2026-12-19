@@ -1,0 +1,71 @@
+{
+  "name": "blind-red-chain",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "automation-science-pack",
+    "target_rate": 1.0,
+    "backend": "cpsat",
+    "time_limit": 60
+  },
+  "variants": [
+    {
+      "name": "am1-plans",
+      "params": {},
+      "note": "default: AM1, types in plans() order (question file: 1:10 x1 lanes first, 11 machines, rate exactly 1.0)"
+    },
+    {
+      "name": "am1-fewest",
+      "params": {
+        "type_rank": "fewest"
+      },
+      "note": "AM1, every type solved, unit-level fewest"
+    },
+    {
+      "name": "am2-plans",
+      "params": {
+        "machine": "assembling-machine-2"
+      },
+      "note": "AM2: question file's fewest type is 1:7 x1 lanes, 8 machines, rate 1.05 (5% headroom over the target)"
+    },
+    {
+      "name": "am2-fewest",
+      "params": {
+        "machine": "assembling-machine-2",
+        "type_rank": "fewest"
+      },
+      "note": "AM2, unit-level fewest"
+    },
+    {
+      "name": "am1-r1.1-fewest",
+      "params": {
+        "target_rate": 1.1,
+        "type_rank": "fewest"
+      },
+      "note": "AM1 with 10% headroom: an exactly sized chain may measure just under the target"
+    }
+  ],
+  "grid": {},
+  "rank": "fewest",
+  "asked_by": {
+    "who": "Fable 5.1 (phase10/blind 10F)",
+    "date": "2026-11-06",
+    "question": "红瓶 1/s 整站的直插链用哪组参数（机器、类型排序、是否留余量）：按单元 fewest 比，问题文件 docs/experiments/10-blind/red-chain-q.json"
+  },
+  "chosen": {
+    "variant": "am2-plans",
+    "blueprint_sha": "44e45af2285f4caf",
+    "table": "compare/blind-red-chain.jsonl",
+    "question": "红瓶 1/s 整站的直插链用哪组参数（机器、类型排序、是否留余量）：按单元 fewest 比，问题文件 docs/experiments/10-blind/red-chain-q.json",
+    "rank": 1,
+    "key": [
+      8,
+      200,
+      8,
+      24
+    ],
+    "measured_rate": null,
+    "by": "Fable 5.1 (phase10/blind 10F)",
+    "date": "2026-11-06",
+    "why": "fewest-rank winner: 8 machines (vs 11 AM1), 200 tiles (vs 390), and 1.05/s predicted gives 5% headroom over the 1/s target; am2-fewest is the same unit"
+  }
+}

@@ -1,0 +1,5 @@
+{"stacks": 11824, "no_width": 11587, "bound_seconds": 1.0, "solves": 4, "unknown": 0, "seconds": 9.3, "best_area": null, "best": null}
+{"stack": "0IMI2IMIM", "width": 23, "height": 15, "bound": 23, "status": "INFEASIBLE", "seconds": 0.44}
+{"stack": "0IMI2IM", "width": 31, "height": 11, "bound": 29, "status": "INFEASIBLE", "seconds": 0.51}
+{"stack": "0IMI2IMI1", "width": 26, "height": 13, "bound": 24, "status": "INFEASIBLE", "seconds": 0.64}
+{"stack": "MI2IM", "width": 38, "height": 9, "bound": 29, "status": "INFEASIBLE", "seconds": 8.29}

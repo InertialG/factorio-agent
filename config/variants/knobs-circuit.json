@@ -1,0 +1,137 @@
+{
+  "name": "knobs-circuit",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "electronic-circuit",
+    "target_rate": 2.0,
+    "backend": "cpsat",
+    "time_limit": 60
+  },
+  "variants": [
+    {
+      "name": "c0-free/compact",
+      "params": {},
+      "note": "无约束；默认目标：周期预设 compact，类型按 plans() 序（任务 A 的行为）"
+    },
+    {
+      "name": "c0-free/cheap",
+      "params": {
+        "preset": "cheap"
+      },
+      "note": "无约束；周期预设 cheap（成本先）"
+    },
+    {
+      "name": "c0-free/fewest",
+      "params": {
+        "type_rank": "fewest"
+      },
+      "note": "无约束；单元预设 fewest：每个类型都跑，按单元的机器数、面积…取最小"
+    },
+    {
+      "name": "c1-area/compact",
+      "params": {
+        "max_area": 120
+      },
+      "note": "面积预算 120：palette 表 circuit-r2-compact（随时可用 60 s）的 19x7 = 133 放不下，circuit-r2-compact-prove 的证明最小 9x11 = 99 放得下；默认目标：周期预设 compact，类型按 plans() 序（任务 A 的行为）"
+    },
+    {
+      "name": "c1-area/cheap",
+      "params": {
+        "max_area": 120,
+        "preset": "cheap"
+      },
+      "note": "面积预算 120：palette 表 circuit-r2-compact（随时可用 60 s）的 19x7 = 133 放不下，circuit-r2-compact-prove 的证明最小 9x11 = 99 放得下；周期预设 cheap（成本先）"
+    },
+    {
+      "name": "c1-area/fewest",
+      "params": {
+        "max_area": 120,
+        "type_rank": "fewest"
+      },
+      "note": "面积预算 120：palette 表 circuit-r2-compact（随时可用 60 s）的 19x7 = 133 放不下，circuit-r2-compact-prove 的证明最小 9x11 = 99 放得下；单元预设 fewest：每个类型都跑，按单元的机器数、面积…取最小"
+    },
+    {
+      "name": "c2-area+machines/compact",
+      "params": {
+        "max_area": 120,
+        "max_machines": 5
+      },
+      "note": "再加机器数上限 5：只剩 3:2 x1 的两种（2:1 x2 是 6 台）；默认目标：周期预设 compact，类型按 plans() 序（任务 A 的行为）"
+    },
+    {
+      "name": "c2-area+machines/cheap",
+      "params": {
+        "max_area": 120,
+        "max_machines": 5,
+        "preset": "cheap"
+      },
+      "note": "再加机器数上限 5：只剩 3:2 x1 的两种（2:1 x2 是 6 台）；周期预设 cheap（成本先）"
+    },
+    {
+      "name": "c2-area+machines/fewest",
+      "params": {
+        "max_area": 120,
+        "max_machines": 5,
+        "type_rank": "fewest"
+      },
+      "note": "再加机器数上限 5：只剩 3:2 x1 的两种（2:1 x2 是 6 台）；单元预设 fewest：每个类型都跑，按单元的机器数、面积…取最小"
+    },
+    {
+      "name": "c3-area+machines+allowed/compact",
+      "params": {
+        "max_area": 120,
+        "max_machines": 5,
+        "allowed_entities": [
+          "inserter",
+          "long-handed-inserter",
+          "fast-inserter",
+          "small-electric-pole",
+          "transport-belt",
+          "underground-belt"
+        ]
+      },
+      "note": "再加组件清单（早期：三种爪、小杆、黄带、黄地下带）：证明最小 99 用的 substation、红带不在清单里；默认目标：周期预设 compact，类型按 plans() 序（任务 A 的行为）"
+    },
+    {
+      "name": "c3-area+machines+allowed/cheap",
+      "params": {
+        "max_area": 120,
+        "max_machines": 5,
+        "allowed_entities": [
+          "inserter",
+          "long-handed-inserter",
+          "fast-inserter",
+          "small-electric-pole",
+          "transport-belt",
+          "underground-belt"
+        ],
+        "preset": "cheap"
+      },
+      "note": "再加组件清单（早期：三种爪、小杆、黄带、黄地下带）：证明最小 99 用的 substation、红带不在清单里；周期预设 cheap（成本先）"
+    },
+    {
+      "name": "c3-area+machines+allowed/fewest",
+      "params": {
+        "max_area": 120,
+        "max_machines": 5,
+        "allowed_entities": [
+          "inserter",
+          "long-handed-inserter",
+          "fast-inserter",
+          "small-electric-pole",
+          "transport-belt",
+          "underground-belt"
+        ],
+        "type_rank": "fewest"
+      },
+      "note": "再加组件清单（早期：三种爪、小杆、黄带、黄地下带）：证明最小 99 用的 substation、红带不在清单里；单元预设 fewest：每个类型都跑，按单元的机器数、面积…取最小"
+    }
+  ],
+  "rank": "fewest",
+  "library_rerank": true,
+  "asked_by": {
+    "who": "claude-fable (phase9/knobs)",
+    "date": "2026-11-05",
+    "question": "电路 2/s：约束逐步收紧（无 → 面积 → 机器数 → 组件）× 目标（compact / cheap / fewest），求解能力（首解、键、可行性、失败种类）怎么变"
+  }
+}

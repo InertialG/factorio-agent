@@ -1,0 +1,79 @@
+{
+  "name": "blind-blue-site",
+  "family": "site",
+  "base": {
+    "terrain": "config/terrain/blind-blue-r600.json.gz",
+    "product": "chemical-science-pack",
+    "rate": 0.5,
+    "resources": [
+      "iron-ore",
+      "copper-ore",
+      "coal",
+      "crude-oil"
+    ],
+    "power": "steam",
+    "water": "pump",
+    "decisions": "config/decisions/blind-blue.json",
+    "chains": {
+      "chemical-science-pack": {
+        "machine": "assembling-machine-3",
+        "belt_inputs": [
+          "engine-unit",
+          "advanced-circuit"
+        ]
+      },
+      "advanced-circuit": {
+        "machine": "assembling-machine-2"
+      },
+      "engine-unit": {
+        "machine": "assembling-machine-3"
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "r0.5@default",
+      "params": {
+        "decisions": null
+      },
+      "note": "default answer (nearest patches): the question says the default iron patch gives only 4.5/s of the 6/s demand and the oil is 658-740 tiles from it; expected to fail, run as the control"
+    },
+    {
+      "name": "r0.5@blind-blue",
+      "params": {},
+      "note": "the answer file, the chain machines from the chain tables"
+    },
+    {
+      "name": "r0.55@blind-blue",
+      "params": {
+        "rate": 0.55
+      },
+      "note": "10% headroom: the engine chain chosen (AM3 1:1:4 x1) is sized to exactly 0.5 packs/s"
+    }
+  ],
+  "grid": {},
+  "rank": "rate",
+  "asked_by": {
+    "who": "Fable 5.1 (phase10/blind 10F)",
+    "date": "2026-11-06",
+    "question": "蓝瓶 0.5/s 整站（10F 第二轮）：只剩成品汇一个夹具（蒸汽电厂、煤矿、海水泵、抽油机 + 炼油厂）。链参数指向表行：化学包 blind-blue-chain am3-plans 1e86f055717a468f（belt_inputs 引擎 + 高级电路），高级电路 blind-advanced-circuit-chain am2-plans c512fd865a0dacd3，引擎 blind-engine-chain am3-plans e1280b507bcacfdf；答案 默认 vs blind-blue（油田旁的一组矿，管道权重 4）；0.55/s 成员留余量。rank rate，决赛 --measure 1"
+  },
+  "chosen": {
+    "variant": "r0.55@blind-blue",
+    "blueprint_sha": "111b2b19ce1b989e",
+    "table": "compare/blind-blue-site.jsonl",
+    "question": "蓝瓶 0.5/s 整站（10F 第二轮）：只剩成品汇一个夹具（蒸汽电厂、煤矿、海水泵、抽油机 + 炼油厂）。链参数指向表行：化学包 blind-blue-chain am3-plans 1e86f055717a468f（belt_inputs 引擎 + 高级电路），高级电路 blind-advanced-circuit-chain am2-plans c512fd865a0dacd3，引擎 blind-engine-chain am3-plans e1280b507bcacfdf；答案 默认 vs blind-blue（油田旁的一组矿，管道权重 4）；0.55/s 成员留余量。rank rate，决赛 --measure 1",
+    "rank": 1,
+    "key": [
+      -0.5625,
+      77,
+      118560,
+      233,
+      194
+    ],
+    "measured_rate": 0.5888888888888889,
+    "by": "Fable 5.1 (phase10/blind 10F)",
+    "date": "2026-11-06",
+    "why": "the only feasible member; measured 0.589/s (+1.0% vs the 0.583 runtime prediction, >= 0.5 target), sink the only fixture (1 container + 1 loader; 11 boilers / 22 engines, coal mined, 2 offshore pumps, pumpjacks + refineries), low_power samples all 0"
+  }
+}

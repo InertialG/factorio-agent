@@ -1,0 +1,1 @@
+{"task": "tasks/smelting/2", "machine": "stone-furnace", "recipe": null, "rate": 7.5, "auto": {"items": {"A": "iron-ore", "C": "coal"}, "product": "P"}}

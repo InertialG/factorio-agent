@@ -1,0 +1,4 @@
+{"file": "28-unit-density.m2d.txt", "P": 5, "H": 7, "status": "OPTIMAL", "furnaces": 3, "verdict": "not built", "why": "no room outside the box for the feed of (-2, 4)"}
+{"file": "28-unit-density.m2d.txt", "P": 6, "H": 4, "status": "OPTIMAL", "furnaces": 2, "verdict": "holds", "worst": 0.997, "shares": {"3,0": 0.997, "5,2": 1.0}, "runs": [{"K": 3, "rate": 1.558333, "area": 108}]}
+{"file": "28-unit-density.m2d.txt", "P": 8, "H": 5, "status": "OPTIMAL", "furnaces": 4, "verdict": "holds", "worst": 0.993, "shares": {"0,3": 1.0, "3,0": 0.997, "5,0": 0.993, "6,3": 0.997}, "runs": [{"K": 3, "rate": 3.435, "area": 160}]}
+{"file": "fur-5x7-pureout.txt", "P": 5, "H": 7, "status": "OPTIMAL", "furnaces": 3, "verdict": "holds", "worst": 0.997, "shares": {"0,2": 0.997, "3,3": 1.0, "4,0": 0.997}, "runs": [{"K": 3, "rate": 2.188333, "area": 216}]}

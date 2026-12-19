@@ -1,0 +1,14 @@
+{
+  "_about": "Measured rules the flow model (flow_model.py) uses that are not in the seed. Every number cites the measurement; entries marked assumed are guesses the model makes visible, not measurements.",
+  "inserter_items_per_s": {
+    "_source": "scripts/experiments/inserter_rates.py, 36000 ticks on a flat map, 2.1.23, VERIFY 40; docs/experiments/29-flow-model/inserter-rates.jsonl. 'chest': from an infinity chest (also what a machine as source is taken to be); 'belt': from the side of a moving full belt, the near lane. Keys: hand size.",
+    "inserter": {"chest": {"1": 0.8562, "2": 1.7117}, "belt": {"1": 0.9378, "2": 1.705}},
+    "fast-inserter": {"chest": {"1": 2.5003, "2": 5.0018}, "belt": {"1": 2.8135, "2": 4.9985}},
+    "long-handed-inserter": {"chest": {"1": 1.251, "2": 2.5009}, "belt": {"1": 1.1994, "2": 2.3677}}
+  },
+  "far_lane_factor": 0.9234,
+  "far_lane_source": "VERIFY 38: plain inserter, hand 1, 0.866 from the far lane against 0.938 from the near lane. Assumed the same factor for the other inserters and for hand 2.",
+  "other_hand_sizes": "assumed: hand h not in the table gets h x the hand-1 figure",
+  "power_scales_speed": "assumed: at power satisfaction p machines craft at p x speed and inserters swing at p x rate; not measured (VERIFY 40, open)",
+  "dead_end_lane": "a lane that reaches no output and where an item arrives at a station that picks another item, with nobody at or past that station picking it, clogs (VERIFY 51 in fgen-kernel, green 1 / rowstack 210 read 0.000; the hand-derived line of the same task reads 0.750); the rule was written after seeing both, so those two do not test it"
+}

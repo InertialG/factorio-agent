@@ -1,0 +1,167 @@
+{
+  "name": "e2-red-1",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "automation-science-pack",
+    "target_rate": 1.0,
+    "backend": "cpsat",
+    "time_limit": 60,
+    "type_rank": "fewest"
+  },
+  "variants": [
+    {
+      "name": "haiku/fewest-11-reach",
+      "params": {
+        "period_types": [
+          "1:10 x1 lanes=iron-gear-wheel"
+        ],
+        "levels": [
+          "reach"
+        ],
+        "type_rank": "plans"
+      },
+      "note": "11 台、k=1，精确产率里机器最少的类型（事实 types[0]）；齿轮上道，只需一台齿轮机。reach 级：全部类型 min_reach_without_undergrounds=1 且 decided，几何上不需要地下带，先取最窄调色板做首解。（合表：同一成员集只跑一次，= sonnet/lane-1x-reach、opus/r1-10x1-reach）"
+    },
+    {
+      "name": "haiku/lanes-12-x2-reach",
+      "params": {
+        "period_types": [
+          "1:5 x2 lanes=iron-gear-wheel"
+        ],
+        "levels": [
+          "reach"
+        ],
+        "type_rank": "plans"
+      },
+      "note": "12 台、k=2，精确产率里第二少（types[1]），与 fewest-11 只差一台机器却多一个周期；取它看 k=2 的面积能否胜过 k=1。reach 级理由同上。（合表：同一成员集只跑一次，= sonnet/lane-2x-reach、opus/r3-5x2-reach）"
+    },
+    {
+      "name": "haiku/direct-15-x5-reach",
+      "params": {
+        "period_types": [
+          "1:2 x5 direct"
+        ],
+        "levels": [
+          "reach"
+        ],
+        "type_rank": "plans"
+      },
+      "note": "15 台、k=5，直插（齿轮机直接喂包机，不占带）。与下一个成员同比例同台数，只差齿轮走不走带；取直插一个检验\"齿轮不上道\"在 1/s 下是否更省事。"
+    },
+    {
+      "name": "haiku/lanes-15-x5-reach",
+      "params": {
+        "period_types": [
+          "1:2 x5 lanes=iron-gear-wheel"
+        ],
+        "levels": [
+          "reach"
+        ],
+        "type_rank": "plans"
+      },
+      "note": "15 台、k=5，同比例齿轮上道（types[6]）；与 direct-15-x5 成对，看齿轮上道是否影响首解与面积。"
+    },
+    {
+      "name": "haiku/exact-4-types-no-underground",
+      "params": {
+        "period_types": [
+          "1:10 x1 lanes=iron-gear-wheel",
+          "1:5 x2 lanes=iron-gear-wheel",
+          "1:2 x5 direct",
+          "1:2 x5 lanes=iron-gear-wheel"
+        ],
+        "levels": [
+          "reach",
+          "no-underground"
+        ]
+      },
+      "note": "精确产率的四个类型（排除 1:1 x10 两型，20 台，为 11 台的 1.8 倍，k 为全表最大），reach 与 no-underground 两级，按单元 fewest 比。排除理由：机器数是唯一可证的量，20 台的类型不会赢任何 fewest 比较。"
+    },
+    {
+      "name": "haiku/fewest-11-full",
+      "params": {
+        "period_types": [
+          "1:10 x1 lanes=iron-gear-wheel"
+        ],
+        "levels": [
+          "full"
+        ],
+        "type_rank": "plans"
+      },
+      "note": "fewest-11-reach 的同一类型放在 full 级：检验窄调色板是否丢了解（梯子另一端）。"
+    },
+    {
+      "name": "sonnet/lane-1x-2x-nounder",
+      "params": {
+        "period_types": [
+          "1:10 x1",
+          "1:5 x2"
+        ],
+        "levels": [
+          "no-underground"
+        ]
+      },
+      "note": "上两个类型换宽一级（快带 / 快爪 / 中杆），防 reach 级无解；爪臂下界仍是 1"
+    },
+    {
+      "name": "sonnet/direct-5x-reach",
+      "params": {
+        "members": [
+          "1:2 x5 reach"
+        ]
+      },
+      "note": "周期仅 3 台、富余 0 的直插小周期，15 台：对冲'小周期求解快、面积比较小'，但机器数多 4 台（合表：同一成员集只跑一次，= opus/r5-2x5-reach）"
+    },
+    {
+      "name": "sonnet/lane-all-exact-reach",
+      "params": {
+        "period_types": [
+          "1:10 x1",
+          "1:5 x2",
+          "1:2 x5",
+          "1:1 x10"
+        ],
+        "levels": [
+          "reach"
+        ]
+      },
+      "note": "只保留 over_target=0 的类型（11/12/15/20 台，产率恰为 1.0）；排除 1:6~1:9 x2 与 1:4 x3、1:3 x4（over_target 0.2~0.8，白多机器）"
+    },
+    {
+      "name": "opus/r2-10x1-nounder",
+      "params": {
+        "members": [
+          "1:10 x1 no-underground"
+        ]
+      },
+      "note": "同一类型放宽到 no-underground：每周期 11 台、齿轮富余 0（surplus 0.0）、10 个消费者挤在一条齿轮道上（上限 max_lane_consumers=12），reach 只有黄带与快爪 / 长臂，怕 reach 级无解时留一级"
+    },
+    {
+      "name": "opus/r4-5x2-nounder",
+      "params": {
+        "members": [
+          "1:5 x2 no-underground"
+        ]
+      },
+      "note": "1:5 x2 放宽一级，看更全的爪 / 带能不能换来更小面积（同一类型内按 fewest 的面积项比）"
+    },
+    {
+      "name": "open-fewest",
+      "params": {},
+      "note": "放开对照：全类型、全级别，type_rank=fewest（合并 haiku/open-all-fewest、sonnet/open-all、opus/open-fewest）"
+    },
+    {
+      "name": "open-plans",
+      "params": {
+        "type_rank": "plans"
+      },
+      "note": "放开对照：全类型、全级别，默认 plans 序（opus/open-plans）"
+    }
+  ],
+  "rank": "fewest",
+  "asked_by": {
+    "who": "claude-fable (phase9/e2-heuristics), merging haiku / sonnet / opus",
+    "date": "2026-11-05",
+    "question": "红瓶 1/s：三个模型只凭事实文件写的限制成员，对放开对照的键、首解与错排除（plan-phase9 §10 E2）"
+  }
+}

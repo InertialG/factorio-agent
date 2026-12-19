@@ -1,0 +1,11 @@
+{"P": 8, "H": 9, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 3, "bound": 3, "tiles_per_furnace": "24.000"}
+   ##r>>>R#
+   ##o88^2#
+   #####^2#
+   88###no8
+   >v###>>>
+   4v888^44
+   #>>>>^##
+   #6vooN##
+   #6>>>^##
+   lanes: (7, 0)MN: (2, 2)MN: (6, 6)MN: (2, 0)OE:GG (3, 0)BE:GG (4, 0)BE:GG (5, 0)BE:GG (6, 0)IE:GG (5, 1)BN:GG (5, 2)BN:GG (5, 3)ON:GG (0, 4)BE:II (1, 4)BS:II (5, 4)BE:II (6, 4)BE:II (7, 4)BE:II (1, 5)BS:II (5, 5)BN:II (1, 6)BE:II (2, 6)BE:II (3, 6)BE:II (4, 6)BE:II (5, 6)BN:II (2, 7)BS:GG (5, 7)IN:GG (2, 8)BE:GG (3, 8)BE:GG (4, 8)BE:GG (5, 8)BN:GG

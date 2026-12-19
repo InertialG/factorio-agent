@@ -1,0 +1,75 @@
+{
+  "name": "advanced-circuit-site",
+  "family": "site",
+  "base": {
+    "terrain": "config/terrain/ore-map-r300.json.gz",
+    "product": "advanced-circuit",
+    "rate": 0.5,
+    "resources": [
+      "iron-ore",
+      "copper-ore"
+    ]
+  },
+  "variants": [],
+  "grid": {
+    "decisions": [
+      {
+        "name": "default",
+        "value": null
+      },
+      {
+        "name": "opus-advanced-circuit",
+        "value": "config/decisions/opus-advanced-circuit.json"
+      }
+    ],
+    "chains": [
+      {
+        "name": "am2-single-lanes-reach",
+        "value": {
+          "advanced-circuit": {
+            "machine": "assembling-machine-2",
+            "members": [
+              "1:2:4 x1 lanes=electronic-circuit+copper-cable reach"
+            ]
+          }
+        }
+      },
+      {
+        "name": "ecbelt-am1-single-reach",
+        "value": {
+          "advanced-circuit": {
+            "belt_inputs": [
+              "electronic-circuit"
+            ],
+            "members": [
+              "1:6 x1 reach"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "rank": "compact",
+  "asked_by": {
+    "who": "claude-opus-5.5 (phase9/blind-advanced-circuit)",
+    "date": "2026-11-05",
+    "question": "红电路站 0.5/s：默认答案与 opus-advanced-circuit（同一对矿、resource 权重 4）× advanced-circuit-chain 的两行（am2-single-lanes-reach e7d00bdc162e607b 选中行；ecbelt-am1-single-reach e954d4f4be3ae34d：电路板上带，站点另起一条电路板链供它，在站点层才可比）。塑料不是站点家族能造的（化工厂配方），会成为夹具"
+  },
+  "chosen": {
+    "variant": "chains=am2-single-lanes-reach;decisions=default",
+    "blueprint_sha": "b859a6658bb46a27",
+    "table": "compare/advanced-circuit-site.jsonl",
+    "question": "红电路站 0.5/s：默认答案与 opus-advanced-circuit（同一对矿、resource 权重 4）× advanced-circuit-chain 的两行（am2-single-lanes-reach e7d00bdc162e607b 选中行；ecbelt-am1-single-reach e954d4f4be3ae34d：电路板上带，站点另起一条电路板链供它，在站点层才可比）。塑料不是站点家族能造的（化工厂配方），会成为夹具",
+    "rank": 1,
+    "key": [
+      3330,
+      33,
+      50,
+      null
+    ],
+    "measured_rate": 0.5,
+    "by": "main session (phase 10 merge)",
+    "date": "2026-11-07",
+    "why": "同一成员，10B 后塑料由化工厂链供、石油气由炼油厂链供（原油夹具），站点蓝图换了 sha；实测 0.5/s 达标，选择不变只重指行"
+  }
+}

@@ -1,0 +1,200 @@
+{
+ "deployed": "2026-11-08T14:40:41Z",
+ "family": "belt-fed-row/smelting",
+ "meta": {
+  "blueprint_sha": "26aa5f8ca0701098",
+  "params": {
+   "belt": "transport-belt",
+   "fuel": "coal",
+   "fuel_lane": true,
+   "furnace": "stone-furnace",
+   "inserter": "inserter",
+   "pole": "small-electric-pole",
+   "recipe": "copper-plate",
+   "sides": 1,
+   "target_rate": 0.5
+  },
+  "ports": [
+   {
+    "direction": 4,
+    "kind": "item",
+    "lane": "left",
+    "link": "copper-ore",
+    "material": "copper-ore",
+    "min_rate": 0.5,
+    "port": "copper-row#0",
+    "rate": 0.625,
+    "role": "input",
+    "tile": [
+     42,
+     -23
+    ]
+   },
+   {
+    "depletion_s_lower_bound": null,
+    "direction": 4,
+    "initial": 0.625,
+    "kind": "item",
+    "lane": "right",
+    "link": "copper-plate",
+    "material": "copper-plate",
+    "port": "copper-row#2",
+    "role": "output",
+    "sink": null,
+    "tile": [
+     45,
+     -18
+    ]
+   },
+   {
+    "direction": 4,
+    "kind": "item",
+    "lane": "right",
+    "link": "coal>copper-row",
+    "material": "coal",
+    "min_rate": 0.036,
+    "port": "copper-row#1",
+    "rate": 0.045,
+    "role": "input",
+    "tile": [
+     42,
+     -23
+    ]
+   }
+  ],
+  "product": "automation-science-pack",
+  "rate": 0.5
+ },
+ "name": "copper-row",
+ "placements": [
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    42.5,
+    -22.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    43.5,
+    -22.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    44.5,
+    -22.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    45.5,
+    -22.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "stone-furnace",
+   "position": [
+    43.0,
+    -20.0
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "inserter",
+   "position": [
+    42.5,
+    -21.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "inserter",
+   "position": [
+    42.5,
+    -18.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "stone-furnace",
+   "position": [
+    45.0,
+    -20.0
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "inserter",
+   "position": [
+    44.5,
+    -21.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "inserter",
+   "position": [
+    44.5,
+    -18.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    42.5,
+    -17.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    43.5,
+    -17.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    44.5,
+    -17.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    45.5,
+    -17.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "small-electric-pole",
+   "position": [
+    43.5,
+    -21.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "small-electric-pole",
+   "position": [
+    43.5,
+    -18.5
+   ]
+  }
+ ],
+ "tick": null
+}

@@ -1,0 +1,2 @@
+{"inputs": [{"tile": [43, 0], "direction": 8, "item": "iron-ore"}, {"tile": [0, 2], "direction": 4, "item": "coal"}],
+ "outputs": [{"tile": [43, 4], "direction": 8}], "power": [3, 2]}

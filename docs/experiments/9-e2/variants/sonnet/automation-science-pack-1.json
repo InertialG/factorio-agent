@@ -1,0 +1,79 @@
+{
+  "name": "automation-science-pack-1",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "automation-science-pack",
+    "target_rate": 1.0,
+    "backend": "cpsat",
+    "time_limit": 60,
+    "type_rank": "fewest"
+  },
+  "variants": [
+    {
+      "name": "lane-1x-reach",
+      "params": {
+        "members": [
+          "1:10 x1 reach"
+        ]
+      },
+      "note": "单周期 11 台，齿轮道上占一道 0.133，爪臂下界 1，铁板整带占 0.267（黄带）：机器最少的类型，用最窄的 reach 级"
+    },
+    {
+      "name": "lane-2x-reach",
+      "params": {
+        "members": [
+          "1:5 x2 reach"
+        ]
+      },
+      "note": "拆成 2 个 6 台周期，共 12 台，富余 0，齿轮每周期占道 0.067；周期面积小于 1:10，用 reach 级"
+    },
+    {
+      "name": "lane-1x-2x-nounder",
+      "params": {
+        "period_types": [
+          "1:10 x1",
+          "1:5 x2"
+        ],
+        "levels": [
+          "no-underground"
+        ]
+      },
+      "note": "上两个类型换宽一级（快带 / 快爪 / 中杆），防 reach 级无解；爪臂下界仍是 1"
+    },
+    {
+      "name": "direct-5x-reach",
+      "params": {
+        "members": [
+          "1:2 x5 reach"
+        ]
+      },
+      "note": "周期仅 3 台、富余 0 的直插小周期，15 台：对冲'小周期求解快、面积比较小'，但机器数多 4 台"
+    },
+    {
+      "name": "lane-all-exact-reach",
+      "params": {
+        "period_types": [
+          "1:10 x1",
+          "1:5 x2",
+          "1:2 x5",
+          "1:1 x10"
+        ],
+        "levels": [
+          "reach"
+        ]
+      },
+      "note": "只保留 over_target=0 的类型（11/12/15/20 台，产率恰为 1.0）；排除 1:6~1:9 x2 与 1:4 x3、1:3 x4（over_target 0.2~0.8，白多机器）"
+    },
+    {
+      "name": "open-all",
+      "params": {},
+      "note": "放开对照：全部类型、全部级别，type_rank=fewest"
+    }
+  ],
+  "rank": "fewest",
+  "asked_by": {
+    "who": "sonnet",
+    "date": "2026-11-05",
+    "question": "红瓶 1/s：单周期 1:10、拆成 2 的 1:5、小周期直插三者，窄级别能否各自出解，面积与机器数谁赢，放开对照有没有更好的键？"
+  }
+}

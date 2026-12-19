@@ -1,0 +1,7 @@
+{
+  "name": "opus-engine",
+  "patches": {"iron-ore": "iron-ore@(101,192)"},
+  "place_costs": {},
+  "answered_by": {"who": "claude-opus-5.5 (phase9/blind-engine)", "date": "2026-11-05", "given": "docs/experiments/9-blind-engine/site-engine-unit-0.5.json + config/decisions/README.md; demand corrected to decide.ore_demand (iron-ore 4.5/s, no copper) because the question file's demand is red science's (defect D2 in docs/experiments/9-blind-engine.md)"},
+  "rationale": "发动机站只要铁（钢板、齿轮、管道都从铁板来，按配方 4.5 矿/秒），所以'离铜矿近'在这里不值钱。iron-ore@(101,192)：220 万储量（按 4.5/s 约 136 小时）、674 格、边缘无混矿、45 格内无水无不可建格；默认的 iron-ore@(-66,35) 只有 15.7 万（约 9.7 小时）、边缘 197 格混矿。代价是离出生点 221 格（仍在 r300 快照内）。权重不改。"
+}

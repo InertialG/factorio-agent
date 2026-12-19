@@ -1,0 +1,84 @@
+{
+  "name": "logistic-science-pack-0.5",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "logistic-science-pack",
+    "target_rate": 0.5,
+    "backend": "cpsat",
+    "time_limit": 60,
+    "belt_inputs": [
+      "electronic-circuit"
+    ],
+    "type_rank": "fewest"
+  },
+  "variants": [
+    {
+      "name": "x1-9-reach",
+      "params": {
+        "members": [
+          "1:1:1:6 x1 reach"
+        ]
+      },
+      "note": "机器最少（9 台）、over_target=0 的单周期；电路板已在带上，爪子与传送带上道各占道 0.067，齿轮直插或上道（占道 0.1）两种都开；用最窄 reach 级"
+    },
+    {
+      "name": "x1-9-nounder",
+      "params": {
+        "period_types": [
+          "1:1:1:6 x1"
+        ],
+        "levels": [
+          "no-underground"
+        ]
+      },
+      "note": "同类型换宽一级，防 reach 无解"
+    },
+    {
+      "name": "x2-12-reach",
+      "params": {
+        "period_types": [
+          "1:1:1:3 x2"
+        ],
+        "levels": [
+          "reach"
+        ]
+      },
+      "note": "拆成 2 个 6 台周期，共 12 台、over_target=0；周期比 9 台的小，对冲单周期求解难；直插 / 上道三种都开"
+    },
+    {
+      "name": "x2-12-nounder",
+      "params": {
+        "period_types": [
+          "1:1:1:3 x2"
+        ],
+        "levels": [
+          "no-underground"
+        ]
+      },
+      "note": "x2 换宽一级"
+    },
+    {
+      "name": "x3-15-reach",
+      "params": {
+        "period_types": [
+          "1:1:1:2 x3"
+        ],
+        "levels": [
+          "reach"
+        ]
+      },
+      "note": "每周期 5 台、共 15 台、over_target=0 的更小拆分，保底；机器数比 x1 多 6 台"
+    },
+    {
+      "name": "open-all",
+      "params": {},
+      "note": "放开对照：全部类型、全部级别，type_rank=fewest"
+    }
+  ],
+  "rank": "fewest",
+  "asked_by": {
+    "who": "sonnet",
+    "date": "2026-11-05",
+    "question": "绿瓶 0.5/s（电路板上带）：9 台单周期与 12 台 x2、15 台 x3 拆分在窄级别下能否出解，对放开对照的首解墙钟与键。"
+  }
+}

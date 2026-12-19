@@ -1,0 +1,23 @@
+{
+  "name": "e2-opus-green-1",
+  "family": "direct-chain",
+  "base": {"recipe": "logistic-science-pack", "target_rate": 1.0, "backend": "cpsat", "time_limit": 60, "belt_inputs": ["electronic-circuit"], "type_rank": "fewest"},
+  "variants": [
+    {"name": "g1-6x2-lanes2-reach", "params": {"members": ["1:1:1:6 x2 lanes=inserter+transport-belt reach"]},
+     "note": "排除单周期 1:1:2:12 x1（16 台虽最少，但每周期 16 台、爪供需正好相等 surplus 0、12 个消费者顶到 max_lane_consumers=12）；×2 是 18 台（只多 2 台）、每周期 9 台、爪富余 1.0；只把爪与带上道（各 0.067 道），铁板占一道黄带 0.600，reach 的黄带够"},
+    {"name": "g2-6x2-nounder", "params": {"period_types": ["1:1:1:6 x2"], "levels": ["no-underground"]},
+     "note": "同一配比两种上道型都开（齿轮上道每周期 0.100 道）、放宽到 no-underground：铁板 0.600 道黄带加上道的成品，给 reach 留退路"},
+    {"name": "g3-4x3-reach", "params": {"period_types": ["1:1:1:4 x3"], "levels": ["reach"]},
+     "note": "拆成 ×3：21 台、每周期 7 台，direct 与两种上道都开；中间物富余 1.0–5.0，模型更小"},
+    {"name": "g4-4x3-nounder", "params": {"period_types": ["1:1:1:4 x3"], "levels": ["no-underground"]},
+     "note": "1:1:1:4 x3 放宽一级"},
+    {"name": "g5-3x4-reach", "params": {"period_types": ["1:1:1:3 x4"], "levels": ["reach"]},
+     "note": "保底：每周期 6 台（24 台）；排除全部超产族（1:1:1:7/8 x2、1:1:1:5 x3、1:1:2:9–11 x2：20–30 台，富余 0.17–0.83；1:1:2:10/11 x2 铁板还要 1.0–1.1 道黄带）与 1:1:1:2 x6、1:1:1:1 x12（30、48 台）"},
+    {"name": "open-fewest", "params": {},
+     "note": "放开对照：全部 28 个类型、全部级别，type_rank=fewest"},
+    {"name": "open-plans", "params": {"type_rank": "plans"},
+     "note": "放开对照：全部类型、全部级别，默认 plans 序（第一个是 16 台单周期，正好检验我的排除）"}
+  ],
+  "rank": "fewest",
+  "asked_by": {"who": "opus", "date": "2026-11-05", "question": "绿瓶 1/s（电路上带）：纸上排除 16 台单周期、只开 6x2 / 4x3 / 3x4，是否错排了放开对照里更好的单元，首解快多少？"}
+}

@@ -1,0 +1,8 @@
+{
+  "name": "mining-smoke",
+  "family": "mining",
+  "base": {"terrain": "painted:blob", "max_belts": 1},
+  "grid": {"axis": ["x", "y"], "flow": ["+", "-"], "pole": ["small-electric-pole", "medium-electric-pole"]},
+  "rank": "compact",
+  "asked_by": {"who": "phase9/compare", "date": "2026-11-05", "question": "采矿家族的冒烟样例（毫秒级、画好的矿区）：一条带时带向与杆型怎么取；演示地形输入（painted:<case> 或快照文件 + decide.patch_id）"}
+}

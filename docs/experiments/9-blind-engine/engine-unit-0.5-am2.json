@@ -1,0 +1,2204 @@
+{
+ "excluded": [],
+ "format": "fgen-chain-question/1",
+ "levels": [
+  {
+   "belts": [
+    "transport-belt"
+   ],
+   "covers": [
+    "reach"
+   ],
+   "inserters": [
+    "fast-inserter",
+    "long-handed-inserter"
+   ],
+   "level": "reach",
+   "poles": [
+    "small-electric-pole"
+   ],
+   "undergrounds": []
+  },
+  {
+   "belts": [
+    "transport-belt",
+    "express-transport-belt",
+    "fast-transport-belt"
+   ],
+   "covers": [
+    "no-underground"
+   ],
+   "inserters": [
+    "fast-inserter",
+    "bulk-inserter",
+    "inserter",
+    "long-handed-inserter"
+   ],
+   "level": "no-underground",
+   "poles": [
+    "small-electric-pole",
+    "big-electric-pole",
+    "medium-electric-pole",
+    "substation"
+   ],
+   "undergrounds": []
+  },
+  {
+   "belts": [
+    "transport-belt",
+    "express-transport-belt",
+    "fast-transport-belt"
+   ],
+   "covers": [
+    "full"
+   ],
+   "inserters": [
+    "fast-inserter",
+    "bulk-inserter",
+    "inserter",
+    "long-handed-inserter"
+   ],
+   "level": "full",
+   "poles": [
+    "small-electric-pole",
+    "big-electric-pole",
+    "medium-electric-pole",
+    "substation"
+   ],
+   "undergrounds": [
+    "express-underground-belt",
+    "fast-underground-belt",
+    "underground-belt"
+   ]
+  }
+ ],
+ "machine": "assembling-machine-2",
+ "palette": {
+  "belts": [
+   {
+    "items_per_s": 15.0,
+    "lane_items_per_s": 7.5,
+    "name": "transport-belt"
+   },
+   {
+    "items_per_s": 45.0,
+    "lane_items_per_s": 22.5,
+    "name": "express-transport-belt"
+   },
+   {
+    "items_per_s": 30.0,
+    "lane_items_per_s": 15.0,
+    "name": "fast-transport-belt"
+   }
+  ],
+  "inserters": [
+   {
+    "items_per_s": 2.4,
+    "name": "fast-inserter",
+    "reach": 1
+   },
+   {
+    "items_per_s": 2.4,
+    "name": "bulk-inserter",
+    "reach": 1
+   },
+   {
+    "items_per_s": 0.84,
+    "name": "inserter",
+    "reach": 1
+   },
+   {
+    "items_per_s": 1.2,
+    "name": "long-handed-inserter",
+    "reach": 2
+   }
+  ],
+  "poles": [
+   "small-electric-pole",
+   "big-electric-pole",
+   "medium-electric-pole",
+   "substation"
+  ],
+  "undergrounds": [
+   {
+    "max_distance": 9,
+    "name": "express-underground-belt"
+   },
+   {
+    "max_distance": 7,
+    "name": "fast-underground-belt"
+   },
+   {
+    "max_distance": 5,
+    "name": "underground-belt"
+   }
+  ]
+ },
+ "params": {
+  "backend": "cpsat",
+  "belt": "transport-belt",
+  "belt_inputs": [],
+  "exclude": [],
+  "extra_inserters": [],
+  "inserter": "fast-inserter",
+  "intermediates": "auto",
+  "layout": "solver",
+  "machine": "assembling-machine-2",
+  "max_consumers": 4,
+  "max_lane_consumers": 12,
+  "mirror": false,
+  "palette": "full",
+  "pipe": "pipe",
+  "pipe_to_ground": "pipe-to-ground",
+  "pole": "small-electric-pole",
+  "preset": "compact",
+  "prove": false,
+  "recipe": "engine-unit",
+  "target_rate": 0.5,
+  "time_limit": 60.0
+ },
+ "recipe": "engine-unit",
+ "selection": {
+  "levels": "sub-palette levels to open, of ['reach', 'no-underground', 'full']; empty = every one",
+  "members": "exact members '<type> <level>'; empty = every type x level",
+  "period_types": "type names (or a base 'R x k': every kind of it) to open; empty = every type",
+  "type_rank": "how types compare: 'plans' (default: the first type in this order with a period) or a unit preset of ['cheap', 'compact', 'fewest', 'simple']",
+  "unit_presets": {
+   "cheap": [
+    "cost",
+    "area",
+    "poles",
+    "inserters"
+   ],
+   "compact": [
+    "area",
+    "poles",
+    "inserters",
+    "cost"
+   ],
+   "fewest": [
+    "machines",
+    "area",
+    "poles",
+    "inserters"
+   ],
+   "simple": [
+    "kinds",
+    "area",
+    "poles",
+    "inserters"
+   ]
+  }
+ },
+ "static_bounds": {
+  "max_height": 16,
+  "max_width": 32
+ },
+ "target_rate": 0.5,
+ "types": [
+  {
+   "base": "1:1:7 x1",
+   "belts": [
+    {
+     "belt_share_fastest": 0.046667,
+     "lane_share": {
+      "express-transport-belt": 0.093333,
+      "fast-transport-belt": 0.14,
+      "transport-belt": 0.28
+     },
+     "material": "iron-plate",
+     "per_s": 2.1,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011667,
+     "lane_share": {
+      "express-transport-belt": 0.023333,
+      "fast-transport-belt": 0.035,
+      "transport-belt": 0.07
+     },
+     "material": "steel-plate",
+     "per_s": 0.525,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011667,
+     "lane_share": {
+      "express-transport-belt": 0.023333,
+      "fast-transport-belt": 0.035,
+      "transport-belt": 0.07
+     },
+     "material": "engine-unit",
+     "per_s": 0.525,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1,
+    2,
+    20
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.525,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.023333,
+      "fast-transport-belt": 0.035,
+      "transport-belt": 0.07
+     },
+     "on": "lane",
+     "supply_per_s": 1.5,
+     "surplus": 1.857143
+    },
+    {
+     "demand_per_s": 1.05,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.046667,
+      "fast-transport-belt": 0.07,
+      "transport-belt": 0.14
+     },
+     "on": "lane",
+     "supply_per_s": 1.5,
+     "surplus": 0.428571
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "iron-gear-wheel",
+    "pipe"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 9,
+   "machines_per_period": 9,
+   "order": 0,
+   "over_target": 0.05,
+   "periods": 1,
+   "rate": 0.525,
+   "rate_per_period": 0.525,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 7,
+     "recipe": "engine-unit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:7 x1 lanes=iron-gear-wheel+pipe"
+  },
+  {
+   "base": "1:1:8 x1",
+   "belts": [
+    {
+     "belt_share_fastest": 0.053333,
+     "lane_share": {
+      "express-transport-belt": 0.106667,
+      "fast-transport-belt": 0.16,
+      "transport-belt": 0.32
+     },
+     "material": "iron-plate",
+     "per_s": 2.4,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.013333,
+     "lane_share": {
+      "express-transport-belt": 0.026667,
+      "fast-transport-belt": 0.04,
+      "transport-belt": 0.08
+     },
+     "material": "steel-plate",
+     "per_s": 0.6,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.013333,
+     "lane_share": {
+      "express-transport-belt": 0.026667,
+      "fast-transport-belt": 0.04,
+      "transport-belt": 0.08
+     },
+     "material": "engine-unit",
+     "per_s": 0.6,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1,
+    2,
+    20
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.6,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.026667,
+      "fast-transport-belt": 0.04,
+      "transport-belt": 0.08
+     },
+     "on": "lane",
+     "supply_per_s": 1.5,
+     "surplus": 1.5
+    },
+    {
+     "demand_per_s": 1.2,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.053333,
+      "fast-transport-belt": 0.08,
+      "transport-belt": 0.16
+     },
+     "on": "lane",
+     "supply_per_s": 1.5,
+     "surplus": 0.25
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "iron-gear-wheel",
+    "pipe"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 10,
+   "machines_per_period": 10,
+   "order": 1,
+   "over_target": 0.2,
+   "periods": 1,
+   "rate": 0.6,
+   "rate_per_period": 0.6,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 8,
+     "recipe": "engine-unit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:8 x1 lanes=iron-gear-wheel+pipe"
+  },
+  {
+   "base": "1:1:9 x1",
+   "belts": [
+    {
+     "belt_share_fastest": 0.06,
+     "lane_share": {
+      "express-transport-belt": 0.12,
+      "fast-transport-belt": 0.18,
+      "transport-belt": 0.36
+     },
+     "material": "iron-plate",
+     "per_s": 2.7,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.015,
+     "lane_share": {
+      "express-transport-belt": 0.03,
+      "fast-transport-belt": 0.045,
+      "transport-belt": 0.09
+     },
+     "material": "steel-plate",
+     "per_s": 0.675,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.015,
+     "lane_share": {
+      "express-transport-belt": 0.03,
+      "fast-transport-belt": 0.045,
+      "transport-belt": 0.09
+     },
+     "material": "engine-unit",
+     "per_s": 0.675,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1,
+    2,
+    20
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.675,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.03,
+      "fast-transport-belt": 0.045,
+      "transport-belt": 0.09
+     },
+     "on": "lane",
+     "supply_per_s": 1.5,
+     "surplus": 1.222222
+    },
+    {
+     "demand_per_s": 1.35,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.06,
+      "fast-transport-belt": 0.09,
+      "transport-belt": 0.18
+     },
+     "on": "lane",
+     "supply_per_s": 1.5,
+     "surplus": 0.111111
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "iron-gear-wheel",
+    "pipe"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 11,
+   "machines_per_period": 11,
+   "order": 2,
+   "over_target": 0.35,
+   "periods": 1,
+   "rate": 0.675,
+   "rate_per_period": 0.675,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 9,
+     "recipe": "engine-unit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:9 x1 lanes=iron-gear-wheel+pipe"
+  },
+  {
+   "base": "1:1:4 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.053333,
+     "lane_share": {
+      "express-transport-belt": 0.106667,
+      "fast-transport-belt": 0.16,
+      "transport-belt": 0.32
+     },
+     "material": "iron-plate",
+     "per_s": 2.4,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.013333,
+     "lane_share": {
+      "express-transport-belt": 0.026667,
+      "fast-transport-belt": 0.04,
+      "transport-belt": 0.08
+     },
+     "material": "steel-plate",
+     "per_s": 0.6,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.013333,
+     "lane_share": {
+      "express-transport-belt": 0.026667,
+      "fast-transport-belt": 0.04,
+      "transport-belt": 0.08
+     },
+     "material": "engine-unit",
+     "per_s": 0.6,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1,
+    2,
+    20
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.6,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 3.0,
+     "surplus": 4.0
+    },
+    {
+     "demand_per_s": 1.2,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 3.0,
+     "surplus": 1.5
+    }
+   ],
+   "kind": "direct",
+   "lane_items": [],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 12,
+   "machines_per_period": 6,
+   "order": 3,
+   "over_target": 0.2,
+   "periods": 2,
+   "rate": 0.6,
+   "rate_per_period": 0.3,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 1
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 4,
+     "recipe": "engine-unit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:4 x2 direct"
+  },
+  {
+   "base": "1:1:10 x1",
+   "belts": [
+    {
+     "belt_share_fastest": 0.066667,
+     "lane_share": {
+      "express-transport-belt": 0.133333,
+      "fast-transport-belt": 0.2,
+      "transport-belt": 0.4
+     },
+     "material": "iron-plate",
+     "per_s": 3.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "steel-plate",
+     "per_s": 0.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "engine-unit",
+     "per_s": 0.75,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1,
+    2,
+    20
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "on": "lane",
+     "supply_per_s": 1.5,
+     "surplus": 1.0
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "on": "lane",
+     "supply_per_s": 1.5,
+     "surplus": 0.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "iron-gear-wheel",
+    "pipe"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 12,
+   "machines_per_period": 12,
+   "order": 4,
+   "over_target": 0.5,
+   "periods": 1,
+   "rate": 0.75,
+   "rate_per_period": 0.75,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 10,
+     "recipe": "engine-unit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:10 x1 lanes=iron-gear-wheel+pipe"
+  },
+  {
+   "base": "1:1:4 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.053333,
+     "lane_share": {
+      "express-transport-belt": 0.106667,
+      "fast-transport-belt": 0.16,
+      "transport-belt": 0.32
+     },
+     "material": "iron-plate",
+     "per_s": 2.4,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.013333,
+     "lane_share": {
+      "express-transport-belt": 0.026667,
+      "fast-transport-belt": 0.04,
+      "transport-belt": 0.08
+     },
+     "material": "steel-plate",
+     "per_s": 0.6,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.013333,
+     "lane_share": {
+      "express-transport-belt": 0.026667,
+      "fast-transport-belt": 0.04,
+      "transport-belt": 0.08
+     },
+     "material": "engine-unit",
+     "per_s": 0.6,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1,
+    2,
+    20
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.6,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.013333,
+      "fast-transport-belt": 0.02,
+      "transport-belt": 0.04
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 4.0
+    },
+    {
+     "demand_per_s": 1.2,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.026667,
+      "fast-transport-belt": 0.04,
+      "transport-belt": 0.08
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 1.5
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "iron-gear-wheel",
+    "pipe"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 12,
+   "machines_per_period": 6,
+   "order": 5,
+   "over_target": 0.2,
+   "periods": 2,
+   "rate": 0.6,
+   "rate_per_period": 0.3,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 4,
+     "recipe": "engine-unit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:4 x2 lanes=iron-gear-wheel+pipe"
+  },
+  {
+   "base": "1:2:11 x1",
+   "belts": [
+    {
+     "belt_share_fastest": 0.073333,
+     "lane_share": {
+      "express-transport-belt": 0.146667,
+      "fast-transport-belt": 0.22,
+      "transport-belt": 0.44
+     },
+     "material": "iron-plate",
+     "per_s": 3.3,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.018333,
+     "lane_share": {
+      "express-transport-belt": 0.036667,
+      "fast-transport-belt": 0.055,
+      "transport-belt": 0.11
+     },
+     "material": "steel-plate",
+     "per_s": 0.825,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.018333,
+     "lane_share": {
+      "express-transport-belt": 0.036667,
+      "fast-transport-belt": 0.055,
+      "transport-belt": 0.11
+     },
+     "material": "engine-unit",
+     "per_s": 0.825,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1,
+    2,
+    20
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.825,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.036667,
+      "fast-transport-belt": 0.055,
+      "transport-belt": 0.11
+     },
+     "on": "lane",
+     "supply_per_s": 1.5,
+     "surplus": 0.818182
+    },
+    {
+     "demand_per_s": 1.65,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.073333,
+      "fast-transport-belt": 0.11,
+      "transport-belt": 0.22
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 0.818182
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "iron-gear-wheel",
+    "pipe"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 14,
+   "machines_per_period": 14,
+   "order": 6,
+   "over_target": 0.65,
+   "periods": 1,
+   "rate": 0.825,
+   "rate_per_period": 0.825,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 2,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 11,
+     "recipe": "engine-unit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:2:11 x1 lanes=iron-gear-wheel+pipe"
+  },
+  {
+   "base": "1:1:5 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.066667,
+     "lane_share": {
+      "express-transport-belt": 0.133333,
+      "fast-transport-belt": 0.2,
+      "transport-belt": 0.4
+     },
+     "material": "iron-plate",
+     "per_s": 3.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "steel-plate",
+     "per_s": 0.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "engine-unit",
+     "per_s": 0.75,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1,
+    2,
+    20
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.016667,
+      "fast-transport-belt": 0.025,
+      "transport-belt": 0.05
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 3.0
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 1.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "iron-gear-wheel",
+    "pipe"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 14,
+   "machines_per_period": 7,
+   "order": 7,
+   "over_target": 0.5,
+   "periods": 2,
+   "rate": 0.75,
+   "rate_per_period": 0.375,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 5,
+     "recipe": "engine-unit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:5 x2 lanes=iron-gear-wheel+pipe"
+  },
+  {
+   "base": "1:1:3 x3",
+   "belts": [
+    {
+     "belt_share_fastest": 0.06,
+     "lane_share": {
+      "express-transport-belt": 0.12,
+      "fast-transport-belt": 0.18,
+      "transport-belt": 0.36
+     },
+     "material": "iron-plate",
+     "per_s": 2.7,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.015,
+     "lane_share": {
+      "express-transport-belt": 0.03,
+      "fast-transport-belt": 0.045,
+      "transport-belt": 0.09
+     },
+     "material": "steel-plate",
+     "per_s": 0.675,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.015,
+     "lane_share": {
+      "express-transport-belt": 0.03,
+      "fast-transport-belt": 0.045,
+      "transport-belt": 0.09
+     },
+     "material": "engine-unit",
+     "per_s": 0.675,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1,
+    2,
+    20
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.675,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 4.5,
+     "surplus": 5.666667
+    },
+    {
+     "demand_per_s": 1.35,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 4.5,
+     "surplus": 2.333333
+    }
+   ],
+   "kind": "direct",
+   "lane_items": [],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 15,
+   "machines_per_period": 5,
+   "order": 8,
+   "over_target": 0.35,
+   "periods": 3,
+   "rate": 0.675,
+   "rate_per_period": 0.225,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 1
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 3,
+     "recipe": "engine-unit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:3 x3 direct"
+  },
+  {
+   "base": "1:2:12 x1",
+   "belts": [
+    {
+     "belt_share_fastest": 0.08,
+     "lane_share": {
+      "express-transport-belt": 0.16,
+      "fast-transport-belt": 0.24,
+      "transport-belt": 0.48
+     },
+     "material": "iron-plate",
+     "per_s": 3.6,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.02,
+     "lane_share": {
+      "express-transport-belt": 0.04,
+      "fast-transport-belt": 0.06,
+      "transport-belt": 0.12
+     },
+     "material": "steel-plate",
+     "per_s": 0.9,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.02,
+     "lane_share": {
+      "express-transport-belt": 0.04,
+      "fast-transport-belt": 0.06,
+      "transport-belt": 0.12
+     },
+     "material": "engine-unit",
+     "per_s": 0.9,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1,
+    2,
+    20
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.9,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.04,
+      "fast-transport-belt": 0.06,
+      "transport-belt": 0.12
+     },
+     "on": "lane",
+     "supply_per_s": 1.5,
+     "surplus": 0.666667
+    },
+    {
+     "demand_per_s": 1.8,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.08,
+      "fast-transport-belt": 0.12,
+      "transport-belt": 0.24
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 0.666667
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "iron-gear-wheel",
+    "pipe"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 15,
+   "machines_per_period": 15,
+   "order": 9,
+   "over_target": 0.8,
+   "periods": 1,
+   "rate": 0.9,
+   "rate_per_period": 0.9,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 2,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 12,
+     "recipe": "engine-unit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:2:12 x1 lanes=iron-gear-wheel+pipe"
+  },
+  {
+   "base": "1:1:3 x3",
+   "belts": [
+    {
+     "belt_share_fastest": 0.06,
+     "lane_share": {
+      "express-transport-belt": 0.12,
+      "fast-transport-belt": 0.18,
+      "transport-belt": 0.36
+     },
+     "material": "iron-plate",
+     "per_s": 2.7,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.015,
+     "lane_share": {
+      "express-transport-belt": 0.03,
+      "fast-transport-belt": 0.045,
+      "transport-belt": 0.09
+     },
+     "material": "steel-plate",
+     "per_s": 0.675,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.015,
+     "lane_share": {
+      "express-transport-belt": 0.03,
+      "fast-transport-belt": 0.045,
+      "transport-belt": 0.09
+     },
+     "material": "engine-unit",
+     "per_s": 0.675,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1,
+    2,
+    20
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.675,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.01,
+      "fast-transport-belt": 0.015,
+      "transport-belt": 0.03
+     },
+     "on": "lane",
+     "supply_per_s": 4.5,
+     "surplus": 5.666667
+    },
+    {
+     "demand_per_s": 1.35,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.02,
+      "fast-transport-belt": 0.03,
+      "transport-belt": 0.06
+     },
+     "on": "lane",
+     "supply_per_s": 4.5,
+     "surplus": 2.333333
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "iron-gear-wheel",
+    "pipe"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 15,
+   "machines_per_period": 5,
+   "order": 10,
+   "over_target": 0.35,
+   "periods": 3,
+   "rate": 0.675,
+   "rate_per_period": 0.225,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 3,
+     "recipe": "engine-unit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:3 x3 lanes=iron-gear-wheel+pipe"
+  },
+  {
+   "base": "1:1:2 x4",
+   "belts": [
+    {
+     "belt_share_fastest": 0.053333,
+     "lane_share": {
+      "express-transport-belt": 0.106667,
+      "fast-transport-belt": 0.16,
+      "transport-belt": 0.32
+     },
+     "material": "iron-plate",
+     "per_s": 2.4,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.013333,
+     "lane_share": {
+      "express-transport-belt": 0.026667,
+      "fast-transport-belt": 0.04,
+      "transport-belt": 0.08
+     },
+     "material": "steel-plate",
+     "per_s": 0.6,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.013333,
+     "lane_share": {
+      "express-transport-belt": 0.026667,
+      "fast-transport-belt": 0.04,
+      "transport-belt": 0.08
+     },
+     "material": "engine-unit",
+     "per_s": 0.6,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1,
+    2,
+    20
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.6,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 6.0,
+     "surplus": 9.0
+    },
+    {
+     "demand_per_s": 1.2,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 6.0,
+     "surplus": 4.0
+    }
+   ],
+   "kind": "direct",
+   "lane_items": [],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 16,
+   "machines_per_period": 4,
+   "order": 11,
+   "over_target": 0.2,
+   "periods": 4,
+   "rate": 0.6,
+   "rate_per_period": 0.15,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 1
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 2,
+     "recipe": "engine-unit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:2 x4 direct"
+  },
+  {
+   "base": "1:1:6 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.08,
+     "lane_share": {
+      "express-transport-belt": 0.16,
+      "fast-transport-belt": 0.24,
+      "transport-belt": 0.48
+     },
+     "material": "iron-plate",
+     "per_s": 3.6,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.02,
+     "lane_share": {
+      "express-transport-belt": 0.04,
+      "fast-transport-belt": 0.06,
+      "transport-belt": 0.12
+     },
+     "material": "steel-plate",
+     "per_s": 0.9,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.02,
+     "lane_share": {
+      "express-transport-belt": 0.04,
+      "fast-transport-belt": 0.06,
+      "transport-belt": 0.12
+     },
+     "material": "engine-unit",
+     "per_s": 0.9,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1,
+    2,
+    20
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.9,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.02,
+      "fast-transport-belt": 0.03,
+      "transport-belt": 0.06
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 2.333333
+    },
+    {
+     "demand_per_s": 1.8,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.04,
+      "fast-transport-belt": 0.06,
+      "transport-belt": 0.12
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 0.666667
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "iron-gear-wheel",
+    "pipe"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 16,
+   "machines_per_period": 8,
+   "order": 12,
+   "over_target": 0.8,
+   "periods": 2,
+   "rate": 0.9,
+   "rate_per_period": 0.45,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 6,
+     "recipe": "engine-unit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:6 x2 lanes=iron-gear-wheel+pipe"
+  },
+  {
+   "base": "1:1:2 x4",
+   "belts": [
+    {
+     "belt_share_fastest": 0.053333,
+     "lane_share": {
+      "express-transport-belt": 0.106667,
+      "fast-transport-belt": 0.16,
+      "transport-belt": 0.32
+     },
+     "material": "iron-plate",
+     "per_s": 2.4,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.013333,
+     "lane_share": {
+      "express-transport-belt": 0.026667,
+      "fast-transport-belt": 0.04,
+      "transport-belt": 0.08
+     },
+     "material": "steel-plate",
+     "per_s": 0.6,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.013333,
+     "lane_share": {
+      "express-transport-belt": 0.026667,
+      "fast-transport-belt": 0.04,
+      "transport-belt": 0.08
+     },
+     "material": "engine-unit",
+     "per_s": 0.6,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1,
+    2,
+    20
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.6,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.006667,
+      "fast-transport-belt": 0.01,
+      "transport-belt": 0.02
+     },
+     "on": "lane",
+     "supply_per_s": 6.0,
+     "surplus": 9.0
+    },
+    {
+     "demand_per_s": 1.2,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.013333,
+      "fast-transport-belt": 0.02,
+      "transport-belt": 0.04
+     },
+     "on": "lane",
+     "supply_per_s": 6.0,
+     "surplus": 4.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "iron-gear-wheel",
+    "pipe"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 16,
+   "machines_per_period": 4,
+   "order": 13,
+   "over_target": 0.2,
+   "periods": 4,
+   "rate": 0.6,
+   "rate_per_period": 0.15,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 2,
+     "recipe": "engine-unit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:2 x4 lanes=iron-gear-wheel+pipe"
+  },
+  {
+   "base": "1:1:1 x7",
+   "belts": [
+    {
+     "belt_share_fastest": 0.046667,
+     "lane_share": {
+      "express-transport-belt": 0.093333,
+      "fast-transport-belt": 0.14,
+      "transport-belt": 0.28
+     },
+     "material": "iron-plate",
+     "per_s": 2.1,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011667,
+     "lane_share": {
+      "express-transport-belt": 0.023333,
+      "fast-transport-belt": 0.035,
+      "transport-belt": 0.07
+     },
+     "material": "steel-plate",
+     "per_s": 0.525,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011667,
+     "lane_share": {
+      "express-transport-belt": 0.023333,
+      "fast-transport-belt": 0.035,
+      "transport-belt": 0.07
+     },
+     "material": "engine-unit",
+     "per_s": 0.525,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1,
+    2,
+    20
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.525,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 10.5,
+     "surplus": 19.0
+    },
+    {
+     "demand_per_s": 1.05,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 10.5,
+     "surplus": 9.0
+    }
+   ],
+   "kind": "direct",
+   "lane_items": [],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 21,
+   "machines_per_period": 3,
+   "order": 14,
+   "over_target": 0.05,
+   "periods": 7,
+   "rate": 0.525,
+   "rate_per_period": 0.075,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 1
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "engine-unit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:1 x7 direct"
+  },
+  {
+   "base": "1:1:1 x7",
+   "belts": [
+    {
+     "belt_share_fastest": 0.046667,
+     "lane_share": {
+      "express-transport-belt": 0.093333,
+      "fast-transport-belt": 0.14,
+      "transport-belt": 0.28
+     },
+     "material": "iron-plate",
+     "per_s": 2.1,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011667,
+     "lane_share": {
+      "express-transport-belt": 0.023333,
+      "fast-transport-belt": 0.035,
+      "transport-belt": 0.07
+     },
+     "material": "steel-plate",
+     "per_s": 0.525,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011667,
+     "lane_share": {
+      "express-transport-belt": 0.023333,
+      "fast-transport-belt": 0.035,
+      "transport-belt": 0.07
+     },
+     "material": "engine-unit",
+     "per_s": 0.525,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1,
+    2,
+    20
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.525,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.003333,
+      "fast-transport-belt": 0.005,
+      "transport-belt": 0.01
+     },
+     "on": "lane",
+     "supply_per_s": 10.5,
+     "surplus": 19.0
+    },
+    {
+     "demand_per_s": 1.05,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.006667,
+      "fast-transport-belt": 0.01,
+      "transport-belt": 0.02
+     },
+     "on": "lane",
+     "supply_per_s": 10.5,
+     "surplus": 9.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "iron-gear-wheel",
+    "pipe"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 21,
+   "machines_per_period": 3,
+   "order": 15,
+   "over_target": 0.05,
+   "periods": 7,
+   "rate": 0.525,
+   "rate_per_period": 0.075,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "engine-unit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:1 x7 lanes=iron-gear-wheel+pipe"
+  }
+ ]
+}

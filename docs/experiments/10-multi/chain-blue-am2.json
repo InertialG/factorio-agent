@@ -1,0 +1,719 @@
+{
+ "excluded": [],
+ "format": "fgen-chain-question/1",
+ "levels": [
+  {
+   "belts": [
+    "transport-belt"
+   ],
+   "covers": [
+    "reach"
+   ],
+   "inserters": [
+    "fast-inserter",
+    "long-handed-inserter"
+   ],
+   "level": "reach",
+   "poles": [
+    "small-electric-pole"
+   ],
+   "undergrounds": []
+  },
+  {
+   "belts": [
+    "transport-belt",
+    "express-transport-belt",
+    "fast-transport-belt"
+   ],
+   "covers": [
+    "no-underground"
+   ],
+   "inserters": [
+    "fast-inserter",
+    "bulk-inserter",
+    "inserter",
+    "long-handed-inserter"
+   ],
+   "level": "no-underground",
+   "poles": [
+    "small-electric-pole",
+    "big-electric-pole",
+    "medium-electric-pole",
+    "substation"
+   ],
+   "undergrounds": []
+  },
+  {
+   "belts": [
+    "transport-belt",
+    "express-transport-belt",
+    "fast-transport-belt"
+   ],
+   "covers": [
+    "full"
+   ],
+   "inserters": [
+    "fast-inserter",
+    "bulk-inserter",
+    "inserter",
+    "long-handed-inserter"
+   ],
+   "level": "full",
+   "poles": [
+    "small-electric-pole",
+    "big-electric-pole",
+    "medium-electric-pole",
+    "substation"
+   ],
+   "undergrounds": [
+    "express-underground-belt",
+    "fast-underground-belt",
+    "underground-belt"
+   ]
+  }
+ ],
+ "machine": "assembling-machine-2",
+ "machines": [
+  {
+   "crafting_speed": 0.5,
+   "current": false,
+   "fewest_machines": 12,
+   "machine": "assembling-machine-1",
+   "types": [
+    {
+     "machines": 12,
+     "machines_per_period": 4,
+     "periods": 3,
+     "rate": 0.5,
+     "type": "4 x3 direct"
+    },
+    {
+     "machines": 12,
+     "machines_per_period": 3,
+     "periods": 4,
+     "rate": 0.5,
+     "type": "3 x4 direct"
+    },
+    {
+     "machines": 12,
+     "machines_per_period": 2,
+     "periods": 6,
+     "rate": 0.5,
+     "type": "2 x6 direct"
+    },
+    {
+     "machines": 12,
+     "machines_per_period": 1,
+     "periods": 12,
+     "rate": 0.5,
+     "type": "1 x12 direct"
+    }
+   ]
+  },
+  {
+   "crafting_speed": 0.75,
+   "current": true,
+   "fewest_machines": 8,
+   "machine": "assembling-machine-2",
+   "types": [
+    {
+     "machines": 8,
+     "machines_per_period": 4,
+     "periods": 2,
+     "rate": 0.5,
+     "type": "4 x2 direct"
+    },
+    {
+     "machines": 8,
+     "machines_per_period": 2,
+     "periods": 4,
+     "rate": 0.5,
+     "type": "2 x4 direct"
+    },
+    {
+     "machines": 8,
+     "machines_per_period": 1,
+     "periods": 8,
+     "rate": 0.5,
+     "type": "1 x8 direct"
+    },
+    {
+     "machines": 9,
+     "machines_per_period": 3,
+     "periods": 3,
+     "rate": 0.5625,
+     "type": "3 x3 direct"
+    }
+   ]
+  },
+  {
+   "crafting_speed": 1.25,
+   "current": false,
+   "fewest_machines": 5,
+   "machine": "assembling-machine-3",
+   "types": [
+    {
+     "machines": 5,
+     "machines_per_period": 1,
+     "periods": 5,
+     "rate": 0.520833,
+     "type": "1 x5 direct"
+    },
+    {
+     "machines": 6,
+     "machines_per_period": 3,
+     "periods": 2,
+     "rate": 0.625,
+     "type": "3 x2 direct"
+    },
+    {
+     "machines": 6,
+     "machines_per_period": 2,
+     "periods": 3,
+     "rate": 0.625,
+     "type": "2 x3 direct"
+    },
+    {
+     "machines": 8,
+     "machines_per_period": 4,
+     "periods": 2,
+     "rate": 0.833333,
+     "type": "4 x2 direct"
+    }
+   ]
+  }
+ ],
+ "palette": {
+  "belts": [
+   {
+    "items_per_s": 15.0,
+    "lane_items_per_s": 7.5,
+    "name": "transport-belt"
+   },
+   {
+    "items_per_s": 45.0,
+    "lane_items_per_s": 22.5,
+    "name": "express-transport-belt"
+   },
+   {
+    "items_per_s": 30.0,
+    "lane_items_per_s": 15.0,
+    "name": "fast-transport-belt"
+   }
+  ],
+  "inserters": [
+   {
+    "items_per_s": 2.4,
+    "name": "fast-inserter",
+    "reach": 1
+   },
+   {
+    "items_per_s": 2.4,
+    "name": "bulk-inserter",
+    "reach": 1
+   },
+   {
+    "items_per_s": 0.84,
+    "name": "inserter",
+    "reach": 1
+   },
+   {
+    "items_per_s": 1.2,
+    "name": "long-handed-inserter",
+    "reach": 2
+   }
+  ],
+  "poles": [
+   "small-electric-pole",
+   "big-electric-pole",
+   "medium-electric-pole",
+   "substation"
+  ],
+  "undergrounds": [
+   {
+    "max_distance": 9,
+    "name": "express-underground-belt"
+   },
+   {
+    "max_distance": 7,
+    "name": "fast-underground-belt"
+   },
+   {
+    "max_distance": 5,
+    "name": "underground-belt"
+   }
+  ]
+ },
+ "params": {
+  "backend": "cpsat",
+  "belt": "transport-belt",
+  "belt_inputs": [
+   "engine-unit",
+   "advanced-circuit"
+  ],
+  "exclude": [],
+  "extra_inserters": [],
+  "inserter": "fast-inserter",
+  "intermediates": "auto",
+  "layout": "solver",
+  "machine": "assembling-machine-2",
+  "max_consumers": 4,
+  "max_lane_consumers": 12,
+  "mirror": false,
+  "palette": "full",
+  "pipe": "pipe",
+  "pipe_to_ground": "pipe-to-ground",
+  "pole": "small-electric-pole",
+  "preset": "compact",
+  "prove": false,
+  "recipe": "chemical-science-pack",
+  "target_rate": 0.5,
+  "time_limit": 60.0
+ },
+ "recipe": "chemical-science-pack",
+ "selection": {
+  "levels": "sub-palette levels to open, of ['reach', 'no-underground', 'full']; empty = every one",
+  "machine": "the chain's machine (params 'machine'), one of `machines`: each has its own period types; `types` above are the current machine's",
+  "members": "exact members '<type> <level>'; empty = every type x level",
+  "period_types": "type names (or a base 'R x k': every kind of it) to open; empty = every type",
+  "type_rank": "how types compare: 'plans' (default: the first type in this order with a period) or a unit preset of ['cheap', 'compact', 'fewest', 'simple']",
+  "unit_presets": {
+   "cheap": [
+    "cost",
+    "area",
+    "poles",
+    "inserters"
+   ],
+   "compact": [
+    "area",
+    "poles",
+    "inserters",
+    "cost"
+   ],
+   "fewest": [
+    "machines",
+    "area",
+    "poles",
+    "inserters"
+   ],
+   "simple": [
+    "kinds",
+    "area",
+    "poles",
+    "inserters"
+   ]
+  }
+ },
+ "static_bounds": {
+  "max_height": 16,
+  "max_width": 32
+ },
+ "static_budget": 32000000,
+ "target_rate": 0.5,
+ "types": [
+  {
+   "base": "4 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "advanced-circuit",
+     "per_s": 0.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "engine-unit",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1
+   ],
+   "intermediates": [],
+   "kind": "direct",
+   "lane_items": [],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 8,
+   "machines_per_period": 4,
+   "order": 0,
+   "over_target": 0.0,
+   "periods": 2,
+   "rate": 0.5,
+   "rate_per_period": 0.25,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 4,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "4 x2 direct"
+  },
+  {
+   "base": "2 x4",
+   "belts": [
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "advanced-circuit",
+     "per_s": 0.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "engine-unit",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1
+   ],
+   "intermediates": [],
+   "kind": "direct",
+   "lane_items": [],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 8,
+   "machines_per_period": 2,
+   "order": 1,
+   "over_target": 0.0,
+   "periods": 4,
+   "rate": 0.5,
+   "rate_per_period": 0.125,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 2,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "2 x4 direct"
+  },
+  {
+   "base": "1 x8",
+   "belts": [
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "advanced-circuit",
+     "per_s": 0.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "engine-unit",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1
+   ],
+   "intermediates": [],
+   "kind": "direct",
+   "lane_items": [],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 8,
+   "machines_per_period": 1,
+   "order": 2,
+   "over_target": 0.0,
+   "periods": 8,
+   "rate": 0.5,
+   "rate_per_period": 0.0625,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1 x8 direct"
+  },
+  {
+   "base": "3 x3",
+   "belts": [
+    {
+     "belt_share_fastest": 0.01875,
+     "lane_share": {
+      "express-transport-belt": 0.0375,
+      "fast-transport-belt": 0.05625,
+      "transport-belt": 0.1125
+     },
+     "material": "advanced-circuit",
+     "per_s": 0.84375,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.0125,
+     "lane_share": {
+      "express-transport-belt": 0.025,
+      "fast-transport-belt": 0.0375,
+      "transport-belt": 0.075
+     },
+     "material": "engine-unit",
+     "per_s": 0.5625,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.00625,
+     "lane_share": {
+      "express-transport-belt": 0.0125,
+      "fast-transport-belt": 0.01875,
+      "transport-belt": 0.0375
+     },
+     "material": "sulfur",
+     "per_s": 0.28125,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.0125,
+     "lane_share": {
+      "express-transport-belt": 0.025,
+      "fast-transport-belt": 0.0375,
+      "transport-belt": 0.075
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5625,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    1
+   ],
+   "intermediates": [],
+   "kind": "direct",
+   "lane_items": [],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 9,
+   "machines_per_period": 3,
+   "order": 3,
+   "over_target": 0.125,
+   "periods": 3,
+   "rate": 0.5625,
+   "rate_per_period": 0.1875,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 3,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "3 x3 direct"
+  }
+ ]
+}

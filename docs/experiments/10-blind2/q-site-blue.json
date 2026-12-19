@@ -1,0 +1,3265 @@
+{
+ "default_check": [
+  "coal: default coal@(-35,28) is 725 tiles from the nearest crude-oil (crude-oil@(336,429)); the pipeline extent is 320",
+  "copper-ore: default copper-ore@(-2,61) is 658 tiles from the nearest crude-oil (crude-oil@(336,429)); the pipeline extent is 320",
+  "iron-ore: default iron-ore@(-66,35) supplies 4.5/s of the 6/s needed (recipes' lower bound) (short); 7/s of the 6.6/s needed (planned station's contract) -- short of the recipes' demand",
+  "iron-ore: default iron-ore@(-66,35) is 740 tiles from the nearest crude-oil (crude-oil@(336,429)); the pipeline extent is 320"
+ ],
+ "demand": {
+  "fuel_resource": "coal",
+  "meaning": "demand = the recipes' ore (smelting rows' fuel included) + the steam plant's fuel lower bound on the fuel's resource; no chain is solved",
+  "power": {
+   "electric_w_lower_bound": 5780000.0,
+   "fuel": "coal",
+   "fuel_per_s_lower_bound": 1.445,
+   "meaning": "the steam plant's draw from the recipes alone: chain machines and drills at their energy usage in fractional numbers; inserters and rounding to whole machines come with the layout (the planned site's peak is higher)"
+  },
+  "recipes": {
+   "coal": 1.632,
+   "copper-ore": 3.75,
+   "crude-oil": 41.666666666666664,
+   "iron-ore": 6.0
+  }
+ },
+ "order_priority": {
+  "default": [
+   "unit",
+   "placed_neighbours",
+   "linked_rate"
+  ],
+  "meaning": "placement order among the units whose producers are placed: generated units before fixtures, then most placed neighbours, then the largest linked rate; a permutation of these keys"
+ },
+ "patches": {
+  "coal": {
+   "candidates": [
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       -35,
+       28
+      ],
+      [
+       -9,
+       49
+      ]
+     ],
+     "centroid": [
+      -21.8,
+      39.1
+     ],
+     "distance_to_other_candidates": {
+      "copper-ore": [
+       [
+        "copper-ore@(-2,61)",
+        19.0
+       ],
+       [
+        "copper-ore@(-142,200)",
+        242.0
+       ],
+       [
+        "copper-ore@(127,370)",
+        457.0
+       ],
+       [
+        "copper-ore@(-372,397)",
+        641.0
+       ]
+      ],
+      "crude-oil": [
+       [
+        "crude-oil@(336,429)",
+        725.0
+       ],
+       [
+        "crude-oil@(347,463)",
+        770.0
+       ],
+       [
+        "crude-oil@(364,450)",
+        774.0
+       ],
+       [
+        "crude-oil@(410,475)",
+        845.0
+       ],
+       [
+        "crude-oil@(436,493)",
+        889.0
+       ]
+      ],
+      "iron-ore": [
+       [
+        "iron-ore@(-66,35)",
+        3.0
+       ],
+       [
+        "iron-ore@(-1,-230)",
+        250.0
+       ],
+       [
+        "iron-ore@(101,192)",
+        253.0
+       ],
+       [
+        "iron-ore@(277,234)",
+        471.0
+       ],
+       [
+        "iron-ore@(465,89)",
+        514.0
+       ],
+       [
+        "iron-ore@(488,-138)",
+        638.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 33.4,
+     "fluid_resources": {
+      "crude-oil": {
+       "distance": 725.0,
+       "exceeds_pipeline_extent": true,
+       "nearest": "crude-oil@(336,429)",
+       "pipeline_extent": 320
+      }
+     },
+     "id": "coal@(-35,28)",
+     "mining_at_demand": {
+      "belt_rate": 3.5,
+      "demand": 3.077,
+      "drills": 7,
+      "dropped_by_reason": {
+       "belt_rate_cap": 5,
+       "low_ore": 34,
+       "max_belts": 18
+      },
+      "est_depletion_s": 130413.71428571429,
+      "first_dry_s_lower_bound": 7407.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 14400
+      },
+      "window_s": 7200.0
+     },
+     "mining_at_planned": {
+      "belt_rate": 6.5,
+      "demand": 6.037100000000001,
+      "drills": 13,
+      "dropped_by_reason": {
+       "belt_rate_cap": 7,
+       "low_ore": 5,
+       "max_belts": 37
+      },
+      "est_depletion_s": 70222.76923076923,
+      "first_dry_s_lower_bound": 621.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 300
+      },
+      "window_s": 600.0
+     },
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "coal",
+     "size": [
+      27,
+      22
+     ],
+     "supplies": "supplies 3.5/s of the 3.077/s needed (recipes' lower bound); 6.5/s of the 6.0371/s needed (planned station's contract)",
+     "tiles": 423,
+     "total_amount": 456448,
+     "water_tiles_within_45": 0
+    },
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       232,
+       170
+      ],
+      [
+       262,
+       196
+      ]
+     ],
+     "centroid": [
+      247.6,
+      184.6
+     ],
+     "distance_to_other_candidates": {
+      "copper-ore": [
+       [
+        "copper-ore@(-2,61)",
+        295.0
+       ],
+       [
+        "copper-ore@(-142,200)",
+        362.0
+       ],
+       [
+        "copper-ore@(127,370)",
+        242.0
+       ],
+       [
+        "copper-ore@(-372,397)",
+        761.0
+       ]
+      ],
+      "crude-oil": [
+       [
+        "crude-oil@(336,429)",
+        307.0
+       ],
+       [
+        "crude-oil@(347,463)",
+        352.0
+       ],
+       [
+        "crude-oil@(364,450)",
+        356.0
+       ],
+       [
+        "crude-oil@(410,475)",
+        427.0
+       ],
+       [
+        "crude-oil@(436,493)",
+        471.0
+       ]
+      ],
+      "iron-ore": [
+       [
+        "iron-ore@(-66,35)",
+        377.0
+       ],
+       [
+        "iron-ore@(-1,-230)",
+        601.0
+       ],
+       [
+        "iron-ore@(101,192)",
+        100.0
+       ],
+       [
+        "iron-ore@(277,234)",
+        53.0
+       ],
+       [
+        "iron-ore@(465,89)",
+        245.0
+       ],
+       [
+        "iron-ore@(488,-138)",
+        509.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 295.3,
+     "fluid_resources": {
+      "crude-oil": {
+       "distance": 307.0,
+       "exceeds_pipeline_extent": false,
+       "nearest": "crude-oil@(336,429)",
+       "pipeline_extent": 320
+      }
+     },
+     "id": "coal@(232,170)",
+     "mining_at_demand": {
+      "belt_rate": 3.5,
+      "demand": 3.077,
+      "drills": 7,
+      "dropped_by_reason": {
+       "belt_rate_cap": 13,
+       "low_ore": 28,
+       "max_belts": 39
+      },
+      "est_depletion_s": 874090.8571428572,
+      "first_dry_s_lower_bound": 10060.5,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 14400
+      },
+      "window_s": 7200.0
+     },
+     "mining_at_planned": {
+      "belt_rate": 6.5,
+      "demand": 6.037100000000001,
+      "drills": 13,
+      "dropped_by_reason": {
+       "belt_rate_cap": 9,
+       "max_belts": 62
+      },
+      "est_depletion_s": 470664.3076923077,
+      "first_dry_s_lower_bound": 3469.5,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 300
+      },
+      "window_s": 600.0
+     },
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "coal",
+     "size": [
+      31,
+      27
+     ],
+     "supplies": "supplies 3.5/s of the 3.077/s needed (recipes' lower bound); 6.5/s of the 6.0371/s needed (planned station's contract)",
+     "tiles": 602,
+     "total_amount": 3059318,
+     "water_tiles_within_45": 0
+    },
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       -415,
+       -94
+      ],
+      [
+       -388,
+       -67
+      ]
+     ],
+     "centroid": [
+      -400.9,
+      -79.7
+     ],
+     "distance_to_other_candidates": {
+      "copper-ore": [
+       [
+        "copper-ore@(-2,61)",
+        514.0
+       ],
+       [
+        "copper-ore@(-142,200)",
+        513.0
+       ],
+       [
+        "copper-ore@(127,370)",
+        952.0
+       ],
+       [
+        "copper-ore@(-372,397)",
+        480.0
+       ]
+      ],
+      "crude-oil": [
+       [
+        "crude-oil@(336,429)",
+        1220.0
+       ],
+       [
+        "crude-oil@(347,463)",
+        1265.0
+       ],
+       [
+        "crude-oil@(364,450)",
+        1269.0
+       ],
+       [
+        "crude-oil@(410,475)",
+        1340.0
+       ],
+       [
+        "crude-oil@(436,493)",
+        1384.0
+       ]
+      ],
+      "iron-ore": [
+       [
+        "iron-ore@(-66,35)",
+        424.0
+       ],
+       [
+        "iron-ore@(-1,-230)",
+        507.0
+       ],
+       [
+        "iron-ore@(101,192)",
+        748.0
+       ],
+       [
+        "iron-ore@(277,234)",
+        966.0
+       ],
+       [
+        "iron-ore@(465,89)",
+        1009.0
+       ],
+       [
+        "iron-ore@(488,-138)",
+        895.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 394.0,
+     "fluid_resources": {
+      "crude-oil": {
+       "distance": 1220.0,
+       "exceeds_pipeline_extent": true,
+       "nearest": "crude-oil@(336,429)",
+       "pipeline_extent": 320
+      }
+     },
+     "id": "coal@(-415,-94)",
+     "mining_at_demand": {
+      "belt_rate": 3.5,
+      "demand": 3.077,
+      "drills": 7,
+      "dropped_by_reason": {
+       "belt_rate_cap": 9,
+       "low_ore": 23,
+       "max_belts": 32
+      },
+      "est_depletion_s": 443263.4285714286,
+      "first_dry_s_lower_bound": 9312.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 14400
+      },
+      "window_s": 7200.0
+     },
+     "mining_at_planned": {
+      "belt_rate": 6.5,
+      "demand": 6.037100000000001,
+      "drills": 13,
+      "dropped_by_reason": {
+       "belt_rate_cap": 6,
+       "max_belts": 53
+      },
+      "est_depletion_s": 238680.3076923077,
+      "first_dry_s_lower_bound": 980.6666666666666,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 600
+      },
+      "window_s": 600.0
+     },
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "coal",
+     "size": [
+      28,
+      28
+     ],
+     "supplies": "supplies 3.5/s of the 3.077/s needed (recipes' lower bound); 6.5/s of the 6.0371/s needed (planned station's contract)",
+     "tiles": 479,
+     "total_amount": 1551422,
+     "water_tiles_within_45": 236
+    },
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       230,
+       -350
+      ],
+      [
+       250,
+       -326
+      ]
+     ],
+     "centroid": [
+      240.6,
+      -337.1
+     ],
+     "distance_to_other_candidates": {
+      "copper-ore": [
+       [
+        "copper-ore@(-2,61)",
+        595.0
+       ],
+       [
+        "copper-ore@(-142,200)",
+        882.0
+       ],
+       [
+        "copper-ore@(127,370)",
+        762.0
+       ],
+       [
+        "copper-ore@(-372,397)",
+        1281.0
+       ]
+      ],
+      "crude-oil": [
+       [
+        "crude-oil@(336,429)",
+        841.0
+       ],
+       [
+        "crude-oil@(347,463)",
+        886.0
+       ],
+       [
+        "crude-oil@(364,450)",
+        890.0
+       ],
+       [
+        "crude-oil@(410,475)",
+        961.0
+       ],
+       [
+        "crude-oil@(436,493)",
+        1005.0
+       ]
+      ],
+      "iron-ore": [
+       [
+        "iron-ore@(-66,35)",
+        629.0
+       ],
+       [
+        "iron-ore@(-1,-230)",
+        311.0
+       ],
+       [
+        "iron-ore@(101,192)",
+        616.0
+       ],
+       [
+        "iron-ore@(277,234)",
+        587.0
+       ],
+       [
+        "iron-ore@(465,89)",
+        630.0
+       ],
+       [
+        "iron-ore@(488,-138)",
+        426.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 402.7,
+     "fluid_resources": {
+      "crude-oil": {
+       "distance": 841.0,
+       "exceeds_pipeline_extent": true,
+       "nearest": "crude-oil@(336,429)",
+       "pipeline_extent": 320
+      }
+     },
+     "id": "coal@(230,-350)",
+     "mining_at_demand": {
+      "belt_rate": 3.5,
+      "demand": 3.077,
+      "drills": 7,
+      "dropped_by_reason": {
+       "belt_rate_cap": 8,
+       "low_ore": 11,
+       "max_belts": 29
+      },
+      "est_depletion_s": 346583.4285714286,
+      "first_dry_s_lower_bound": 7307.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 3600
+      },
+      "window_s": 7200.0
+     },
+     "mining_at_planned": {
+      "belt_rate": 6.5,
+      "demand": 6.037100000000001,
+      "drills": 13,
+      "dropped_by_reason": {
+       "belt_rate_cap": 3,
+       "low_ore": 1,
+       "max_belts": 41
+      },
+      "est_depletion_s": 186621.84615384616,
+      "first_dry_s_lower_bound": 3971.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 300
+      },
+      "window_s": 600.0
+     },
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "coal",
+     "size": [
+      21,
+      25
+     ],
+     "supplies": "supplies 3.5/s of the 3.077/s needed (recipes' lower bound); 6.5/s of the 6.0371/s needed (planned station's contract)",
+     "tiles": 367,
+     "total_amount": 1213042,
+     "water_tiles_within_45": 0
+    },
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       -435,
+       280
+      ],
+      [
+       -417,
+       306
+      ]
+     ],
+     "centroid": [
+      -426.1,
+      294.2
+     ],
+     "distance_to_other_candidates": {
+      "copper-ore": [
+       [
+        "copper-ore@(-2,61)",
+        610.0
+       ],
+       [
+        "copper-ore@(-142,200)",
+        343.0
+       ],
+       [
+        "copper-ore@(127,370)",
+        608.0
+       ],
+       [
+        "copper-ore@(-372,397)",
+        136.0
+       ]
+      ],
+      "crude-oil": [
+       [
+        "crude-oil@(336,429)",
+        876.0
+       ],
+       [
+        "crude-oil@(347,463)",
+        921.0
+       ],
+       [
+        "crude-oil@(364,450)",
+        925.0
+       ],
+       [
+        "crude-oil@(410,475)",
+        996.0
+       ],
+       [
+        "crude-oil@(436,493)",
+        1040.0
+       ]
+      ],
+      "iron-ore": [
+       [
+        "iron-ore@(-66,35)",
+        568.0
+       ],
+       [
+        "iron-ore@(-1,-230)",
+        910.0
+       ],
+       [
+        "iron-ore@(101,192)",
+        577.0
+       ],
+       [
+        "iron-ore@(277,234)",
+        713.0
+       ],
+       [
+        "iron-ore@(465,89)",
+        1034.0
+       ],
+       [
+        "iron-ore@(488,-138)",
+        1298.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 508.4,
+     "fluid_resources": {
+      "crude-oil": {
+       "distance": 876.0,
+       "exceeds_pipeline_extent": true,
+       "nearest": "crude-oil@(336,429)",
+       "pipeline_extent": 320
+      }
+     },
+     "id": "coal@(-435,280)",
+     "mining_at_demand": {
+      "belt_rate": 3.5,
+      "demand": 3.077,
+      "drills": 7,
+      "dropped_by_reason": {
+       "belt_rate_cap": 7,
+       "low_ore": 11,
+       "max_belts": 27
+      },
+      "est_depletion_s": 359736.85714285716,
+      "first_dry_s_lower_bound": 12795.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 7200
+      },
+      "window_s": 7200.0
+     },
+     "mining_at_planned": {
+      "belt_rate": 6.5,
+      "demand": 6.037100000000001,
+      "drills": 13,
+      "dropped_by_reason": {
+       "belt_rate_cap": 3,
+       "low_ore": 4,
+       "max_belts": 33
+      },
+      "est_depletion_s": 193704.46153846153,
+      "first_dry_s_lower_bound": 1452.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 1200
+      },
+      "window_s": 600.0
+     },
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "coal",
+     "size": [
+      19,
+      27
+     ],
+     "supplies": "supplies 3.5/s of the 3.077/s needed (recipes' lower bound); 6.5/s of the 6.0371/s needed (planned station's contract)",
+     "tiles": 332,
+     "total_amount": 1259079,
+     "water_tiles_within_45": 0
+    }
+   ],
+   "default": "coal@(-35,28)",
+   "demand": 3.077,
+   "planned_demand": 6.037100000000001
+  },
+  "copper-ore": {
+   "candidates": [
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       -2,
+       61
+      ],
+      [
+       22,
+       85
+      ]
+     ],
+     "centroid": [
+      10.7,
+      74.4
+     ],
+     "distance_to_other_candidates": {
+      "coal": [
+       [
+        "coal@(-35,28)",
+        19.0
+       ],
+       [
+        "coal@(232,170)",
+        295.0
+       ],
+       [
+        "coal@(-415,-94)",
+        514.0
+       ],
+       [
+        "coal@(230,-350)",
+        595.0
+       ],
+       [
+        "coal@(-435,280)",
+        610.0
+       ]
+      ],
+      "crude-oil": [
+       [
+        "crude-oil@(336,429)",
+        658.0
+       ],
+       [
+        "crude-oil@(347,463)",
+        703.0
+       ],
+       [
+        "crude-oil@(364,450)",
+        707.0
+       ],
+       [
+        "crude-oil@(410,475)",
+        778.0
+       ],
+       [
+        "crude-oil@(436,493)",
+        822.0
+       ]
+      ],
+      "iron-ore": [
+       [
+        "iron-ore@(-66,35)",
+        36.0
+       ],
+       [
+        "iron-ore@(-1,-230)",
+        275.0
+       ],
+       [
+        "iron-ore@(101,192)",
+        186.0
+       ],
+       [
+        "iron-ore@(277,234)",
+        404.0
+       ],
+       [
+        "iron-ore@(465,89)",
+        447.0
+       ],
+       [
+        "iron-ore@(488,-138)",
+        640.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 62.1,
+     "fluid_resources": {
+      "crude-oil": {
+       "distance": 658.0,
+       "exceeds_pipeline_extent": true,
+       "nearest": "crude-oil@(336,429)",
+       "pipeline_extent": 320
+      }
+     },
+     "id": "copper-ore@(-2,61)",
+     "mining_at_demand": {
+      "belt_rate": 4.0,
+      "demand": 3.75,
+      "drills": 8,
+      "dropped_by_reason": {
+       "belt_rate_cap": 3,
+       "low_ore": 36,
+       "max_belts": 15
+      },
+      "est_depletion_s": 91854.0,
+      "first_dry_s_lower_bound": 7805.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 14400
+      },
+      "window_s": 7200.0
+     },
+     "mining_at_planned": {
+      "belt_rate": 4.5,
+      "demand": 4.125,
+      "drills": 9,
+      "dropped_by_reason": {
+       "belt_rate_cap": 8,
+       "low_ore": 12,
+       "max_belts": 34
+      },
+      "est_depletion_s": 81648.0,
+      "first_dry_s_lower_bound": 1081.5,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 1200
+      },
+      "window_s": 600.0
+     },
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "copper-ore",
+     "size": [
+      25,
+      25
+     ],
+     "supplies": "supplies 4/s of the 3.75/s needed (recipes' lower bound); 4.5/s of the 4.125/s needed (planned station's contract)",
+     "tiles": 428,
+     "total_amount": 367416,
+     "water_tiles_within_45": 315
+    },
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       -142,
+       200
+      ],
+      [
+       -126,
+       212
+      ]
+     ],
+     "centroid": [
+      -133.3,
+      206.7
+     ],
+     "distance_to_other_candidates": {
+      "coal": [
+       [
+        "coal@(-35,28)",
+        242.0
+       ],
+       [
+        "coal@(232,170)",
+        362.0
+       ],
+       [
+        "coal@(-415,-94)",
+        513.0
+       ],
+       [
+        "coal@(230,-350)",
+        882.0
+       ],
+       [
+        "coal@(-435,280)",
+        343.0
+       ]
+      ],
+      "crude-oil": [
+       [
+        "crude-oil@(336,429)",
+        679.0
+       ],
+       [
+        "crude-oil@(347,463)",
+        724.0
+       ],
+       [
+        "crude-oil@(364,450)",
+        728.0
+       ],
+       [
+        "crude-oil@(410,475)",
+        799.0
+       ],
+       [
+        "crude-oil@(436,493)",
+        843.0
+       ]
+      ],
+      "iron-ore": [
+       [
+        "iron-ore@(-66,35)",
+        197.0
+       ],
+       [
+        "iron-ore@(-1,-230)",
+        539.0
+       ],
+       [
+        "iron-ore@(101,192)",
+        227.0
+       ],
+       [
+        "iron-ore@(277,234)",
+        425.0
+       ],
+       [
+        "iron-ore@(465,89)",
+        663.0
+       ],
+       [
+        "iron-ore@(488,-138)",
+        927.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 239.3,
+     "fluid_resources": {
+      "crude-oil": {
+       "distance": 679.0,
+       "exceeds_pipeline_extent": true,
+       "nearest": "crude-oil@(336,429)",
+       "pipeline_extent": 320
+      }
+     },
+     "id": "copper-ore@(-142,200)",
+     "mining_at_demand": {
+      "belt_rate": 4.0,
+      "demand": 3.75,
+      "drills": 8,
+      "dropped_by_reason": {
+       "low_ore": 14,
+       "max_belts": 7
+      },
+      "est_depletion_s": 84736.0,
+      "first_dry_s_lower_bound": 11518.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 14400
+      },
+      "window_s": 7200.0
+     },
+     "mining_at_planned": {
+      "belt_rate": 4.5,
+      "demand": 4.125,
+      "drills": 9,
+      "dropped_by_reason": {
+       "belt_rate_cap": 4,
+       "max_belts": 15
+      },
+      "est_depletion_s": 75320.88888888889,
+      "first_dry_s_lower_bound": 701.5,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 600
+      },
+      "window_s": 600.0
+     },
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "copper-ore",
+     "size": [
+      17,
+      13
+     ],
+     "supplies": "supplies 4/s of the 3.75/s needed (recipes' lower bound); 4.5/s of the 4.125/s needed (planned station's contract)",
+     "tiles": 168,
+     "total_amount": 338944,
+     "water_tiles_within_45": 0
+    },
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       127,
+       370
+      ],
+      [
+       164,
+       413
+      ]
+     ],
+     "centroid": [
+      145.6,
+      393.0
+     ],
+     "distance_to_other_candidates": {
+      "coal": [
+       [
+        "coal@(-35,28)",
+        457.0
+       ],
+       [
+        "coal@(232,170)",
+        242.0
+       ],
+       [
+        "coal@(-415,-94)",
+        952.0
+       ],
+       [
+        "coal@(230,-350)",
+        762.0
+       ],
+       [
+        "coal@(-435,280)",
+        608.0
+       ]
+      ],
+      "crude-oil": [
+       [
+        "crude-oil@(336,429)",
+        188.0
+       ],
+       [
+        "crude-oil@(347,463)",
+        233.0
+       ],
+       [
+        "crude-oil@(364,450)",
+        237.0
+       ],
+       [
+        "crude-oil@(410,475)",
+        308.0
+       ],
+       [
+        "crude-oil@(436,493)",
+        352.0
+       ]
+      ],
+      "iron-ore": [
+       [
+        "iron-ore@(-66,35)",
+        472.0
+       ],
+       [
+        "iron-ore@(-1,-230)",
+        696.0
+       ],
+       [
+        "iron-ore@(101,192)",
+        149.0
+       ],
+       [
+        "iron-ore@(277,234)",
+        222.0
+       ],
+       [
+        "iron-ore@(465,89)",
+        543.0
+       ],
+       [
+        "iron-ore@(488,-138)",
+        807.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 399.2,
+     "fluid_resources": {
+      "crude-oil": {
+       "distance": 188.0,
+       "exceeds_pipeline_extent": false,
+       "nearest": "crude-oil@(336,429)",
+       "pipeline_extent": 320
+      }
+     },
+     "id": "copper-ore@(127,370)",
+     "mining_at_demand": {
+      "belt_rate": 4.0,
+      "demand": 3.75,
+      "drills": 8,
+      "dropped_by_reason": {
+       "belt_rate_cap": 17,
+       "low_ore": 23,
+       "max_belts": 95
+      },
+      "est_depletion_s": 1339428.75,
+      "first_dry_s_lower_bound": 7510.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 7200
+      },
+      "window_s": 7200.0
+     },
+     "mining_at_planned": {
+      "belt_rate": 4.5,
+      "demand": 4.125,
+      "drills": 9,
+      "dropped_by_reason": {
+       "belt_rate_cap": 19,
+       "max_belts": 121
+      },
+      "est_depletion_s": 1190603.3333333333,
+      "first_dry_s_lower_bound": 2049.5,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 0
+      },
+      "window_s": 600.0
+     },
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "copper-ore",
+     "size": [
+      38,
+      44
+     ],
+     "supplies": "supplies 4/s of the 3.75/s needed (recipes' lower bound); 4.5/s of the 4.125/s needed (planned station's contract)",
+     "tiles": 1143,
+     "total_amount": 5357715,
+     "water_tiles_within_45": 0
+    },
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       -372,
+       397
+      ],
+      [
+       -328,
+       435
+      ]
+     ],
+     "centroid": [
+      -349.8,
+      416.9
+     ],
+     "distance_to_other_candidates": {
+      "coal": [
+       [
+        "coal@(-35,28)",
+        641.0
+       ],
+       [
+        "coal@(232,170)",
+        761.0
+       ],
+       [
+        "coal@(-415,-94)",
+        480.0
+       ],
+       [
+        "coal@(230,-350)",
+        1281.0
+       ],
+       [
+        "coal@(-435,280)",
+        136.0
+       ]
+      ],
+      "crude-oil": [
+       [
+        "crude-oil@(336,429)",
+        664.0
+       ],
+       [
+        "crude-oil@(347,463)",
+        703.0
+       ],
+       [
+        "crude-oil@(364,450)",
+        707.0
+       ],
+       [
+        "crude-oil@(410,475)",
+        778.0
+       ],
+       [
+        "crude-oil@(436,493)",
+        822.0
+       ]
+      ],
+      "iron-ore": [
+       [
+        "iron-ore@(-66,35)",
+        596.0
+       ],
+       [
+        "iron-ore@(-1,-230)",
+        938.0
+       ],
+       [
+        "iron-ore@(101,192)",
+        605.0
+       ],
+       [
+        "iron-ore@(277,234)",
+        741.0
+       ],
+       [
+        "iron-ore@(465,89)",
+        1062.0
+       ],
+       [
+        "iron-ore@(488,-138)",
+        1326.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 524.8,
+     "fluid_resources": {
+      "crude-oil": {
+       "distance": 664.0,
+       "exceeds_pipeline_extent": true,
+       "nearest": "crude-oil@(336,429)",
+       "pipeline_extent": 320
+      }
+     },
+     "id": "copper-ore@(-372,397)",
+     "mining_at_demand": {
+      "belt_rate": 4.0,
+      "demand": 3.75,
+      "drills": 8,
+      "dropped_by_reason": {
+       "belt_rate_cap": 22,
+       "lane_capacity": 1,
+       "low_ore": 19,
+       "max_belts": 95
+      },
+      "est_depletion_s": 1425789.0,
+      "first_dry_s_lower_bound": 8163.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 7200
+      },
+      "window_s": 7200.0
+     },
+     "mining_at_planned": {
+      "belt_rate": 4.5,
+      "demand": 4.125,
+      "drills": 9,
+      "dropped_by_reason": {
+       "belt_rate_cap": 21,
+       "lane_capacity": 4,
+       "max_belts": 120
+      },
+      "est_depletion_s": 1267368.0,
+      "first_dry_s_lower_bound": 708.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 0
+      },
+      "window_s": 600.0
+     },
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "copper-ore",
+     "size": [
+      45,
+      39
+     ],
+     "supplies": "supplies 4/s of the 3.75/s needed (recipes' lower bound); 4.5/s of the 4.125/s needed (planned station's contract)",
+     "tiles": 1177,
+     "total_amount": 5703156,
+     "water_tiles_within_45": 0
+    }
+   ],
+   "default": "copper-ore@(-2,61)",
+   "demand": 3.75,
+   "planned_demand": 4.125
+  },
+  "crude-oil": {
+   "candidates": [
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       336,
+       429
+      ],
+      [
+       360,
+       447
+      ]
+     ],
+     "centroid": [
+      349.3,
+      438.7
+     ],
+     "distance_to_other_candidates": {
+      "coal": [
+       [
+        "coal@(-35,28)",
+        725.0
+       ],
+       [
+        "coal@(232,170)",
+        307.0
+       ],
+       [
+        "coal@(-415,-94)",
+        1220.0
+       ],
+       [
+        "coal@(230,-350)",
+        841.0
+       ],
+       [
+        "coal@(-435,280)",
+        876.0
+       ]
+      ],
+      "copper-ore": [
+       [
+        "copper-ore@(-2,61)",
+        658.0
+       ],
+       [
+        "copper-ore@(-142,200)",
+        679.0
+       ],
+       [
+        "copper-ore@(127,370)",
+        188.0
+       ],
+       [
+        "copper-ore@(-372,397)",
+        664.0
+       ]
+      ],
+      "iron-ore": [
+       [
+        "iron-ore@(-66,35)",
+        740.0
+       ],
+       [
+        "iron-ore@(-1,-230)",
+        964.0
+       ],
+       [
+        "iron-ore@(101,192)",
+        412.0
+       ],
+       [
+        "iron-ore@(277,234)",
+        201.0
+       ],
+       [
+        "iron-ore@(465,89)",
+        406.0
+       ],
+       [
+        "iron-ore@(488,-138)",
+        670.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 557.0,
+     "field_at_demand": {
+      "all_wells": [
+       {
+        "amount": 261596,
+        "rate": 8.7199,
+        "tile": [
+         360,
+         429
+        ]
+       },
+       {
+        "amount": 727362,
+        "rate": 24.2454,
+        "tile": [
+         354,
+         433
+        ]
+       },
+       {
+        "amount": 593921,
+        "rate": 19.7974,
+        "tile": [
+         348,
+         434
+        ]
+       },
+       {
+        "amount": 781204,
+        "rate": 26.0401,
+        "tile": [
+         348,
+         440
+        ]
+       },
+       {
+        "amount": 280722,
+        "rate": 9.3574,
+        "tile": [
+         336,
+         446
+        ]
+       },
+       {
+        "amount": 650249,
+        "rate": 21.675,
+        "tile": [
+         347,
+         447
+        ]
+       }
+      ],
+      "demand": 41.666666666666664,
+      "field_rate": 109.8352,
+      "meets_demand": true,
+      "pipes": 14,
+      "pumpjacks": 2,
+      "rate": 50.2855,
+      "rate_after_window": 45.4855,
+      "wells": [
+       {
+        "amount": 781204,
+        "rate": 26.0401,
+        "rate_end": 23.6401,
+        "tile": [
+         348,
+         440
+        ]
+       },
+       {
+        "amount": 727362,
+        "rate": 24.2454,
+        "rate_end": 21.8454,
+        "tile": [
+         354,
+         433
+        ]
+       }
+      ]
+     },
+     "field_at_planned": {
+      "all_wells": [
+       {
+        "amount": 261596,
+        "rate": 8.7199,
+        "tile": [
+         360,
+         429
+        ]
+       },
+       {
+        "amount": 727362,
+        "rate": 24.2454,
+        "tile": [
+         354,
+         433
+        ]
+       },
+       {
+        "amount": 593921,
+        "rate": 19.7974,
+        "tile": [
+         348,
+         434
+        ]
+       },
+       {
+        "amount": 781204,
+        "rate": 26.0401,
+        "tile": [
+         348,
+         440
+        ]
+       },
+       {
+        "amount": 280722,
+        "rate": 9.3574,
+        "tile": [
+         336,
+         446
+        ]
+       },
+       {
+        "amount": 650249,
+        "rate": 21.675,
+        "tile": [
+         347,
+         447
+        ]
+       }
+      ],
+      "demand": 45.83333333333333,
+      "field_rate": 109.8352,
+      "meets_demand": true,
+      "pipes": 14,
+      "pumpjacks": 2,
+      "rate": 50.2855,
+      "rate_after_window": 49.8855,
+      "wells": [
+       {
+        "amount": 781204,
+        "rate": 26.0401,
+        "rate_end": 25.8401,
+        "tile": [
+         348,
+         440
+        ]
+       },
+       {
+        "amount": 727362,
+        "rate": 24.2454,
+        "rate_end": 24.0454,
+        "tile": [
+         354,
+         433
+        ]
+       }
+      ]
+     },
+     "id": "crude-oil@(336,429)",
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "crude-oil",
+     "size": [
+      25,
+      19
+     ],
+     "supplies": "supplies 45.4855/s of the 41.6667/s needed (recipes' lower bound); 49.8855/s of the 45.8333/s needed (planned station's contract)",
+     "tiles": 6,
+     "total_amount": 3295054,
+     "water_tiles_within_45": 119,
+     "wells": 6
+    },
+    {
+     "blocked_tiles_within_45": 819,
+     "bounds": [
+      [
+       347,
+       463
+      ],
+      [
+       347,
+       463
+      ]
+     ],
+     "centroid": [
+      347.5,
+      463.5
+     ],
+     "distance_to_other_candidates": {
+      "coal": [
+       [
+        "coal@(-35,28)",
+        770.0
+       ],
+       [
+        "coal@(232,170)",
+        352.0
+       ],
+       [
+        "coal@(-415,-94)",
+        1265.0
+       ],
+       [
+        "coal@(230,-350)",
+        886.0
+       ],
+       [
+        "coal@(-435,280)",
+        921.0
+       ]
+      ],
+      "copper-ore": [
+       [
+        "copper-ore@(-2,61)",
+        703.0
+       ],
+       [
+        "copper-ore@(-142,200)",
+        724.0
+       ],
+       [
+        "copper-ore@(127,370)",
+        233.0
+       ],
+       [
+        "copper-ore@(-372,397)",
+        703.0
+       ]
+      ],
+      "iron-ore": [
+       [
+        "iron-ore@(-66,35)",
+        785.0
+       ],
+       [
+        "iron-ore@(-1,-230)",
+        1009.0
+       ],
+       [
+        "iron-ore@(101,192)",
+        457.0
+       ],
+       [
+        "iron-ore@(277,234)",
+        246.0
+       ],
+       [
+        "iron-ore@(465,89)",
+        453.0
+       ],
+       [
+        "iron-ore@(488,-138)",
+        717.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 579.3,
+     "field_at_demand": {
+      "all_wells": [
+       {
+        "amount": 264237,
+        "rate": 8.8079,
+        "tile": [
+         347,
+         463
+        ]
+       }
+      ],
+      "demand": 41.666666666666664,
+      "error": "the field gives 6.408/s at the end of the window, 41.67/s wanted",
+      "field_rate": 8.8079
+     },
+     "field_at_planned": {
+      "all_wells": [
+       {
+        "amount": 264237,
+        "rate": 8.8079,
+        "tile": [
+         347,
+         463
+        ]
+       }
+      ],
+      "demand": 45.83333333333333,
+      "error": "the field gives 8.608/s at the end of the window, 45.83/s wanted",
+      "field_rate": 8.8079
+     },
+     "id": "crude-oil@(347,463)",
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "crude-oil",
+     "size": [
+      1,
+      1
+     ],
+     "supplies": "supplies nothing at the recipes' lower bound 41.6667/s (the field gives 6.408/s at the end of the window, 41.67/s wanted); nothing at the planned station's contract 45.8333/s (the field gives 8.608/s at the end of the window, 45.83/s wanted)",
+     "tiles": 1,
+     "total_amount": 264237,
+     "water_tiles_within_45": 12,
+     "wells": 1
+    },
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       364,
+       450
+      ],
+      [
+       364,
+       450
+      ]
+     ],
+     "centroid": [
+      364.5,
+      450.5
+     ],
+     "distance_to_other_candidates": {
+      "coal": [
+       [
+        "coal@(-35,28)",
+        774.0
+       ],
+       [
+        "coal@(232,170)",
+        356.0
+       ],
+       [
+        "coal@(-415,-94)",
+        1269.0
+       ],
+       [
+        "coal@(230,-350)",
+        890.0
+       ],
+       [
+        "coal@(-435,280)",
+        925.0
+       ]
+      ],
+      "copper-ore": [
+       [
+        "copper-ore@(-2,61)",
+        707.0
+       ],
+       [
+        "copper-ore@(-142,200)",
+        728.0
+       ],
+       [
+        "copper-ore@(127,370)",
+        237.0
+       ],
+       [
+        "copper-ore@(-372,397)",
+        707.0
+       ]
+      ],
+      "iron-ore": [
+       [
+        "iron-ore@(-66,35)",
+        789.0
+       ],
+       [
+        "iron-ore@(-1,-230)",
+        1013.0
+       ],
+       [
+        "iron-ore@(101,192)",
+        461.0
+       ],
+       [
+        "iron-ore@(277,234)",
+        250.0
+       ],
+       [
+        "iron-ore@(465,89)",
+        423.0
+       ],
+       [
+        "iron-ore@(488,-138)",
+        687.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 579.5,
+     "field_at_demand": {
+      "all_wells": [
+       {
+        "amount": 497534,
+        "rate": 16.5845,
+        "tile": [
+         364,
+         450
+        ]
+       }
+      ],
+      "demand": 41.666666666666664,
+      "error": "the field gives 14.18/s at the end of the window, 41.67/s wanted",
+      "field_rate": 16.5845
+     },
+     "field_at_planned": {
+      "all_wells": [
+       {
+        "amount": 497534,
+        "rate": 16.5845,
+        "tile": [
+         364,
+         450
+        ]
+       }
+      ],
+      "demand": 45.83333333333333,
+      "error": "the field gives 16.38/s at the end of the window, 45.83/s wanted",
+      "field_rate": 16.5845
+     },
+     "id": "crude-oil@(364,450)",
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "crude-oil",
+     "size": [
+      1,
+      1
+     ],
+     "supplies": "supplies nothing at the recipes' lower bound 41.6667/s (the field gives 14.18/s at the end of the window, 41.67/s wanted); nothing at the planned station's contract 45.8333/s (the field gives 16.38/s at the end of the window, 45.83/s wanted)",
+     "tiles": 1,
+     "total_amount": 497534,
+     "water_tiles_within_45": 0,
+     "wells": 1
+    },
+    {
+     "blocked_tiles_within_45": 3996,
+     "bounds": [
+      [
+       410,
+       475
+      ],
+      [
+       430,
+       490
+      ]
+     ],
+     "centroid": [
+      419.5,
+      483.5
+     ],
+     "distance_to_other_candidates": {
+      "coal": [
+       [
+        "coal@(-35,28)",
+        845.0
+       ],
+       [
+        "coal@(232,170)",
+        427.0
+       ],
+       [
+        "coal@(-415,-94)",
+        1340.0
+       ],
+       [
+        "coal@(230,-350)",
+        961.0
+       ],
+       [
+        "coal@(-435,280)",
+        996.0
+       ]
+      ],
+      "copper-ore": [
+       [
+        "copper-ore@(-2,61)",
+        778.0
+       ],
+       [
+        "copper-ore@(-142,200)",
+        799.0
+       ],
+       [
+        "copper-ore@(127,370)",
+        308.0
+       ],
+       [
+        "copper-ore@(-372,397)",
+        778.0
+       ]
+      ],
+      "iron-ore": [
+       [
+        "iron-ore@(-66,35)",
+        860.0
+       ],
+       [
+        "iron-ore@(-1,-230)",
+        1084.0
+       ],
+       [
+        "iron-ore@(101,192)",
+        532.0
+       ],
+       [
+        "iron-ore@(277,234)",
+        321.0
+       ],
+       [
+        "iron-ore@(465,89)",
+        382.0
+       ],
+       [
+        "iron-ore@(488,-138)",
+        646.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 634.9,
+     "field_at_demand": {
+      "all_wells": [
+       {
+        "amount": 468376,
+        "rate": 15.6125,
+        "tile": [
+         430,
+         475
+        ]
+       },
+       {
+        "amount": 427180,
+        "rate": 14.2393,
+        "tile": [
+         418,
+         477
+        ]
+       },
+       {
+        "amount": 269370,
+        "rate": 8.979,
+        "tile": [
+         410,
+         485
+        ]
+       },
+       {
+        "amount": 700211,
+        "rate": 23.3404,
+        "tile": [
+         417,
+         488
+        ]
+       },
+       {
+        "amount": 901480,
+        "rate": 30.0493,
+        "tile": [
+         420,
+         490
+        ]
+       }
+      ],
+      "demand": 41.666666666666664,
+      "field_rate": 92.2205,
+      "meets_demand": true,
+      "pipes": 6,
+      "pumpjacks": 2,
+      "rate": 53.3897,
+      "rate_after_window": 48.5897,
+      "wells": [
+       {
+        "amount": 901480,
+        "rate": 30.0493,
+        "rate_end": 27.6493,
+        "tile": [
+         420,
+         490
+        ]
+       },
+       {
+        "amount": 700211,
+        "rate": 23.3404,
+        "rate_end": 20.9404,
+        "tile": [
+         417,
+         488
+        ]
+       }
+      ]
+     },
+     "field_at_planned": {
+      "all_wells": [
+       {
+        "amount": 468376,
+        "rate": 15.6125,
+        "tile": [
+         430,
+         475
+        ]
+       },
+       {
+        "amount": 427180,
+        "rate": 14.2393,
+        "tile": [
+         418,
+         477
+        ]
+       },
+       {
+        "amount": 269370,
+        "rate": 8.979,
+        "tile": [
+         410,
+         485
+        ]
+       },
+       {
+        "amount": 700211,
+        "rate": 23.3404,
+        "tile": [
+         417,
+         488
+        ]
+       },
+       {
+        "amount": 901480,
+        "rate": 30.0493,
+        "tile": [
+         420,
+         490
+        ]
+       }
+      ],
+      "demand": 45.83333333333333,
+      "field_rate": 92.2205,
+      "meets_demand": true,
+      "pipes": 6,
+      "pumpjacks": 2,
+      "rate": 53.3897,
+      "rate_after_window": 52.9897,
+      "wells": [
+       {
+        "amount": 901480,
+        "rate": 30.0493,
+        "rate_end": 29.8493,
+        "tile": [
+         420,
+         490
+        ]
+       },
+       {
+        "amount": 700211,
+        "rate": 23.3404,
+        "rate_end": 23.1404,
+        "tile": [
+         417,
+         488
+        ]
+       }
+      ]
+     },
+     "id": "crude-oil@(410,475)",
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "crude-oil",
+     "size": [
+      21,
+      16
+     ],
+     "supplies": "supplies 48.5897/s of the 41.6667/s needed (recipes' lower bound); 52.9897/s of the 45.8333/s needed (planned station's contract)",
+     "tiles": 5,
+     "total_amount": 2766617,
+     "water_tiles_within_45": 0,
+     "wells": 5
+    },
+    {
+     "blocked_tiles_within_45": 3999,
+     "bounds": [
+      [
+       436,
+       493
+      ],
+      [
+       438,
+       497
+      ]
+     ],
+     "centroid": [
+      437.5,
+      495.5
+     ],
+     "distance_to_other_candidates": {
+      "coal": [
+       [
+        "coal@(-35,28)",
+        889.0
+       ],
+       [
+        "coal@(232,170)",
+        471.0
+       ],
+       [
+        "coal@(-415,-94)",
+        1384.0
+       ],
+       [
+        "coal@(230,-350)",
+        1005.0
+       ],
+       [
+        "coal@(-435,280)",
+        1040.0
+       ]
+      ],
+      "copper-ore": [
+       [
+        "copper-ore@(-2,61)",
+        822.0
+       ],
+       [
+        "copper-ore@(-142,200)",
+        843.0
+       ],
+       [
+        "copper-ore@(127,370)",
+        352.0
+       ],
+       [
+        "copper-ore@(-372,397)",
+        822.0
+       ]
+      ],
+      "iron-ore": [
+       [
+        "iron-ore@(-66,35)",
+        904.0
+       ],
+       [
+        "iron-ore@(-1,-230)",
+        1128.0
+       ],
+       [
+        "iron-ore@(101,192)",
+        576.0
+       ],
+       [
+        "iron-ore@(277,234)",
+        365.0
+       ],
+       [
+        "iron-ore@(465,89)",
+        392.0
+       ],
+       [
+        "iron-ore@(488,-138)",
+        656.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 658.8,
+     "field_at_demand": {
+      "all_wells": [
+       {
+        "amount": 522748,
+        "rate": 17.4249,
+        "tile": [
+         436,
+         493
+        ]
+       },
+       {
+        "amount": 422701,
+        "rate": 14.09,
+        "tile": [
+         438,
+         497
+        ]
+       }
+      ],
+      "demand": 41.666666666666664,
+      "error": "the field gives 26.71/s at the end of the window, 41.67/s wanted",
+      "field_rate": 31.5149
+     },
+     "field_at_planned": {
+      "all_wells": [
+       {
+        "amount": 522748,
+        "rate": 17.4249,
+        "tile": [
+         436,
+         493
+        ]
+       },
+       {
+        "amount": 422701,
+        "rate": 14.09,
+        "tile": [
+         438,
+         497
+        ]
+       }
+      ],
+      "demand": 45.83333333333333,
+      "error": "the field gives 31.11/s at the end of the window, 45.83/s wanted",
+      "field_rate": 31.5149
+     },
+     "id": "crude-oil@(436,493)",
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "crude-oil",
+     "size": [
+      3,
+      5
+     ],
+     "supplies": "supplies nothing at the recipes' lower bound 41.6667/s (the field gives 26.71/s at the end of the window, 41.67/s wanted); nothing at the planned station's contract 45.8333/s (the field gives 31.11/s at the end of the window, 45.83/s wanted)",
+     "tiles": 2,
+     "total_amount": 945449,
+     "water_tiles_within_45": 0,
+     "wells": 2
+    }
+   ],
+   "default": "crude-oil@(336,429)",
+   "demand": 41.666666666666664,
+   "planned_demand": 45.83333333333333
+  },
+  "iron-ore": {
+   "candidates": [
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       -66,
+       35
+      ],
+      [
+       -38,
+       63
+      ]
+     ],
+     "centroid": [
+      -50.1,
+      49.7
+     ],
+     "distance_to_other_candidates": {
+      "coal": [
+       [
+        "coal@(-35,28)",
+        3.0
+       ],
+       [
+        "coal@(232,170)",
+        377.0
+       ],
+       [
+        "coal@(-415,-94)",
+        424.0
+       ],
+       [
+        "coal@(230,-350)",
+        629.0
+       ],
+       [
+        "coal@(-435,280)",
+        568.0
+       ]
+      ],
+      "copper-ore": [
+       [
+        "copper-ore@(-2,61)",
+        36.0
+       ],
+       [
+        "copper-ore@(-142,200)",
+        197.0
+       ],
+       [
+        "copper-ore@(127,370)",
+        472.0
+       ],
+       [
+        "copper-ore@(-372,397)",
+        596.0
+       ]
+      ],
+      "crude-oil": [
+       [
+        "crude-oil@(336,429)",
+        740.0
+       ],
+       [
+        "crude-oil@(347,463)",
+        785.0
+       ],
+       [
+        "crude-oil@(364,450)",
+        789.0
+       ],
+       [
+        "crude-oil@(410,475)",
+        860.0
+       ],
+       [
+        "crude-oil@(436,493)",
+        904.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 53.9,
+     "fluid_resources": {
+      "crude-oil": {
+       "distance": 740.0,
+       "exceeds_pipeline_extent": true,
+       "nearest": "crude-oil@(336,429)",
+       "pipeline_extent": 320
+      }
+     },
+     "id": "iron-ore@(-66,35)",
+     "mining_at_demand": {
+      "belt_rate": 4.5,
+      "demand": 6.0,
+      "drills": 9,
+      "dropped_by_reason": {
+       "low_ore": 46,
+       "max_belts": 3,
+       "mixed_resource": 1
+      },
+      "est_depletion_s": 34884.0,
+      "first_dry_s_lower_bound": 7372.0,
+      "meets_demand": false,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 14400
+      },
+      "window_s": 7200.0
+     },
+     "mining_at_planned": {
+      "belt_rate": 7.0,
+      "demand": 6.6,
+      "drills": 14,
+      "dropped_by_reason": {
+       "belt_rate_cap": 1,
+       "low_ore": 15,
+       "max_belts": 24,
+       "mixed_resource": 10
+      },
+      "est_depletion_s": 22425.428571428572,
+      "first_dry_s_lower_bound": 1007.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 300
+      },
+      "window_s": 600.0
+     },
+     "mixed_ore_tiles_at_edge": 197,
+     "resource": "iron-ore",
+     "size": [
+      29,
+      29
+     ],
+     "supplies": "supplies 4.5/s of the 6/s needed (recipes' lower bound) (short); 7/s of the 6.6/s needed (planned station's contract)",
+     "tiles": 352,
+     "total_amount": 156978,
+     "water_tiles_within_45": 0
+    },
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       -1,
+       -230
+      ],
+      [
+       15,
+       -214
+      ]
+     ],
+     "centroid": [
+      7.5,
+      -221.8
+     ],
+     "distance_to_other_candidates": {
+      "coal": [
+       [
+        "coal@(-35,28)",
+        250.0
+       ],
+       [
+        "coal@(232,170)",
+        601.0
+       ],
+       [
+        "coal@(-415,-94)",
+        507.0
+       ],
+       [
+        "coal@(230,-350)",
+        311.0
+       ],
+       [
+        "coal@(-435,280)",
+        910.0
+       ]
+      ],
+      "copper-ore": [
+       [
+        "copper-ore@(-2,61)",
+        275.0
+       ],
+       [
+        "copper-ore@(-142,200)",
+        539.0
+       ],
+       [
+        "copper-ore@(127,370)",
+        696.0
+       ],
+       [
+        "copper-ore@(-372,397)",
+        938.0
+       ]
+      ],
+      "crude-oil": [
+       [
+        "crude-oil@(336,429)",
+        964.0
+       ],
+       [
+        "crude-oil@(347,463)",
+        1009.0
+       ],
+       [
+        "crude-oil@(364,450)",
+        1013.0
+       ],
+       [
+        "crude-oil@(410,475)",
+        1084.0
+       ],
+       [
+        "crude-oil@(436,493)",
+        1128.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 213.5,
+     "fluid_resources": {
+      "crude-oil": {
+       "distance": 964.0,
+       "exceeds_pipeline_extent": true,
+       "nearest": "crude-oil@(336,429)",
+       "pipeline_extent": 320
+      }
+     },
+     "id": "iron-ore@(-1,-230)",
+     "mining_at_demand": {
+      "belt_rate": 6.0,
+      "demand": 6.0,
+      "drills": 12,
+      "dropped_by_reason": {
+       "low_ore": 6,
+       "max_belts": 17
+      },
+      "est_depletion_s": 86290.16666666667,
+      "first_dry_s_lower_bound": 7722.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 3600
+      },
+      "window_s": 7200.0
+     },
+     "mining_at_planned": {
+      "belt_rate": 7.0,
+      "demand": 6.6,
+      "drills": 14,
+      "dropped_by_reason": {
+       "max_belts": 23
+      },
+      "est_depletion_s": 73963.0,
+      "first_dry_s_lower_bound": 1005.5,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 0
+      },
+      "window_s": 600.0
+     },
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "iron-ore",
+     "size": [
+      17,
+      17
+     ],
+     "supplies": "supplies 6/s of the 6/s needed (recipes' lower bound); 7/s of the 6.6/s needed (planned station's contract)",
+     "tiles": 227,
+     "total_amount": 517741,
+     "water_tiles_within_45": 0
+    },
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       101,
+       192
+      ],
+      [
+       132,
+       221
+      ]
+     ],
+     "centroid": [
+      116.0,
+      206.1
+     ],
+     "distance_to_other_candidates": {
+      "coal": [
+       [
+        "coal@(-35,28)",
+        253.0
+       ],
+       [
+        "coal@(232,170)",
+        100.0
+       ],
+       [
+        "coal@(-415,-94)",
+        748.0
+       ],
+       [
+        "coal@(230,-350)",
+        616.0
+       ],
+       [
+        "coal@(-435,280)",
+        577.0
+       ]
+      ],
+      "copper-ore": [
+       [
+        "copper-ore@(-2,61)",
+        186.0
+       ],
+       [
+        "copper-ore@(-142,200)",
+        227.0
+       ],
+       [
+        "copper-ore@(127,370)",
+        149.0
+       ],
+       [
+        "copper-ore@(-372,397)",
+        605.0
+       ]
+      ],
+      "crude-oil": [
+       [
+        "crude-oil@(336,429)",
+        412.0
+       ],
+       [
+        "crude-oil@(347,463)",
+        457.0
+       ],
+       [
+        "crude-oil@(364,450)",
+        461.0
+       ],
+       [
+        "crude-oil@(410,475)",
+        532.0
+       ],
+       [
+        "crude-oil@(436,493)",
+        576.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 221.3,
+     "fluid_resources": {
+      "crude-oil": {
+       "distance": 412.0,
+       "exceeds_pipeline_extent": true,
+       "nearest": "crude-oil@(336,429)",
+       "pipeline_extent": 320
+      }
+     },
+     "id": "iron-ore@(101,192)",
+     "mining_at_demand": {
+      "belt_rate": 6.0,
+      "demand": 6.0,
+      "drills": 12,
+      "dropped_by_reason": {
+       "belt_rate_cap": 8,
+       "low_ore": 18,
+       "max_belts": 53
+      },
+      "est_depletion_s": 368134.6666666667,
+      "first_dry_s_lower_bound": 8326.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 7200
+      },
+      "window_s": 7200.0
+     },
+     "mining_at_planned": {
+      "belt_rate": 7.0,
+      "demand": 6.6,
+      "drills": 14,
+      "dropped_by_reason": {
+       "belt_rate_cap": 8,
+       "low_ore": 3,
+       "max_belts": 62
+      },
+      "est_depletion_s": 315544.0,
+      "first_dry_s_lower_bound": 4219.333333333333,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 1200
+      },
+      "window_s": 600.0
+     },
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "iron-ore",
+     "size": [
+      32,
+      30
+     ],
+     "supplies": "supplies 6/s of the 6/s needed (recipes' lower bound); 7/s of the 6.6/s needed (planned station's contract)",
+     "tiles": 674,
+     "total_amount": 2208808,
+     "water_tiles_within_45": 0
+    },
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       277,
+       234
+      ],
+      [
+       303,
+       261
+      ]
+     ],
+     "centroid": [
+      290.2,
+      246.8
+     ],
+     "distance_to_other_candidates": {
+      "coal": [
+       [
+        "coal@(-35,28)",
+        471.0
+       ],
+       [
+        "coal@(232,170)",
+        53.0
+       ],
+       [
+        "coal@(-415,-94)",
+        966.0
+       ],
+       [
+        "coal@(230,-350)",
+        587.0
+       ],
+       [
+        "coal@(-435,280)",
+        713.0
+       ]
+      ],
+      "copper-ore": [
+       [
+        "copper-ore@(-2,61)",
+        404.0
+       ],
+       [
+        "copper-ore@(-142,200)",
+        425.0
+       ],
+       [
+        "copper-ore@(127,370)",
+        222.0
+       ],
+       [
+        "copper-ore@(-372,397)",
+        741.0
+       ]
+      ],
+      "crude-oil": [
+       [
+        "crude-oil@(336,429)",
+        201.0
+       ],
+       [
+        "crude-oil@(347,463)",
+        246.0
+       ],
+       [
+        "crude-oil@(364,450)",
+        250.0
+       ],
+       [
+        "crude-oil@(410,475)",
+        321.0
+       ],
+       [
+        "crude-oil@(436,493)",
+        365.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 370.6,
+     "fluid_resources": {
+      "crude-oil": {
+       "distance": 201.0,
+       "exceeds_pipeline_extent": false,
+       "nearest": "crude-oil@(336,429)",
+       "pipeline_extent": 320
+      }
+     },
+     "id": "iron-ore@(277,234)",
+     "mining_at_demand": {
+      "belt_rate": 6.0,
+      "demand": 6.0,
+      "drills": 12,
+      "dropped_by_reason": {
+       "belt_rate_cap": 3,
+       "low_ore": 20,
+       "max_belts": 24
+      },
+      "est_depletion_s": 123771.5,
+      "first_dry_s_lower_bound": 7687.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 7200
+      },
+      "window_s": 7200.0
+     },
+     "mining_at_planned": {
+      "belt_rate": 7.0,
+      "demand": 6.6,
+      "drills": 14,
+      "dropped_by_reason": {
+       "belt_rate_cap": 5,
+       "max_belts": 45
+      },
+      "est_depletion_s": 106089.85714285714,
+      "first_dry_s_lower_bound": 1922.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 0
+      },
+      "window_s": 600.0
+     },
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "iron-ore",
+     "size": [
+      27,
+      28
+     ],
+     "supplies": "supplies 6/s of the 6/s needed (recipes' lower bound); 7/s of the 6.6/s needed (planned station's contract)",
+     "tiles": 372,
+     "total_amount": 742629,
+     "water_tiles_within_45": 0
+    },
+    {
+     "blocked_tiles_within_45": 5850,
+     "bounds": [
+      [
+       465,
+       89
+      ],
+      [
+       499,
+       128
+      ]
+     ],
+     "centroid": [
+      483.8,
+      108.0
+     ],
+     "distance_to_other_candidates": {
+      "coal": [
+       [
+        "coal@(-35,28)",
+        514.0
+       ],
+       [
+        "coal@(232,170)",
+        245.0
+       ],
+       [
+        "coal@(-415,-94)",
+        1009.0
+       ],
+       [
+        "coal@(230,-350)",
+        630.0
+       ],
+       [
+        "coal@(-435,280)",
+        1034.0
+       ]
+      ],
+      "copper-ore": [
+       [
+        "copper-ore@(-2,61)",
+        447.0
+       ],
+       [
+        "copper-ore@(-142,200)",
+        663.0
+       ],
+       [
+        "copper-ore@(127,370)",
+        543.0
+       ],
+       [
+        "copper-ore@(-372,397)",
+        1062.0
+       ]
+      ],
+      "crude-oil": [
+       [
+        "crude-oil@(336,429)",
+        406.0
+       ],
+       [
+        "crude-oil@(347,463)",
+        453.0
+       ],
+       [
+        "crude-oil@(364,450)",
+        423.0
+       ],
+       [
+        "crude-oil@(410,475)",
+        382.0
+       ],
+       [
+        "crude-oil@(436,493)",
+        392.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 477.0,
+     "fluid_resources": {
+      "crude-oil": {
+       "distance": 382.0,
+       "exceeds_pipeline_extent": true,
+       "nearest": "crude-oil@(410,475)",
+       "pipeline_extent": 320
+      }
+     },
+     "id": "iron-ore@(465,89)",
+     "mining_at_demand": {
+      "belt_rate": 6.0,
+      "demand": 6.0,
+      "drills": 12,
+      "dropped_by_reason": {
+       "belt_rate_cap": 12,
+       "low_ore": 12,
+       "max_belts": 85
+      },
+      "est_depletion_s": 816232.5,
+      "first_dry_s_lower_bound": 48507.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 3600
+      },
+      "window_s": 7200.0
+     },
+     "mining_at_planned": {
+      "belt_rate": 7.0,
+      "demand": 6.6,
+      "drills": 14,
+      "dropped_by_reason": {
+       "belt_rate_cap": 10,
+       "max_belts": 101
+      },
+      "est_depletion_s": 699627.8571428572,
+      "first_dry_s_lower_bound": 6008.0,
+      "meets_demand": true,
+      "params": {
+       "axis": "x",
+       "flow": "+",
+       "min_ore": 0
+      },
+      "window_s": 600.0
+     },
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "iron-ore",
+     "size": [
+      35,
+      40
+     ],
+     "supplies": "supplies 6/s of the 6/s needed (recipes' lower bound); 7/s of the 6.6/s needed (planned station's contract)",
+     "tiles": 989,
+     "total_amount": 4897395,
+     "water_tiles_within_45": 0
+    },
+    {
+     "blocked_tiles_within_45": 5220,
+     "bounds": [
+      [
+       488,
+       -138
+      ],
+      [
+       499,
+       -113
+      ]
+     ],
+     "centroid": [
+      495.1,
+      -125.2
+     ],
+     "distance_to_other_candidates": {
+      "coal": [
+       [
+        "coal@(-35,28)",
+        638.0
+       ],
+       [
+        "coal@(232,170)",
+        509.0
+       ],
+       [
+        "coal@(-415,-94)",
+        895.0
+       ],
+       [
+        "coal@(230,-350)",
+        426.0
+       ],
+       [
+        "coal@(-435,280)",
+        1298.0
+       ]
+      ],
+      "copper-ore": [
+       [
+        "copper-ore@(-2,61)",
+        640.0
+       ],
+       [
+        "copper-ore@(-142,200)",
+        927.0
+       ],
+       [
+        "copper-ore@(127,370)",
+        807.0
+       ],
+       [
+        "copper-ore@(-372,397)",
+        1326.0
+       ]
+      ],
+      "crude-oil": [
+       [
+        "crude-oil@(336,429)",
+        670.0
+       ],
+       [
+        "crude-oil@(347,463)",
+        717.0
+       ],
+       [
+        "crude-oil@(364,450)",
+        687.0
+       ],
+       [
+        "crude-oil@(410,475)",
+        646.0
+       ],
+       [
+        "crude-oil@(436,493)",
+        656.0
+       ]
+      ]
+     },
+     "distance_to_spawn": 505.3,
+     "fluid_resources": {
+      "crude-oil": {
+       "distance": 646.0,
+       "exceeds_pipeline_extent": true,
+       "nearest": "crude-oil@(410,475)",
+       "pipeline_extent": 320
+      }
+     },
+     "id": "iron-ore@(488,-138)",
+     "mining_at_demand": {
+      "belt_rate": 6.0,
+      "demand": 6.0,
+      "drills": 12,
+      "dropped_by_reason": {
+       "belt_rate_cap": 5,
+       "low_ore": 5,
+       "max_belts": 9
+      },
+      "est_depletion_s": 100820.33333333333,
+      "first_dry_s_lower_bound": 11457.5,
+      "meets_demand": true,
+      "params": {
+       "axis": "y",
+       "flow": "+",
+       "min_ore": 3600
+      },
+      "window_s": 7200.0
+     },
+     "mining_at_planned": {
+      "belt_rate": 7.0,
+      "demand": 6.6,
+      "drills": 14,
+      "dropped_by_reason": {
+       "belt_rate_cap": 5,
+       "max_belts": 14
+      },
+      "est_depletion_s": 86417.42857142857,
+      "first_dry_s_lower_bound": 2369.5,
+      "meets_demand": true,
+      "params": {
+       "axis": "y",
+       "flow": "+",
+       "min_ore": 0
+      },
+      "window_s": 600.0
+     },
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "iron-ore",
+     "size": [
+      12,
+      26
+     ],
+     "supplies": "supplies 6/s of the 6/s needed (recipes' lower bound); 7/s of the 6.6/s needed (planned station's contract)",
+     "tiles": 215,
+     "total_amount": 604922,
+     "water_tiles_within_45": 0
+    }
+   ],
+   "default": "iron-ore@(-66,35)",
+   "demand": 6.0,
+   "planned_demand": 6.6
+  }
+ },
+ "place_costs": {
+  "default": {
+   "detour": 2.0,
+   "pipe": 1.0,
+   "resource": 2.0,
+   "slack": 12,
+   "step": 1.0,
+   "turn": 2.0
+  },
+  "meaning": {
+   "detour": "per tile of overshoot when the goal lies behind the start",
+   "pipe": "per tile between a fluid link's two connections (plan-phase10 10D); above step, a unit fed by both a pipe and a belt from far apart sits by its fluid producer (a fluid segment stops at the pipeline extent, a belt never does)",
+   "resource": "per footprint tile a free unit would put on an ore tile",
+   "slack": "placement window radius beyond the unit's longer side (tiles); doubled once when nothing fits",
+   "step": "per tile of estimated belt between a unit's port and its neighbour's",
+   "turn": "per 90-degree turn the two ports' directions force on the belt"
+  }
+ },
+ "planned": {
+  "chains": [
+   {
+    "blueprint_sha": "baa4d148ecd789ee",
+    "level": "no-underground",
+    "machine": "assembling-machine-3",
+    "machines": 6,
+    "periods": 2,
+    "rate": 0.55,
+    "recipe": "chemical-science-pack",
+    "type": "3 x2 direct",
+    "unit": "science"
+   },
+   {
+    "blueprint_sha": "49a685e0ee460bb1",
+    "level": "reach",
+    "machine": "assembling-machine-3",
+    "machines": 7,
+    "periods": 1,
+    "rate": 0.55,
+    "recipe": "engine-unit",
+    "type": "1:1:5 x1 lanes=iron-gear-wheel+pipe",
+    "unit": "engine-unit"
+   },
+   {
+    "blueprint_sha": "0c4b8c69812a531d",
+    "level": "no-underground",
+    "machine": "assembling-machine-2",
+    "machines": 14,
+    "periods": 2,
+    "rate": 0.8250000000000001,
+    "recipe": "advanced-circuit",
+    "type": "1:2:4 x2 lanes=electronic-circuit+copper-cable",
+    "unit": "advanced-circuit"
+   },
+   {
+    "blueprint_sha": "0597a940dfbe41e5",
+    "level": "full",
+    "machine": "chemical-plant",
+    "machines": 1,
+    "periods": 1,
+    "rate": 1.6500000000000001,
+    "recipe": "plastic-bar",
+    "type": "1 x1 direct",
+    "unit": "plastic-bar"
+   },
+   {
+    "blueprint_sha": "b776a933688e1f3a",
+    "level": "full",
+    "machine": "chemical-plant",
+    "machines": 1,
+    "periods": 1,
+    "rate": 0.275,
+    "recipe": "sulfur",
+    "type": "1 x1 direct",
+    "unit": "sulfur"
+   },
+   {
+    "blueprint_sha": "2b022eec7183cc9b",
+    "level": "full",
+    "machine": "oil-refinery",
+    "machines": 3,
+    "periods": 3,
+    "rate": 20.625,
+    "recipe": "basic-oil-processing",
+    "type": "1 x3 direct",
+    "unit": "petroleum-gas"
+   }
+  ],
+  "contracts": {
+   "coal": 6.037100000000001,
+   "copper-ore": 4.125,
+   "crude-oil": 45.83333333333333,
+   "iron-ore": 6.6
+  },
+  "meaning": "the station as the site family would build it on the default patches (planned once, not placed or routed): `contracts` = items/s each anchored supplier is sized to (its consumers' contracts: chains rounded to whole machines, smelting rows, the steam plant's fuel input), `mines` = what the mine generated there gives and its first drill to run dry within `window_s`; `power.peak_w` = the draw the plant is sized to (every machine busy, every inserter swinging: an upper side, the measured load is lower), `fuel_contract_per_s` = the fuel the plant's input asks at that peak. `demand` (top level) and each resource's `demand` stay the recipes' lower bound; judge a candidate against `planned_demand`",
+  "mines": {
+   "coal": {
+    "drills": 13,
+    "first_dry_s_lower_bound": 621.0,
+    "material": "coal",
+    "rate": 6.5,
+    "resource": "coal",
+    "unit": "coal-mine",
+    "wanted": 6.037100000000001
+   },
+   "copper-ore": {
+    "drills": 9,
+    "first_dry_s_lower_bound": 1081.5,
+    "material": "copper-ore",
+    "rate": 4.5,
+    "resource": "copper-ore",
+    "unit": "copper-mine",
+    "wanted": 4.125
+   },
+   "crude-oil": {
+    "drills": 2,
+    "first_dry_s_lower_bound": null,
+    "material": "crude-oil",
+    "rate": 50.28553333333333,
+    "resource": "crude-oil",
+    "unit": "crude-oil-field",
+    "wanted": 45.83333333333333
+   },
+   "iron-ore": {
+    "drills": 14,
+    "first_dry_s_lower_bound": 1007.0,
+    "material": "iron-ore",
+    "rate": 7.0,
+    "resource": "iron-ore",
+    "unit": "iron-mine",
+    "wanted": 6.6
+   }
+  },
+  "params": {
+   "chains": {
+    "advanced-circuit": {
+     "machine": "assembling-machine-2"
+    },
+    "chemical-science-pack": {
+     "belt_inputs": [
+      "engine-unit",
+      "advanced-circuit"
+     ],
+     "machine": "assembling-machine-3"
+    },
+    "engine-unit": {
+     "machine": "assembling-machine-3"
+    }
+   },
+   "headroom": 0.1,
+   "power": "steam",
+   "resources": [
+    "coal",
+    "copper-ore",
+    "crude-oil",
+    "iron-ore"
+   ],
+   "water": "pump"
+  },
+  "patches": {
+   "coal": "coal@(-35,28)",
+   "copper-ore": "copper-ore@(-2,61)",
+   "crude-oil": "crude-oil@(336,429)",
+   "iron-ore": "iron-ore@(-66,35)"
+  },
+  "power": {
+   "boilers": 11,
+   "capacity_w": 19800000.0,
+   "engines": 22,
+   "fuel": "coal",
+   "fuel_contract_per_s": 4.2419,
+   "fuel_per_s_full": 4.95,
+   "peak_w": 16967600.0
+  },
+  "seconds": 364.2,
+  "window_s": 600.0
+ },
+ "product": "chemical-science-pack",
+ "rate": 0.5,
+ "window_s": 7200.0
+}

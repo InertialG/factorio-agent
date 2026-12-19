@@ -1,0 +1,41 @@
+{
+  "name": "blind2-engine-chain",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "engine-unit",
+    "target_rate": 0.5,
+    "backend": "cpsat",
+    "time_limit": 60
+  },
+  "variants": [],
+  "grid": {
+    "machine": [
+      "assembling-machine-1",
+      "assembling-machine-2",
+      "assembling-machine-3"
+    ]
+  },
+  "rank": "fewest",
+  "asked_by": {
+    "who": "claude-blind2",
+    "date": "2026-11-07",
+    "question": "引擎链 0.5/s 用哪种组装机：q-chain-engine.json 给 AM1 12 台 / AM2 9 台 / AM3 6 台（齿轮、管上道），各机器 plans() 首个有解的类型能不能在 60 s 盒里解出、单元多大"
+  },
+  "chosen": {
+    "variant": "machine=assembling-machine-3",
+    "blueprint_sha": "e1280b507bcacfdf",
+    "table": "compare/blind2-engine-chain.jsonl",
+    "question": "引擎链 0.5/s 用哪种组装机：q-chain-engine.json 给 AM1 12 台 / AM2 9 台 / AM3 6 台（齿轮、管上道），各机器 plans() 首个有解的类型能不能在 60 s 盒里解出、单元多大",
+    "rank": 1,
+    "key": [
+      6,
+      160,
+      6,
+      19
+    ],
+    "measured_rate": null,
+    "by": "claude-blind2",
+    "date": "2026-11-07",
+    "why": "fewest 第一：6 台 AM3、160 格（AM2 9 台 216 格，AM1 14 台 336 格）"
+  }
+}

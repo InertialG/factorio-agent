@@ -1,0 +1,475 @@
+{
+ "entities": 175,
+ "entity_counts": {
+  "assembling-machine-1": 6,
+  "fast-inserter": 3,
+  "long-handed-inserter": 9,
+  "small-electric-pole": 6,
+  "transport-belt": 147,
+  "underground-belt": 4
+ },
+ "external": [
+  "centre.labs",
+  "copper.copper-anchor2",
+  "iron.iron-anchor2"
+ ],
+ "format": 1,
+ "level": "structure",
+ "links": [
+  {
+   "dst": "science#0",
+   "label": "copper-plate",
+   "src": "copper.copper-anchor2#1"
+  },
+  {
+   "dst": "science#1",
+   "label": "iron-plate",
+   "src": "iron.iron-anchor2#1"
+  },
+  {
+   "dst": "centre.labs#0",
+   "label": "automation-science-pack",
+   "src": "science#2"
+  }
+ ],
+ "ok": true,
+ "product": "automation-science-pack",
+ "rate": 0.5,
+ "routed": [
+  "copper-plate",
+  "iron-plate",
+  "automation-science-pack",
+  "power centre.labs#2-science#3"
+ ],
+ "sha": "0073d3efb949c6e9",
+ "spec": {
+  "deliver": "centre.labs#0",
+  "grid": "plant.power",
+  "margin": 45,
+  "product": "automation-science-pack",
+  "radius": 150,
+  "rate": 0.5,
+  "station": "red",
+  "supplies": {
+   "copper-plate": "copper.copper-anchor2#1",
+   "iron-plate": "iron.iron-anchor2#1"
+  },
+  "window_s": 7200.0
+ },
+ "supplies": [
+  {
+   "external": "copper.copper-anchor2#1",
+   "material": "copper-plate",
+   "rate": 6.0,
+   "resource": null,
+   "unit": "copper.copper-anchor2",
+   "wanted": 0.5
+  },
+  {
+   "external": "iron.iron-anchor2#1",
+   "material": "iron-plate",
+   "rate": 7.5,
+   "resource": null,
+   "unit": "iron.iron-anchor2",
+   "wanted": 1.0
+  }
+ ],
+ "timing": {
+  "attempts": [
+   {
+    "attempt": 0,
+    "place_s": 2.157,
+    "route_s": 0.249
+   }
+  ],
+  "chains": [
+   {
+    "product": "automation-science-pack",
+    "s": 0.232
+   }
+  ],
+  "totals_s": {
+   "chain": 0.232,
+   "place": 2.157,
+   "place_and_route": 2.406,
+   "prepare": 1.221,
+   "route": 0.249,
+   "route.belt": 0.191,
+   "route.grid": 0.006,
+   "route.pipe": 0.0,
+   "route.power": 0.047,
+   "route.validate": 0.003,
+   "station_plan": 0.233
+  }
+ },
+ "units": {
+  "centre.labs": {
+   "bounds": [
+    [
+     19,
+     -101
+    ],
+    [
+     72,
+     -95
+    ]
+   ],
+   "external": true,
+   "family": "lab-bank",
+   "origin": [
+    0,
+    0
+   ],
+   "params": {
+    "amount": 1,
+    "belt": "transport-belt",
+    "extra": [
+     [
+      "logistic-science-pack",
+      1
+     ]
+    ],
+    "feed": "belt",
+    "inserter": "inserter",
+    "lab": "lab",
+    "min_labs": 18,
+    "pack": "automation-science-pack",
+    "pole": "small-electric-pole",
+    "rate": 0.3,
+    "unit_time_s": 5.0
+   },
+   "ports": [
+    {
+     "approach": "both",
+     "direction": 4,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "both",
+     "link": "automation-science-pack",
+     "material": "automation-science-pack",
+     "min_rate": null,
+     "port": "centre.labs#0",
+     "rate": 3.6,
+     "role": "input",
+     "tile": [
+      19,
+      -101
+     ],
+     "upstream": 3
+    },
+    {
+     "accepts": 3.6,
+     "approach": "both",
+     "direction": 4,
+     "entity": "transport-belt",
+     "free": true,
+     "kind": "item",
+     "lane": "both",
+     "link": null,
+     "linked_to": null,
+     "material": "logistic-science-pack",
+     "port": "centre.labs#1",
+     "rate": 3.6,
+     "role": "input",
+     "tile": [
+      19,
+      -95
+     ],
+     "upstream": 3
+    }
+   ]
+  },
+  "copper.copper-anchor2": {
+   "bounds": [
+    [
+     76,
+     -94
+    ],
+    [
+     82,
+     -92
+    ]
+   ],
+   "external": true,
+   "family": "anchor/splitter",
+   "origin": [
+    0,
+    0
+   ],
+   "params": {
+    "belt": "transport-belt",
+    "material": "copper-plate",
+    "reserve": 6.0,
+    "shares": [],
+    "spare": 4
+   },
+   "ports": [
+    {
+     "approach": "direct",
+     "direction": 4,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "right",
+     "link": null,
+     "material": "copper-plate",
+     "min_rate": 6.0,
+     "port": "copper.copper-anchor2#0",
+     "rate": 6.0,
+     "role": "input",
+     "tile": [
+      76,
+      -93
+     ],
+     "upstream": 2
+    },
+    {
+     "approach": "direct",
+     "direction": 4,
+     "entity": "transport-belt",
+     "initial": null,
+     "kind": "item",
+     "lane": "right",
+     "link": "copper-plate",
+     "linked_to": "science#0",
+     "material": "copper-plate",
+     "port": "copper.copper-anchor2#1",
+     "role": "output",
+     "tile": [
+      78,
+      -92
+     ],
+     "upstream": 2
+    },
+    {
+     "approach": "direct",
+     "direction": 4,
+     "entity": "transport-belt",
+     "initial": null,
+     "kind": "item",
+     "lane": "right",
+     "link": null,
+     "material": "copper-plate",
+     "port": "copper.copper-anchor2#2",
+     "role": "output",
+     "tile": [
+      80,
+      -94
+     ],
+     "upstream": 2
+    },
+    {
+     "approach": "direct",
+     "direction": 4,
+     "entity": "transport-belt",
+     "initial": null,
+     "kind": "item",
+     "lane": "right",
+     "link": null,
+     "material": "copper-plate",
+     "port": "copper.copper-anchor2#3",
+     "role": "output",
+     "tile": [
+      82,
+      -92
+     ],
+     "upstream": 2
+    },
+    {
+     "approach": "direct",
+     "direction": 4,
+     "entity": "transport-belt",
+     "initial": null,
+     "kind": "item",
+     "lane": "right",
+     "link": null,
+     "material": "copper-plate",
+     "port": "copper.copper-anchor2#4",
+     "role": "output",
+     "tile": [
+      82,
+      -93
+     ],
+     "upstream": 2
+    }
+   ]
+  },
+  "iron.iron-anchor2": {
+   "bounds": [
+    [
+     8,
+     -64
+    ],
+    [
+     10,
+     -63
+    ]
+   ],
+   "external": true,
+   "family": "anchor/splitter",
+   "origin": [
+    0,
+    0
+   ],
+   "params": {
+    "belt": "transport-belt",
+    "material": "iron-plate",
+    "reserve": 7.5,
+    "shares": [],
+    "spare": 2
+   },
+   "ports": [
+    {
+     "approach": "direct",
+     "direction": 12,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "right",
+     "link": null,
+     "material": "iron-plate",
+     "min_rate": 7.5,
+     "port": "iron.iron-anchor2#0",
+     "rate": 7.5,
+     "role": "input",
+     "tile": [
+      10,
+      -63
+     ],
+     "upstream": 2
+    },
+    {
+     "approach": "direct",
+     "direction": 12,
+     "entity": "transport-belt",
+     "initial": null,
+     "kind": "item",
+     "lane": "right",
+     "link": "iron-plate",
+     "linked_to": "science#1",
+     "material": "iron-plate",
+     "port": "iron.iron-anchor2#1",
+     "role": "output",
+     "tile": [
+      8,
+      -64
+     ],
+     "upstream": 2
+    },
+    {
+     "approach": "direct",
+     "direction": 12,
+     "entity": "transport-belt",
+     "initial": null,
+     "kind": "item",
+     "lane": "right",
+     "link": null,
+     "material": "iron-plate",
+     "port": "iron.iron-anchor2#2",
+     "role": "output",
+     "tile": [
+      8,
+      -63
+     ],
+     "upstream": 2
+    }
+   ]
+  },
+  "science": {
+   "bounds": [
+    [
+     8,
+     -93
+    ],
+    [
+     17,
+     -80
+    ]
+   ],
+   "family": "direct-chain",
+   "origin": [
+    8,
+    -93
+   ],
+   "params": {
+    "backend": "cpsat",
+    "belt": "transport-belt",
+    "belt_inputs": [],
+    "exclude": [],
+    "extra_inserters": [],
+    "inserter": "fast-inserter",
+    "intermediates": "auto",
+    "layout": "solver",
+    "machine": "assembling-machine-1",
+    "max_consumers": 4,
+    "max_lane_consumers": 12,
+    "mirror": false,
+    "palette": "full",
+    "pipe": "pipe",
+    "pipe_to_ground": "pipe-to-ground",
+    "pole": "small-electric-pole",
+    "preset": "compact",
+    "prove": false,
+    "recipe": "automation-science-pack",
+    "target_rate": 0.5,
+    "time_limit": 60.0
+   },
+   "ports": [
+    {
+     "approach": "both",
+     "direction": 4,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "right",
+     "link": "copper-plate",
+     "material": "copper-plate",
+     "min_rate": 0.5,
+     "port": "science#0",
+     "rate": 0.5,
+     "role": "input",
+     "tile": [
+      8,
+      -87
+     ],
+     "upstream": 3
+    },
+    {
+     "approach": "both",
+     "direction": 4,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "both",
+     "link": "iron-plate",
+     "material": "iron-plate",
+     "min_rate": 1.0,
+     "port": "science#1",
+     "rate": 1.0,
+     "role": "input",
+     "tile": [
+      8,
+      -80
+     ],
+     "upstream": 3
+    },
+    {
+     "approach": "direct",
+     "depletion_s_lower_bound": null,
+     "direction": 4,
+     "entity": "transport-belt",
+     "initial": 0.5,
+     "kind": "item",
+     "lane": "both",
+     "link": "automation-science-pack",
+     "material": "automation-science-pack",
+     "port": "science#2",
+     "role": "output",
+     "sink": null,
+     "tile": [
+      17,
+      -88
+     ],
+     "upstream": 2
+    }
+   ]
+  }
+ },
+ "world": "delta"
+}

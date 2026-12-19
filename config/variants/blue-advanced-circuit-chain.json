@@ -1,0 +1,19 @@
+{
+  "name": "blue-advanced-circuit-chain",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "advanced-circuit",
+    "target_rate": 0.75,
+    "machine": "assembling-machine-2",
+    "backend": "cpsat",
+    "time_limit": 60
+  },
+  "variants": [
+    {"name": "single-lanes-reach", "params": {"members": ["1:3:6 x1 lanes=electronic-circuit+copper-cable reach"]}, "note": "fewest machines (10); the same type the AM1 0.5/s chain solved in 33 s (advanced-circuit-chain am1-single-lanes-reach)"},
+    {"name": "split2-reach", "params": {"members": ["1:2:3 x2 reach"]}, "note": "6 machines per period, both kinds (direct reach 1, lanes reach 2): smaller model, 12 machines"},
+    {"name": "split3-reach", "params": {"members": ["1:1:2 x3 reach"]}, "note": "4 machines per period: the fallback"},
+    {"name": "open-fewest", "params": {"type_rank": "fewest"}, "note": "open member: every type and level"}
+  ],
+  "rank": "fewest",
+  "asked_by": {"who": "Fable 5.1 (phase10/multi)", "date": "2026-11-06", "question": "高级电路 0.75/s（蓝瓶 0.5/s 的配料）AM2：`fgen ask chain` 的事实（docs/experiments/10-multi/chain-ac-am2.json，16 类型、无否定）里机器最少的单周期与两种拆分，哪个在盒内有解；选中的行进 blue-site 的链参数"}
+}

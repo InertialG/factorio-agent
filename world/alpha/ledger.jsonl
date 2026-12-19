@@ -1,0 +1,35 @@
+{"act": "create", "by": "outer", "from_save": null, "god": "map generation", "map_gen": "ore-map-gen-settings.json", "seed": 1535330025, "utc": "2026-11-08T13:33:28Z"}
+{"act": "start", "by": "outer", "pid": 2074083, "tick": null, "utc": "2026-11-08T13:33:30Z"}
+{"act": "status", "by": "reader", "deviations": 0, "tick": 744, "utc": "2026-11-08T13:33:43Z"}
+{"act": "snapshot", "by": "outer", "file": "snapshots/20261108T133403Z.zip", "tick": 1905, "utc": "2026-11-08T13:34:03Z"}
+{"act": "status", "by": "reader", "deviations": 0, "tick": 1954, "utc": "2026-11-08T13:34:03Z"}
+{"act": "status", "by": "reader", "deviations": 0, "tick": 2003, "utc": "2026-11-08T13:34:04Z"}
+{"act": "status", "by": "reader", "deviations": 1, "tick": 125830, "utc": "2026-11-08T14:08:29Z"}
+{"act": "status", "by": "reader", "deviations": 0, "tick": 127860, "utc": "2026-11-08T14:09:03Z"}
+{"act": "status", "by": "reader", "deviations": 0, "tick": 129447, "utc": "2026-11-08T14:09:30Z"}
+{"act": "status", "by": "reader", "deviations": 1, "tick": 181178, "utc": "2026-11-08T14:23:52Z"}
+{"act": "deploy.prepare", "by": "outer", "cleared": {"corpse": 0, "item-entity": 1, "simple-entity": 25, "total": 1780, "tree": 1754}, "decisions": null, "demand": {"coal": 0.278625, "copper-ore": 0.5, "iron-ore": 1.0}, "god": "chunk generation + obstacle clearing", "patches": {"coal": "coal: 437 tiles in 26x27 at (-10,-58)..(15,-32), 443503 total", "copper-ore": "copper-ore: 372 tiles in 22x25 at (19,-85)..(40,-61), 194127 total", "iron-ore": "iron-ore: 579 tiles in 32x26 at (26,45)..(57,70), 287575 total"}, "product": "automation-science-pack", "rate": 0.5, "resources": ["coal", "copper-ore", "iron-ore"], "tick": 233286, "utc": "2026-11-08T14:38:26Z", "work_area": [[-55, -130], [102, 115]]}
+{"act": "deploy.prepare", "by": "outer", "cleared": {"corpse": 0, "item-entity": 1, "simple-entity": 0, "total": 1, "tree": 0}, "decisions": null, "demand": {"coal": 0.278625, "copper-ore": 0.5, "iron-ore": 1.0}, "god": "chunk generation + obstacle clearing", "patches": {"coal": "coal: 437 tiles in 26x27 at (-10,-58)..(15,-32), 443502 total", "copper-ore": "copper-ore: 372 tiles in 22x25 at (19,-85)..(40,-61), 194127 total", "iron-ore": "iron-ore: 579 tiles in 32x26 at (26,45)..(57,70), 287575 total"}, "product": "automation-science-pack", "rate": 0.5, "resources": ["coal", "copper-ore", "iron-ore"], "tick": 238489, "utc": "2026-11-08T14:39:52Z", "work_area": [[-55, -130], [102, 115]]}
+{"act": "deploy.recipes", "by": "outer", "god": "recipes unlocked", "recipes": ["automation-science-pack"], "tick": 241779, "utc": "2026-11-08T14:40:40Z"}
+{"act": "deploy.build", "blueprint_sha": "26aa5f8ca0701098", "by": "outer", "entities": 455, "failed": [], "god": "blueprint build", "revived": 455, "tick": 241822, "units": {"coal-mine": "anchor/mining-patch", "coal-split": "junction/splitter", "coal-split2": "junction/splitter", "copper-mine": "anchor/mining-patch", "copper-row": "belt-fed-row/smelting", "iron-mine": "anchor/mining-patch", "iron-row": "belt-fed-row/smelting", "labs": "lab-bank", "power": "power/steam", "science": "direct-chain"}, "utc": "2026-11-08T14:40:41Z"}
+{"act": "deploy.fuel", "by": "outer", "god": "start-up fuel", "power": {"fuel": "coal", "inserted": [50, 50]}, "tick": 241826, "utc": "2026-11-08T14:40:41Z"}
+{"act": "deploy.technologies", "by": "outer", "god": "trigger technologies marked researched", "granted": ["automation-science-pack"], "tick": 241833, "utc": "2026-11-08T14:40:41Z"}
+{"act": "research.queue", "added": ["automation", "electric-mining-drill", "fast-inserter", "gun-turret", "military", "steel-processing", "heavy-armor"], "by": "outer", "queue": ["automation", "electric-mining-drill", "fast-inserter", "gun-turret", "military", "steel-processing", "heavy-armor"], "refused": ["lamp", "logistic-science-pack", "logistics", "physical-projectile-damage-1", "radar", "repair-pack", "stone-wall", "weapon-shooting-speed-1"], "tick": 241842, "utc": "2026-11-08T14:40:41Z", "waits_on": []}
+{"act": "status", "by": "reader", "deviations": 10, "tick": 242245, "utc": "2026-11-08T14:40:50Z"}
+{"act": "status", "by": "reader", "deviations": 10, "tick": 243151, "utc": "2026-11-08T14:41:05Z"}
+{"act": "status", "by": "reader", "deviations": 10, "tick": 243634, "utc": "2026-11-08T14:41:13Z"}
+{"act": "status", "by": "reader", "deviations": 1, "tick": 253920, "utc": "2026-11-08T14:44:04Z"}
+{"act": "status", "by": "reader", "deviations": 1, "tick": 254517, "utc": "2026-11-08T14:44:14Z"}
+{"act": "status", "by": "reader", "deviations": 2, "tick": 404566, "utc": "2026-11-08T15:25:55Z"}
+{"act": "fix.splitter", "by": "outer", "god": "entity setting changed", "note": "holo set it to balanced by hand to cut the start-up delay; holo 2026-11-08: priority for the plant is right, restored once the chain was running", "output_priority": {"from": "none", "to": "left"}, "position": [27, -30.5], "tick": 446040, "unit": "coal-split", "utc": "2026-11-08T15:37:24Z"}
+{"act": "status", "by": "reader", "deviations": 1, "tick": 446050, "utc": "2026-11-08T15:37:26Z"}
+{"act": "status", "by": "reader", "deviations": 1, "tick": 488318, "utc": "2026-11-08T15:49:11Z"}
+{"act": "status", "by": "reader", "deviations": 1, "tick": 488453, "utc": "2026-11-08T15:49:13Z"}
+{"act": "status", "by": "reader", "deviations": 1, "tick": 565862, "utc": "2026-11-08T16:10:42Z"}
+{"act": "snapshot", "by": "outer", "file": "snapshots/20261108T161221Z.zip", "tick": 571832, "utc": "2026-11-08T16:12:21Z"}
+{"act": "query", "by": "planner", "bytes": 4106, "errors": [], "queries": ["flows", "research", "power", "ore", "entities"], "snapshot": "snapshots/20261108T161221Z.zip", "tick": 571835, "utc": "2026-11-08T16:32:34Z"}
+{"act": "query", "by": "planner", "bytes": 5584, "errors": [], "queries": ["belts", "inline"], "snapshot": "snapshots/20261108T161221Z.zip", "tick": 571835, "utc": "2026-11-08T16:32:51Z"}
+{"act": "records.ports", "by": "outer", "note": "meta.ports backfilled from a re-plan on the snapshot; placements untouched", "snapshot": "snapshots/20261108T161221Z.zip", "units": {"coal-mine": 1, "coal-split": 0, "coal-split2": 0, "copper-mine": 1, "copper-row": 3, "iron-mine": 1, "iron-row": 3, "labs": 1, "power": 1, "science": 3}, "unmatched": ["coal-mine", "copper-mine", "iron-mine"], "utc": "2026-11-08T16:41:22Z"}
+{"act": "status", "by": "reader", "deviations": 1, "tick": 676341, "utc": "2026-11-08T16:41:23Z"}
+{"act": "status", "by": "reader", "deviations": 1, "tick": 3416123, "utc": "2026-11-09T05:22:26Z"}
+{"act": "stop", "by": "outer", "pid": 2074083, "tick": 3521242, "utc": "2026-11-09T05:51:38Z"}

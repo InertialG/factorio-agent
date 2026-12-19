@@ -1,0 +1,971 @@
+{
+ "entities": 802,
+ "entity_counts": {
+  "assembling-machine-1": 6,
+  "boiler": 3,
+  "electric-mining-drill": 20,
+  "fast-inserter": 3,
+  "inserter": 62,
+  "lab": 15,
+  "long-handed-inserter": 9,
+  "offshore-pump": 1,
+  "pipe": 1,
+  "small-electric-pole": 70,
+  "splitter": 5,
+  "steam-engine": 6,
+  "stone-furnace": 22,
+  "transport-belt": 561,
+  "underground-belt": 18
+ },
+ "external": [],
+ "format": 1,
+ "level": "structure",
+ "links": [
+  {
+   "dst": "copper-row#0",
+   "label": "copper-ore",
+   "src": "copper-mine#0"
+  },
+  {
+   "dst": "copper-anchor#0",
+   "label": "copper-plate",
+   "src": "copper-row#2"
+  },
+  {
+   "dst": "science#0",
+   "label": "copper-plate>science",
+   "src": "copper-anchor#1"
+  },
+  {
+   "dst": "iron-row#0",
+   "label": "iron-ore",
+   "src": "iron-mine#0"
+  },
+  {
+   "dst": "iron-anchor#0",
+   "label": "iron-plate",
+   "src": "iron-row#2"
+  },
+  {
+   "dst": "science#1",
+   "label": "iron-plate>science",
+   "src": "iron-anchor#1"
+  },
+  {
+   "dst": "labs#0",
+   "label": "science.automation-science-pack",
+   "src": "science#2"
+  },
+  {
+   "dst": "coal-anchor#0",
+   "label": "coal",
+   "src": "coal-mine#0"
+  },
+  {
+   "dst": "power#0",
+   "label": "coal>power",
+   "src": "coal-anchor#1"
+  },
+  {
+   "dst": "copper-row#1",
+   "label": "coal>copper-row",
+   "src": "coal-anchor#2"
+  },
+  {
+   "dst": "iron-row#1",
+   "label": "coal>iron-row",
+   "src": "coal-anchor#3"
+  }
+ ],
+ "ok": true,
+ "product": "automation-science-pack",
+ "rate": 0.5,
+ "routed": [
+  "copper-ore",
+  "copper-plate",
+  "copper-plate>science",
+  "iron-ore",
+  "iron-plate",
+  "iron-plate>science",
+  "science.automation-science-pack",
+  "coal",
+  "coal>power",
+  "coal>copper-row",
+  "coal>iron-row",
+  "power iron-row#3-copper-row#3",
+  "power science#3-labs#1",
+  "power copper-row#3-labs#1",
+  "power copper-mine#1-iron-mine#1",
+  "power power#1-coal-mine#1",
+  "power copper-mine#1-iron-row#3",
+  "power coal-mine#1-labs#1"
+ ],
+ "sha": "01dec58fcf4e1785",
+ "spec": {
+  "anchors": {
+   "coal": {
+    "reserve": 1.0,
+    "spare": 1
+   },
+   "copper-plate": {
+    "reserve": 1.25,
+    "spare": 1
+   },
+   "iron-plate": {
+    "reserve": 3.75,
+    "spare": 1
+   }
+  },
+  "lab": {
+   "min_labs": 15
+  },
+  "margin": 45,
+  "product": "automation-science-pack",
+  "radius": 150,
+  "rate": 0.5,
+  "station": "red",
+  "window_s": 2400.0
+ },
+ "supplies": [],
+ "timing": {
+  "attempts": [
+   {
+    "attempt": 0,
+    "place_s": 8.692,
+    "route_s": 1.299
+   }
+  ],
+  "chains": [
+   {
+    "product": "automation-science-pack",
+    "s": 0.063
+   }
+  ],
+  "totals_s": {
+   "chain": 0.063,
+   "place": 8.692,
+   "place_and_route": 9.992,
+   "prepare": 1.443,
+   "route": 1.299,
+   "route.belt": 0.699,
+   "route.grid": 0.011,
+   "route.pipe": 0.0,
+   "route.power": 0.576,
+   "route.validate": 0.008,
+   "station_plan": 7.25
+  }
+ },
+ "units": {
+  "coal-anchor": {
+   "bounds": [
+    [
+     -44,
+     -14
+    ],
+    [
+     -38,
+     -12
+    ]
+   ],
+   "family": "anchor/splitter",
+   "origin": [
+    -37,
+    -12
+   ],
+   "params": {
+    "belt": "transport-belt",
+    "material": "coal",
+    "priority": 0,
+    "reserve": 1.0,
+    "shares": [
+     1.069175,
+     0.126,
+     0.34199999999999997
+    ],
+    "spare": 1
+   },
+   "ports": [
+    {
+     "approach": "direct",
+     "direction": 12,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "both",
+     "link": "coal",
+     "material": "coal",
+     "min_rate": 2.537175,
+     "port": "coal-anchor#0",
+     "rate": 2.537175,
+     "role": "input",
+     "tile": [
+      -38,
+      -13
+     ],
+     "upstream": 2
+    },
+    {
+     "approach": "direct",
+     "direction": 12,
+     "entity": "transport-belt",
+     "initial": 1.069175,
+     "kind": "item",
+     "lane": "both",
+     "link": "coal>power",
+     "linked_to": "power#0",
+     "material": "coal",
+     "port": "coal-anchor#1",
+     "role": "output",
+     "tile": [
+      -40,
+      -14
+     ],
+     "upstream": 2
+    },
+    {
+     "approach": "direct",
+     "direction": 12,
+     "entity": "transport-belt",
+     "initial": 0.126,
+     "kind": "item",
+     "lane": "both",
+     "link": "coal>copper-row",
+     "linked_to": "copper-row#1",
+     "material": "coal",
+     "port": "coal-anchor#2",
+     "role": "output",
+     "tile": [
+      -42,
+      -12
+     ],
+     "upstream": 2
+    },
+    {
+     "approach": "direct",
+     "direction": 12,
+     "entity": "transport-belt",
+     "initial": 0.34199999999999997,
+     "kind": "item",
+     "lane": "both",
+     "link": "coal>iron-row",
+     "linked_to": "iron-row#1",
+     "material": "coal",
+     "port": "coal-anchor#3",
+     "role": "output",
+     "tile": [
+      -44,
+      -14
+     ],
+     "upstream": 2
+    },
+    {
+     "approach": "direct",
+     "direction": 12,
+     "entity": "transport-belt",
+     "free": 1.0,
+     "initial": 1.0,
+     "kind": "item",
+     "lane": "both",
+     "link": null,
+     "linked_to": null,
+     "material": "coal",
+     "port": "coal-anchor#4",
+     "role": "output",
+     "spare": true,
+     "tile": [
+      -44,
+      -13
+     ],
+     "upstream": 2
+    }
+   ]
+  },
+  "coal-mine": {
+   "bounds": [
+    [
+     -48,
+     -3
+    ],
+    [
+     -37,
+     3
+    ]
+   ],
+   "family": "anchor/mining-patch",
+   "origin": [
+    0,
+    0
+   ],
+   "params": {
+    "allow_mixed": false,
+    "axis": "x",
+    "belt": "transport-belt",
+    "drill": "electric-mining-drill",
+    "flow": "+",
+    "max_belt_rate": 3.0,
+    "max_belts": 1,
+    "min_ore_amount_per_drill": 4800,
+    "min_ore_tiles_per_drill": 1,
+    "pole": "small-electric-pole",
+    "resource": "coal"
+   },
+   "ports": [
+    {
+     "approach": "direct",
+     "depletion_s_lower_bound": 4518.666666666667,
+     "direction": 4,
+     "entity": "transport-belt",
+     "initial": 3.0,
+     "kind": "item",
+     "lane": "both",
+     "link": "coal",
+     "material": "coal",
+     "port": "coal-mine#0",
+     "role": "output",
+     "sink": null,
+     "tile": [
+      -38,
+      0
+     ],
+     "upstream": 2
+    }
+   ]
+  },
+  "copper-anchor": {
+   "bounds": [
+    [
+     -4,
+     27
+    ],
+    [
+     -3,
+     29
+    ]
+   ],
+   "family": "anchor/splitter",
+   "origin": [
+    -2,
+    27
+   ],
+   "params": {
+    "belt": "transport-belt",
+    "material": "copper-plate",
+    "reserve": 1.25,
+    "shares": [
+     0.5
+    ],
+    "spare": 1
+   },
+   "ports": [
+    {
+     "approach": "direct",
+     "direction": 8,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "right",
+     "link": "copper-plate",
+     "material": "copper-plate",
+     "min_rate": 1.75,
+     "port": "copper-anchor#0",
+     "rate": 1.75,
+     "role": "input",
+     "tile": [
+      -3,
+      27
+     ],
+     "upstream": 2
+    },
+    {
+     "approach": "direct",
+     "direction": 8,
+     "entity": "transport-belt",
+     "initial": 0.5,
+     "kind": "item",
+     "lane": "right",
+     "link": "copper-plate>science",
+     "linked_to": "science#0",
+     "material": "copper-plate",
+     "port": "copper-anchor#1",
+     "role": "output",
+     "tile": [
+      -4,
+      29
+     ],
+     "upstream": 2
+    },
+    {
+     "approach": "direct",
+     "direction": 8,
+     "entity": "transport-belt",
+     "free": 1.25,
+     "initial": 1.25,
+     "kind": "item",
+     "lane": "right",
+     "link": null,
+     "linked_to": null,
+     "material": "copper-plate",
+     "port": "copper-anchor#2",
+     "role": "output",
+     "spare": true,
+     "tile": [
+      -3,
+      29
+     ],
+     "upstream": 2
+    }
+   ]
+  },
+  "copper-mine": {
+   "bounds": [
+    [
+     41,
+     32
+    ],
+    [
+     49,
+     38
+    ]
+   ],
+   "family": "anchor/mining-patch",
+   "origin": [
+    0,
+    0
+   ],
+   "params": {
+    "allow_mixed": false,
+    "axis": "x",
+    "belt": "transport-belt",
+    "drill": "electric-mining-drill",
+    "flow": "+",
+    "max_belt_rate": 2.0,
+    "max_belts": 1,
+    "min_ore_amount_per_drill": 2400,
+    "min_ore_tiles_per_drill": 1,
+    "pole": "small-electric-pole",
+    "resource": "copper-ore"
+   },
+   "ports": [
+    {
+     "approach": "direct",
+     "depletion_s_lower_bound": 3016.6666666666665,
+     "direction": 4,
+     "entity": "transport-belt",
+     "initial": 2.0,
+     "kind": "item",
+     "lane": "both",
+     "link": "copper-ore",
+     "material": "copper-ore",
+     "port": "copper-mine#0",
+     "role": "output",
+     "sink": null,
+     "tile": [
+      48,
+      35
+     ],
+     "upstream": 2
+    }
+   ]
+  },
+  "copper-row": {
+   "bounds": [
+    [
+     -3,
+     11
+    ],
+    [
+     2,
+     22
+    ]
+   ],
+   "family": "belt-fed-row/smelting",
+   "origin": [
+    3,
+    11
+   ],
+   "params": {
+    "belt": "transport-belt",
+    "fuel": "coal",
+    "fuel_lane": true,
+    "furnace": "stone-furnace",
+    "inserter": "inserter",
+    "pole": "small-electric-pole",
+    "recipe": "copper-plate",
+    "sides": 1,
+    "target_rate": 1.75
+   },
+   "ports": [
+    {
+     "approach": "both",
+     "direction": 8,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "left",
+     "link": "copper-ore",
+     "material": "copper-ore",
+     "min_rate": 1.75,
+     "port": "copper-row#0",
+     "rate": 1.875,
+     "role": "input",
+     "tile": [
+      2,
+      11
+     ],
+     "upstream": 3
+    },
+    {
+     "approach": "direct",
+     "depletion_s_lower_bound": null,
+     "direction": 8,
+     "entity": "transport-belt",
+     "initial": 1.875,
+     "kind": "item",
+     "lane": "right",
+     "link": "copper-plate",
+     "material": "copper-plate",
+     "port": "copper-row#2",
+     "role": "output",
+     "sink": null,
+     "tile": [
+      -3,
+      22
+     ],
+     "upstream": 2
+    },
+    {
+     "approach": "both",
+     "direction": 8,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "right",
+     "link": "coal>copper-row",
+     "material": "coal",
+     "min_rate": 0.126,
+     "port": "copper-row#1",
+     "rate": 0.135,
+     "role": "input",
+     "tile": [
+      2,
+      11
+     ],
+     "upstream": 3
+    }
+   ]
+  },
+  "iron-anchor": {
+   "bounds": [
+    [
+     9,
+     39
+    ],
+    [
+     10,
+     41
+    ]
+   ],
+   "family": "anchor/splitter",
+   "origin": [
+    11,
+    39
+   ],
+   "params": {
+    "belt": "transport-belt",
+    "material": "iron-plate",
+    "reserve": 3.75,
+    "shares": [
+     1.0
+    ],
+    "spare": 1
+   },
+   "ports": [
+    {
+     "approach": "direct",
+     "direction": 8,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "right",
+     "link": "iron-plate",
+     "material": "iron-plate",
+     "min_rate": 4.75,
+     "port": "iron-anchor#0",
+     "rate": 4.75,
+     "role": "input",
+     "tile": [
+      10,
+      39
+     ],
+     "upstream": 2
+    },
+    {
+     "approach": "direct",
+     "direction": 8,
+     "entity": "transport-belt",
+     "initial": 1.0,
+     "kind": "item",
+     "lane": "right",
+     "link": "iron-plate>science",
+     "linked_to": "science#1",
+     "material": "iron-plate",
+     "port": "iron-anchor#1",
+     "role": "output",
+     "tile": [
+      9,
+      41
+     ],
+     "upstream": 2
+    },
+    {
+     "approach": "direct",
+     "direction": 8,
+     "entity": "transport-belt",
+     "free": 3.75,
+     "initial": 3.75,
+     "kind": "item",
+     "lane": "right",
+     "link": null,
+     "linked_to": null,
+     "material": "iron-plate",
+     "port": "iron-anchor#2",
+     "role": "output",
+     "spare": true,
+     "tile": [
+      10,
+      41
+     ],
+     "upstream": 2
+    }
+   ]
+  },
+  "iron-mine": {
+   "bounds": [
+    [
+     62,
+     18
+    ],
+    [
+     78,
+     24
+    ]
+   ],
+   "family": "anchor/mining-patch",
+   "origin": [
+    0,
+    0
+   ],
+   "params": {
+    "allow_mixed": false,
+    "axis": "x",
+    "belt": "transport-belt",
+    "drill": "electric-mining-drill",
+    "flow": "+",
+    "max_belt_rate": 5.0,
+    "max_belts": 1,
+    "min_ore_amount_per_drill": 4800,
+    "min_ore_tiles_per_drill": 1,
+    "pole": "small-electric-pole",
+    "resource": "iron-ore"
+   },
+   "ports": [
+    {
+     "approach": "direct",
+     "depletion_s_lower_bound": 2832.5,
+     "direction": 4,
+     "entity": "transport-belt",
+     "initial": 5.0,
+     "kind": "item",
+     "lane": "both",
+     "link": "iron-ore",
+     "material": "iron-ore",
+     "port": "iron-mine#0",
+     "role": "output",
+     "sink": null,
+     "tile": [
+      77,
+      21
+     ],
+     "upstream": 2
+    }
+   ]
+  },
+  "iron-row": {
+   "bounds": [
+    [
+     10,
+     3
+    ],
+    [
+     15,
+     34
+    ]
+   ],
+   "family": "belt-fed-row/smelting",
+   "origin": [
+    16,
+    3
+   ],
+   "params": {
+    "belt": "transport-belt",
+    "fuel": "coal",
+    "fuel_lane": true,
+    "furnace": "stone-furnace",
+    "inserter": "inserter",
+    "pole": "small-electric-pole",
+    "recipe": "iron-plate",
+    "sides": 1,
+    "target_rate": 4.75
+   },
+   "ports": [
+    {
+     "approach": "both",
+     "direction": 8,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "left",
+     "link": "iron-ore",
+     "material": "iron-ore",
+     "min_rate": 4.75,
+     "port": "iron-row#0",
+     "rate": 5.0,
+     "role": "input",
+     "tile": [
+      15,
+      3
+     ],
+     "upstream": 3
+    },
+    {
+     "approach": "direct",
+     "depletion_s_lower_bound": null,
+     "direction": 8,
+     "entity": "transport-belt",
+     "initial": 5.0,
+     "kind": "item",
+     "lane": "right",
+     "link": "iron-plate",
+     "material": "iron-plate",
+     "port": "iron-row#2",
+     "role": "output",
+     "sink": null,
+     "tile": [
+      10,
+      34
+     ],
+     "upstream": 2
+    },
+    {
+     "approach": "both",
+     "direction": 8,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "right",
+     "link": "coal>iron-row",
+     "material": "coal",
+     "min_rate": 0.34199999999999997,
+     "port": "iron-row#1",
+     "rate": 0.36,
+     "role": "input",
+     "tile": [
+      15,
+      3
+     ],
+     "upstream": 3
+    }
+   ]
+  },
+  "labs": {
+   "bounds": [
+    [
+     -53,
+     26
+    ],
+    [
+     -9,
+     30
+    ]
+   ],
+   "family": "lab-bank",
+   "origin": [
+    -8,
+    31
+   ],
+   "params": {
+    "amount": 1,
+    "belt": "transport-belt",
+    "extra": [],
+    "feed": "belt",
+    "inserter": "inserter",
+    "lab": "lab",
+    "min_labs": 15,
+    "pack": "automation-science-pack",
+    "pole": "small-electric-pole",
+    "rate": 0.5,
+    "unit_time_s": 5.0
+   },
+   "ports": [
+    {
+     "approach": "both",
+     "direction": 12,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "both",
+     "link": "science.automation-science-pack",
+     "material": "automation-science-pack",
+     "min_rate": 0.5,
+     "port": "labs#0",
+     "rate": 3.0,
+     "role": "input",
+     "tile": [
+      -9,
+      30
+     ],
+     "upstream": 3
+    }
+   ]
+  },
+  "power": {
+   "bounds": [
+    [
+     -51,
+     -33
+    ],
+    [
+     -37,
+     -22
+    ]
+   ],
+   "family": "power/steam",
+   "origin": [
+    -51,
+    -33
+   ],
+   "params": {
+    "belt": "transport-belt",
+    "boiler": "boiler",
+    "demand_w": 4276700.0,
+    "engine": "steam-engine",
+    "fuel": "coal",
+    "headroom": 0.1,
+    "inserter": "inserter",
+    "pipe": "pipe",
+    "pole": "small-electric-pole",
+    "pump": "offshore-pump"
+   },
+   "ports": [
+    {
+     "approach": "direct",
+     "direction": 0,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "both",
+     "link": "coal>power",
+     "material": "coal",
+     "min_rate": 1.069175,
+     "port": "power#0",
+     "rate": 1.35,
+     "role": "input",
+     "tile": [
+      -51,
+      -24
+     ],
+     "upstream": 2
+    }
+   ]
+  },
+  "science": {
+   "bounds": [
+    [
+     -12,
+     33
+    ],
+    [
+     1,
+     42
+    ]
+   ],
+   "family": "direct-chain",
+   "origin": [
+    -12,
+    43
+   ],
+   "params": {
+    "backend": "cpsat",
+    "belt": "transport-belt",
+    "belt_inputs": [],
+    "exclude": [],
+    "extra_inserters": [],
+    "inserter": "fast-inserter",
+    "intermediates": "auto",
+    "layout": "solver",
+    "machine": "assembling-machine-1",
+    "max_consumers": 4,
+    "max_lane_consumers": 12,
+    "mirror": false,
+    "palette": "full",
+    "pipe": "pipe",
+    "pipe_to_ground": "pipe-to-ground",
+    "pole": "small-electric-pole",
+    "preset": "compact",
+    "prove": false,
+    "recipe": "automation-science-pack",
+    "target_rate": 0.5,
+    "time_limit": 60.0
+   },
+   "ports": [
+    {
+     "approach": "both",
+     "direction": 0,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "right",
+     "link": "copper-plate>science",
+     "material": "copper-plate",
+     "min_rate": 0.5,
+     "port": "science#0",
+     "rate": 0.5,
+     "role": "input",
+     "tile": [
+      -6,
+      42
+     ],
+     "upstream": 3
+    },
+    {
+     "approach": "both",
+     "direction": 0,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "both",
+     "link": "iron-plate>science",
+     "material": "iron-plate",
+     "min_rate": 1.0,
+     "port": "science#1",
+     "rate": 1.0,
+     "role": "input",
+     "tile": [
+      1,
+      42
+     ],
+     "upstream": 3
+    },
+    {
+     "approach": "direct",
+     "depletion_s_lower_bound": null,
+     "direction": 0,
+     "entity": "transport-belt",
+     "initial": 0.5,
+     "kind": "item",
+     "lane": "both",
+     "link": "science.automation-science-pack",
+     "material": "automation-science-pack",
+     "port": "science#2",
+     "role": "output",
+     "sink": null,
+     "tile": [
+      -7,
+      33
+     ],
+     "upstream": 2
+    }
+   ]
+  }
+ },
+ "world": "plan"
+}

@@ -1,0 +1,115 @@
+{
+  "name": "knobs-circuit-rate",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "electronic-circuit",
+    "target_rate": 2.0,
+    "backend": "cpsat",
+    "time_limit": 60
+  },
+  "variants": [
+    {
+      "name": "machines-10@1",
+      "params": {
+        "max_machines": 10,
+        "target_rate": 1.0
+      },
+      "note": "机器数上限 10 下的最大产率（3:2 x2 = 10 台给 4/s）"
+    },
+    {
+      "name": "machines-10@2",
+      "params": {
+        "max_machines": 10,
+        "target_rate": 2.0
+      },
+      "note": "机器数上限 10 下的最大产率（3:2 x2 = 10 台给 4/s）"
+    },
+    {
+      "name": "machines-10@3",
+      "params": {
+        "max_machines": 10,
+        "target_rate": 3.0
+      },
+      "note": "机器数上限 10 下的最大产率（3:2 x2 = 10 台给 4/s）"
+    },
+    {
+      "name": "machines-10@4",
+      "params": {
+        "max_machines": 10,
+        "target_rate": 4.0
+      },
+      "note": "机器数上限 10 下的最大产率（3:2 x2 = 10 台给 4/s）"
+    },
+    {
+      "name": "machines-10@5",
+      "params": {
+        "max_machines": 10,
+        "target_rate": 5.0
+      },
+      "note": "机器数上限 10 下的最大产率（3:2 x2 = 10 台给 4/s）"
+    },
+    {
+      "name": "machines-10@6",
+      "params": {
+        "max_machines": 10,
+        "target_rate": 6.0
+      },
+      "note": "机器数上限 10 下的最大产率（3:2 x2 = 10 台给 4/s）"
+    },
+    {
+      "name": "area-280@1",
+      "params": {
+        "max_area": 280,
+        "target_rate": 1.0
+      },
+      "note": "面积预算 280 下的最大产率（2 x 133 = 266）"
+    },
+    {
+      "name": "area-280@2",
+      "params": {
+        "max_area": 280,
+        "target_rate": 2.0
+      },
+      "note": "面积预算 280 下的最大产率（2 x 133 = 266）"
+    },
+    {
+      "name": "area-280@3",
+      "params": {
+        "max_area": 280,
+        "target_rate": 3.0
+      },
+      "note": "面积预算 280 下的最大产率（2 x 133 = 266）"
+    },
+    {
+      "name": "area-280@4",
+      "params": {
+        "max_area": 280,
+        "target_rate": 4.0
+      },
+      "note": "面积预算 280 下的最大产率（2 x 133 = 266）"
+    },
+    {
+      "name": "area-280@5",
+      "params": {
+        "max_area": 280,
+        "target_rate": 5.0
+      },
+      "note": "面积预算 280 下的最大产率（2 x 133 = 266）"
+    },
+    {
+      "name": "area-280@6",
+      "params": {
+        "max_area": 280,
+        "target_rate": 6.0
+      },
+      "note": "面积预算 280 下的最大产率（2 x 133 = 266）"
+    }
+  ],
+  "rank": "rate",
+  "library_rerank": true,
+  "asked_by": {
+    "who": "claude-fable (phase9/knobs)",
+    "date": "2026-11-05",
+    "question": "电路：给定机器数或面积上限，最大可行产率是多少（产率作目标项：扫 target_rate，rank rate）"
+  }
+}

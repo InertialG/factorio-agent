@@ -1,0 +1,510 @@
+{
+ "deployed": "2026-11-08T14:40:41Z",
+ "family": "direct-chain",
+ "meta": {
+  "blueprint_sha": "26aa5f8ca0701098",
+  "params": {
+   "backend": "cpsat",
+   "belt": "transport-belt",
+   "belt_inputs": [],
+   "exclude": [],
+   "extra_inserters": [],
+   "inserter": "fast-inserter",
+   "intermediates": "auto",
+   "layout": "solver",
+   "machine": "assembling-machine-1",
+   "max_consumers": 4,
+   "max_lane_consumers": 12,
+   "mirror": false,
+   "palette": "full",
+   "pipe": "pipe",
+   "pipe_to_ground": "pipe-to-ground",
+   "pole": "small-electric-pole",
+   "preset": "compact",
+   "prove": false,
+   "recipe": "automation-science-pack",
+   "target_rate": 0.5,
+   "time_limit": 60.0
+  },
+  "ports": [
+   {
+    "direction": 12,
+    "kind": "item",
+    "lane": "right",
+    "link": "copper-plate",
+    "material": "copper-plate",
+    "min_rate": 0.5,
+    "port": "science#0",
+    "rate": 0.5,
+    "role": "input",
+    "tile": [
+     45,
+     33
+    ]
+   },
+   {
+    "direction": 12,
+    "kind": "item",
+    "lane": "both",
+    "link": "iron-plate",
+    "material": "iron-plate",
+    "min_rate": 1.0,
+    "port": "science#1",
+    "rate": 1.0,
+    "role": "input",
+    "tile": [
+     45,
+     26
+    ]
+   },
+   {
+    "depletion_s_lower_bound": null,
+    "direction": 12,
+    "initial": 0.5,
+    "kind": "item",
+    "lane": "both",
+    "link": "science.automation-science-pack",
+    "material": "automation-science-pack",
+    "port": "science#2",
+    "role": "output",
+    "sink": null,
+    "tile": [
+     36,
+     34
+    ]
+   }
+  ],
+  "product": "automation-science-pack",
+  "rate": 0.5
+ },
+ "name": "science",
+ "placements": [
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    45.5,
+    33.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    44.5,
+    33.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    43.5,
+    33.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    42.5,
+    33.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    41.5,
+    33.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    40.5,
+    33.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    39.5,
+    33.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    38.5,
+    33.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    37.5,
+    33.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    36.5,
+    33.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    45.5,
+    26.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    44.5,
+    26.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    43.5,
+    26.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    42.5,
+    26.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    41.5,
+    26.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    40.5,
+    26.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    39.5,
+    26.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    38.5,
+    26.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    37.5,
+    26.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    36.5,
+    26.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    45.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    44.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    43.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    42.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    41.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    40.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    39.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    38.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    37.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 12,
+   "name": "transport-belt",
+   "position": [
+    36.5,
+    34.5
+   ]
+  },
+  {
+   "direction": 8,
+   "extra": {
+    "recipe": "automation-science-pack"
+   },
+   "name": "assembling-machine-1",
+   "position": [
+    44.5,
+    38.5
+   ]
+  },
+  {
+   "direction": 8,
+   "extra": {
+    "recipe": "automation-science-pack"
+   },
+   "name": "assembling-machine-1",
+   "position": [
+    38.5,
+    38.5
+   ]
+  },
+  {
+   "direction": 8,
+   "extra": {
+    "recipe": "automation-science-pack"
+   },
+   "name": "assembling-machine-1",
+   "position": [
+    41.5,
+    37.5
+   ]
+  },
+  {
+   "direction": 8,
+   "extra": {
+    "recipe": "automation-science-pack"
+   },
+   "name": "assembling-machine-1",
+   "position": [
+    37.5,
+    30.5
+   ]
+  },
+  {
+   "direction": 8,
+   "extra": {
+    "recipe": "automation-science-pack"
+   },
+   "name": "assembling-machine-1",
+   "position": [
+    40.5,
+    29.5
+   ]
+  },
+  {
+   "direction": 8,
+   "extra": {
+    "recipe": "iron-gear-wheel"
+   },
+   "name": "assembling-machine-1",
+   "position": [
+    43.5,
+    29.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "long-handed-inserter",
+   "position": [
+    43.5,
+    36.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "long-handed-inserter",
+   "position": [
+    39.5,
+    36.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "long-handed-inserter",
+   "position": [
+    43.5,
+    35.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "long-handed-inserter",
+   "position": [
+    42.5,
+    35.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "fast-inserter",
+   "position": [
+    40.5,
+    35.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "long-handed-inserter",
+   "position": [
+    39.5,
+    35.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "long-handed-inserter",
+   "position": [
+    41.5,
+    32.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "long-handed-inserter",
+   "position": [
+    38.5,
+    32.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "fast-inserter",
+   "position": [
+    37.5,
+    32.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "long-handed-inserter",
+   "position": [
+    44.5,
+    31.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "long-handed-inserter",
+   "position": [
+    41.5,
+    31.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "fast-inserter",
+   "position": [
+    44.5,
+    27.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "small-electric-pole",
+   "position": [
+    45.5,
+    29.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "small-electric-pole",
+   "position": [
+    41.5,
+    35.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "small-electric-pole",
+   "position": [
+    39.5,
+    32.5
+   ]
+  }
+ ],
+ "tick": null
+}

@@ -1,0 +1,9 @@
+{"ok": false, "rate": 7.276667, "target": {"item": "iron-gear-wheel", "rate_per_s": 7.5}, "samples": [7.3, 7.25, 7.3333, 7.2833, 7.2833, 7.2333, 7.2833, 7.3167, 7.2667, 7.2167], "width": 26, "height": 7, "area": 182, "problems": ["measured 7.2767/s of iron-gear-wheel, the task asks 7.4250/s"], "machines": 8}
+  x=  1.5 y=  3.5 made=  825 working
+  x=  4.5 y=  3.5 made=  825 item_ingredient_shortage
+  x=  7.5 y=  3.5 made=  956 working
+  x= 11.5 y=  3.5 made=  819 working
+  x= 14.5 y=  3.5 made=  818 working
+  x= 17.5 y=  3.5 made=  950 working
+  x= 20.5 y=  3.5 made=  820 working
+  x= 23.5 y=  3.5 made=  926 working

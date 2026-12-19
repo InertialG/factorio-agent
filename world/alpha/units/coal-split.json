@@ -1,0 +1,58 @@
+{
+ "deployed": "2026-11-08T14:40:41Z",
+ "family": "junction/splitter",
+ "meta": {
+  "blueprint_sha": "26aa5f8ca0701098",
+  "params": {
+   "belt": "transport-belt",
+   "material": "coal",
+   "priority": 0,
+   "shares": [
+    0.4268,
+    0.10799999999999998
+   ]
+  },
+  "ports": [],
+  "product": "automation-science-pack",
+  "rate": 0.5
+ },
+ "name": "coal-split",
+ "placements": [
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    27.5,
+    -31.5
+   ]
+  },
+  {
+   "direction": 8,
+   "extra": {
+    "output_priority": "left"
+   },
+   "name": "splitter",
+   "position": [
+    27.0,
+    -30.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    27.5,
+    -29.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    26.5,
+    -29.5
+   ]
+  }
+ ],
+ "tick": null
+}

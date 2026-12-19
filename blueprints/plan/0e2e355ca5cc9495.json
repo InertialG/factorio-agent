@@ -1,0 +1,250 @@
+{
+ "entities": 619,
+ "entity_counts": {
+  "boiler": 3,
+  "electric-mining-drill": 3,
+  "inserter": 93,
+  "lab": 45,
+  "offshore-pump": 1,
+  "pipe": 1,
+  "small-electric-pole": 66,
+  "steam-engine": 6,
+  "transport-belt": 399,
+  "underground-belt": 2
+ },
+ "external": [],
+ "format": 1,
+ "level": "structure",
+ "links": [
+  {
+   "dst": "power#0",
+   "label": "coal",
+   "src": "coal-mine#0"
+  }
+ ],
+ "ok": true,
+ "product": "automation-science-pack",
+ "rate": 0.75,
+ "routed": [
+  "coal",
+  "power power#1-coal-mine#1",
+  "power coal-mine#1-labs#2"
+ ],
+ "sha": "0e2e355ca5cc9495",
+ "spec": {
+  "kind": "labs",
+  "margin": 45,
+  "packs": [
+   "automation-science-pack",
+   "logistic-science-pack"
+  ],
+  "product": "automation-science-pack",
+  "radius": 150,
+  "rate": 0.75,
+  "station": "centre",
+  "window_s": 7200.0
+ },
+ "supplies": [],
+ "timing": {
+  "attempts": [
+   {
+    "attempt": 0,
+    "place_s": 57.612,
+    "route_s": 1.149
+   }
+  ],
+  "chains": [],
+  "totals_s": {
+   "place": 57.612,
+   "place_and_route": 58.762,
+   "prepare": 1.319,
+   "route": 1.149,
+   "route.belt": 1.01,
+   "route.grid": 0.007,
+   "route.pipe": 0.0,
+   "route.power": 0.123,
+   "route.validate": 0.006,
+   "station_plan": 1.708
+  }
+ },
+ "units": {
+  "coal-mine": {
+   "bounds": [
+    [
+     44,
+     -45
+    ],
+    [
+     49,
+     -39
+    ]
+   ],
+   "family": "anchor/mining-patch",
+   "origin": [
+    0,
+    0
+   ],
+   "params": {
+    "allow_mixed": false,
+    "axis": "x",
+    "belt": "transport-belt",
+    "drill": "electric-mining-drill",
+    "flow": "+",
+    "max_belt_rate": 1.5,
+    "max_belts": 1,
+    "min_ore_amount_per_drill": 14400,
+    "min_ore_tiles_per_drill": 1,
+    "pole": "small-electric-pole",
+    "resource": "coal"
+   },
+   "ports": [
+    {
+     "approach": "direct",
+     "depletion_s_lower_bound": 17144.0,
+     "direction": 4,
+     "entity": "transport-belt",
+     "initial": 1.5,
+     "kind": "item",
+     "lane": "both",
+     "link": "coal",
+     "material": "coal",
+     "port": "coal-mine#0",
+     "role": "output",
+     "sink": null,
+     "tile": [
+      48,
+      -42
+     ],
+     "upstream": 2
+    }
+   ]
+  },
+  "labs": {
+   "bounds": [
+    [
+     -28,
+     -28
+    ],
+    [
+     106,
+     -22
+    ]
+   ],
+   "family": "lab-bank",
+   "origin": [
+    -28,
+    -28
+   ],
+   "params": {
+    "amount": 1,
+    "belt": "transport-belt",
+    "extra": [
+     [
+      "logistic-science-pack",
+      1
+     ]
+    ],
+    "feed": "belt",
+    "inserter": "inserter",
+    "lab": "lab",
+    "min_labs": 45,
+    "pack": "automation-science-pack",
+    "pole": "small-electric-pole",
+    "rate": 0.75,
+    "unit_time_s": 5.0
+   },
+   "ports": [
+    {
+     "accepts": 9.0,
+     "approach": "both",
+     "direction": 4,
+     "entity": "transport-belt",
+     "free": true,
+     "kind": "item",
+     "lane": "both",
+     "link": null,
+     "linked_to": null,
+     "material": "automation-science-pack",
+     "port": "labs#0",
+     "rate": 9.0,
+     "role": "input",
+     "tile": [
+      -28,
+      -28
+     ],
+     "upstream": 3
+    },
+    {
+     "accepts": 9.0,
+     "approach": "both",
+     "direction": 4,
+     "entity": "transport-belt",
+     "free": true,
+     "kind": "item",
+     "lane": "both",
+     "link": null,
+     "linked_to": null,
+     "material": "logistic-science-pack",
+     "port": "labs#1",
+     "rate": 9.0,
+     "role": "input",
+     "tile": [
+      -28,
+      -22
+     ],
+     "upstream": 3
+    }
+   ]
+  },
+  "power": {
+   "bounds": [
+    [
+     54,
+     -20
+    ],
+    [
+     68,
+     -9
+    ]
+   ],
+   "family": "power/steam",
+   "origin": [
+    69,
+    -8
+   ],
+   "params": {
+    "belt": "transport-belt",
+    "boiler": "boiler",
+    "demand_w": 4374300.0,
+    "engine": "steam-engine",
+    "fuel": "coal",
+    "headroom": 0.1,
+    "inserter": "inserter",
+    "pipe": "pipe",
+    "pole": "small-electric-pole",
+    "pump": "offshore-pump"
+   },
+   "ports": [
+    {
+     "approach": "direct",
+     "direction": 8,
+     "entity": "transport-belt",
+     "kind": "item",
+     "lane": "both",
+     "link": "coal",
+     "material": "coal",
+     "min_rate": 1.093575,
+     "port": "power#0",
+     "rate": 1.35,
+     "role": "input",
+     "tile": [
+      68,
+      -18
+     ],
+     "upstream": 2
+    }
+   ]
+  }
+ },
+ "world": "plan"
+}

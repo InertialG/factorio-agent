@@ -1,0 +1,70 @@
+{
+  "name": "blind-blue-chain",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "chemical-science-pack",
+    "target_rate": 0.5,
+    "belt_inputs": [
+      "engine-unit",
+      "advanced-circuit"
+    ],
+    "backend": "cpsat",
+    "time_limit": 60
+  },
+  "variants": [
+    {
+      "name": "am2-plans",
+      "params": {
+        "machine": "assembling-machine-2"
+      },
+      "note": "AM2, types in plans() order (question: 4 x2 direct, 8 machines, 0.5 exact)"
+    },
+    {
+      "name": "am2-fewest",
+      "params": {
+        "machine": "assembling-machine-2",
+        "type_rank": "fewest"
+      },
+      "note": "AM2, every type solved, unit-level fewest"
+    },
+    {
+      "name": "am3-plans",
+      "params": {
+        "machine": "assembling-machine-3"
+      },
+      "note": "AM3: question's fewest is 1 x5 direct, 5 machines, 0.52/s"
+    },
+    {
+      "name": "am3-fewest",
+      "params": {
+        "machine": "assembling-machine-3",
+        "type_rank": "fewest"
+      },
+      "note": "AM3, unit-level fewest"
+    }
+  ],
+  "grid": {},
+  "rank": "fewest",
+  "asked_by": {
+    "who": "Fable 5.1 (phase10/blind 10F)",
+    "date": "2026-11-06",
+    "question": "蓝瓶 0.5/s 整站的化学包链：引擎与高级电路上带（belt_inputs，否则 ask chain 给的是 39 台的一条全配方链），用哪台机器、哪种类型排序；按单元 fewest 比；问题文件 docs/experiments/10-blind/blue-chain-split-q.json"
+  },
+  "chosen": {
+    "variant": "am3-plans",
+    "blueprint_sha": "1e86f055717a468f",
+    "table": "compare/blind-blue-chain.jsonl",
+    "question": "蓝瓶 0.5/s 整站的化学包链：引擎与高级电路上带（belt_inputs，否则 ask chain 给的是 39 台的一条全配方链），用哪台机器、哪种类型排序；按单元 fewest 比；问题文件 docs/experiments/10-blind/blue-chain-split-q.json",
+    "rank": 1,
+    "key": [
+      5,
+      120,
+      10,
+      15
+    ],
+    "measured_rate": null,
+    "by": "Fable 5.1 (phase10/blind 10F)",
+    "date": "2026-11-06",
+    "why": "fewest winner: 5 AM3 machines (vs 8 AM2), 120 tiles (vs 192), 0.52/s predicted = 4% headroom over 0.5"
+  }
+}

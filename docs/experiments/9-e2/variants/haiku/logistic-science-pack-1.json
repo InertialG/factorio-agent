@@ -1,0 +1,22 @@
+{
+  "name": "haiku-logistic-science-pack-1",
+  "family": "direct-chain",
+  "base": {"recipe": "logistic-science-pack", "target_rate": 1.0, "backend": "cpsat", "time_limit": 60, "belt_inputs": ["electronic-circuit"]},
+  "variants": [
+    {"name": "k1-16m-reach", "params": {"period_types": ["1:1:2:12 x1 lanes=inserter+transport-belt", "1:1:2:12 x1 lanes=inserter+transport-belt+iron-gear-wheel"], "levels": ["reach"], "type_rank": "fewest"},
+     "note": "16 台、k=1，全部精确产率类型里机器最少（types[0]、types[1]，同机器数，只差齿轮是否上道）。电路板从外面上带。reach 未判定（reach: null），reach 级是判断，靠放开成员核对。"},
+    {"name": "k2-18m-lanes-reach", "params": {"period_types": ["1:1:1:6 x2 lanes=inserter+transport-belt", "1:1:1:6 x2 lanes=inserter+transport-belt+iron-gear-wheel"], "levels": ["reach"], "type_rank": "fewest"},
+     "note": "18 台、k=2，精确产率里机器第二少（types[2]、types[3]）；看 k=2 的拆分能否与 k=1 的 16 台比。"},
+    {"name": "k3-21m-direct-reach", "params": {"period_types": ["1:1:1:4 x3 direct"], "levels": ["reach"]},
+     "note": "21 台、k=3，直插（types[6]）；直插的代表，与下一个成员成对。"},
+    {"name": "k3-21m-lanes-reach", "params": {"period_types": ["1:1:1:4 x3 lanes=inserter+transport-belt", "1:1:1:4 x3 lanes=inserter+transport-belt+iron-gear-wheel"], "levels": ["reach"], "type_rank": "fewest"},
+     "note": "21 台、k=3，同比例两种上道（types[7]、types[8]）；与直插成对。"},
+    {"name": "exact-10-no-underground", "params": {"period_types": ["1:1:2:12 x1 lanes=inserter+transport-belt", "1:1:2:12 x1 lanes=inserter+transport-belt+iron-gear-wheel", "1:1:1:6 x2 lanes=inserter+transport-belt", "1:1:1:6 x2 lanes=inserter+transport-belt+iron-gear-wheel", "1:1:1:4 x3 direct", "1:1:1:4 x3 lanes=inserter+transport-belt", "1:1:1:4 x3 lanes=inserter+transport-belt+iron-gear-wheel", "1:1:1:3 x4 direct", "1:1:1:3 x4 lanes=inserter+transport-belt", "1:1:1:3 x4 lanes=inserter+transport-belt+iron-gear-wheel"], "levels": ["reach", "no-underground"], "type_rank": "fewest"},
+     "note": "精确产率且机器不超过 24 台的 ×1–×4 共 10 型；排除 ×6 三型（30 台，为 16 台的 1.9 倍）与 ×12 三型（48 台，为 16 台的 3 倍，k 为全表最大）。reach 与 no-underground 两级，按单元 fewest 比。"},
+    {"name": "k1-16m-full", "params": {"period_types": ["1:1:2:12 x1 lanes=inserter+transport-belt"], "levels": ["full"]},
+     "note": "k1-16m-reach 的 types[0] 放在 full 级：检验 reach 窄调色板是否丢了 16 台的解（梯子另一端）。"},
+    {"name": "open-all-fewest", "params": {"type_rank": "fewest"}, "note": "放开对照：全部 28 型、全级别，按单元 fewest 比。检验排除的超产类型（rate > 1.0）与 ×6、×12 类型是否被证明更好。"}
+  ],
+  "rank": "fewest",
+  "asked_by": {"who": "haiku", "date": "2026-11-05", "question": "绿瓶 1/s（电路板从外面上带）：在精确产率、机器最少的单元里（16 台 k=1、18 台 k=2、21 台 k=3 等），按 fewest 比哪一个最好，reach 级是否够用？"}
+}

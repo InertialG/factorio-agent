@@ -1,0 +1,66 @@
+{
+ "deployed": "2026-11-08T14:40:41Z",
+ "family": "anchor/mining-patch",
+ "meta": {
+  "blueprint_sha": "26aa5f8ca0701098",
+  "params": {
+   "allow_mixed": false,
+   "axis": "x",
+   "belt": "transport-belt",
+   "drill": "electric-mining-drill",
+   "flow": "+",
+   "max_belt_rate": 0.5,
+   "max_belts": 1,
+   "min_ore_amount_per_drill": 3600,
+   "min_ore_tiles_per_drill": 1,
+   "pole": "small-electric-pole",
+   "resource": "copper-ore"
+  },
+  "ports": [
+   {
+    "depletion_s_lower_bound": 19646.0,
+    "direction": null,
+    "initial": 0.5,
+    "kind": "item",
+    "lane": "right",
+    "link": "copper-ore",
+    "material": "copper-ore",
+    "note": "position not recovered (unit does not regenerate identically)",
+    "port": "copper-mine#0",
+    "role": "output",
+    "sink": null,
+    "tile": null
+   }
+  ],
+  "product": "automation-science-pack",
+  "rate": 0.5
+ },
+ "name": "copper-mine",
+ "placements": [
+  {
+   "direction": 8,
+   "name": "electric-mining-drill",
+   "position": [
+    40.5,
+    -71.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    40.5,
+    -69.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "small-electric-pole",
+   "position": [
+    37.5,
+    -70.5
+   ]
+  }
+ ],
+ "tick": null
+}

@@ -1,0 +1,14 @@
+{"ok": true, "rate": 12.0, "target": {"item": "iron-gear-wheel", "rate_per_s": 12.0}, "samples": [12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0], "width": 18, "height": 15, "area": 270, "problems": [], "machines": 12}
+  x=  1.5 y=  4.5 made=  958 working
+  x=  4.5 y=  4.5 made=  956 working
+  x=  7.5 y=  4.5 made=  954 working
+  x= 10.5 y=  4.5 made=  953 working
+  x= 13.5 y=  4.5 made=  951 working
+  x= 16.5 y=  4.5 made=  948 working
+  x=  1.5 y= 10.5 made=  958 working
+  x=  4.5 y= 10.5 made=  956 working
+  x=  7.5 y= 10.5 made=  954 working
+  x= 10.5 y= 10.5 made=  953 working
+  x= 13.5 y= 10.5 made=  951 working
+  x= 16.5 y= 10.5 made=  948 working
+18.54 s

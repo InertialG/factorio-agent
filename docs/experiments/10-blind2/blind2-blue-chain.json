@@ -1,0 +1,45 @@
+{
+  "name": "blind2-blue-chain",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "chemical-science-pack",
+    "target_rate": 0.5,
+    "backend": "cpsat",
+    "time_limit": 60,
+    "belt_inputs": [
+      "engine-unit",
+      "advanced-circuit"
+    ]
+  },
+  "variants": [],
+  "grid": {
+    "machine": [
+      "assembling-machine-1",
+      "assembling-machine-2",
+      "assembling-machine-3"
+    ]
+  },
+  "rank": "fewest",
+  "asked_by": {
+    "who": "claude-blind2",
+    "date": "2026-11-07",
+    "question": "化学包链（引擎、高级电路各自成链，belt_inputs）在 0.5/s 上用哪种组装机：q-chain-blue.json 给出 AM1 12 台 / AM2 8 台 / AM3 5 台，各机器下 plans() 首个有解的类型的单元多大、能不能解"
+  },
+  "chosen": {
+    "variant": "machine=assembling-machine-3",
+    "blueprint_sha": "1e86f055717a468f",
+    "table": "compare/blind2-blue-chain.jsonl",
+    "question": "化学包链（引擎、高级电路各自成链，belt_inputs）在 0.5/s 上用哪种组装机：q-chain-blue.json 给出 AM1 12 台 / AM2 8 台 / AM3 5 台，各机器下 plans() 首个有解的类型的单元多大、能不能解",
+    "rank": 1,
+    "key": [
+      5,
+      120,
+      10,
+      15
+    ],
+    "measured_rate": null,
+    "by": "claude-blind2",
+    "date": "2026-11-07",
+    "why": "fewest 第一：5 台 AM3、120 格，3x8 周期证明最小；三台机器都可行，AM3 机器最少"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "name": "advanced-circuit-chain",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "advanced-circuit",
+    "target_rate": 0.5,
+    "backend": "cpsat",
+    "time_limit": 60
+  },
+  "variants": [
+    {
+      "name": "am1-single-lanes-reach",
+      "params": {
+        "members": [
+          "1:3:6 x1 reach"
+        ]
+      },
+      "note": "事实（advanced-circuit-0.5.json）：AM1 机器最少的类型，10 台、产率恰 0.5；单周期 10 台与已解过的 9 台周期同量级。但它要 3 种带输入 + 2 种道上中间物 = 5 道，两条带只有 4 道，风险成员"
+    },
+    {
+      "name": "am1-split2-lanes-reach",
+      "params": {
+        "members": [
+          "1:2:3 x2 lanes=electronic-circuit+copper-cable reach"
+        ]
+      },
+      "note": "事实：12 台、k=2、每周期 6 台，产率恰 0.5；周期小，首解应快"
+    },
+    {
+      "name": "am1-split2-direct-reach",
+      "params": {
+        "members": [
+          "1:2:3 x2 direct reach"
+        ]
+      },
+      "note": "事实：同 12 台 / k=2，但铜线（5/s，占需求的大头）机器到机器，不占道；带上只剩铜板、铁板、塑料 3 道"
+    },
+    {
+      "name": "am2-single-direct-reach",
+      "params": {
+        "machine": "assembling-machine-2",
+        "members": [
+          "1:2:4 x1 direct reach"
+        ]
+      },
+      "note": "AM2 事实（advanced-circuit-0.5-am2.json）：7 台单周期、产率恰 0.5，铜线直插；机器种类是任务层选择"
+    },
+    {
+      "name": "am2-single-lanes-reach",
+      "params": {
+        "machine": "assembling-machine-2",
+        "members": [
+          "1:2:4 x1 lanes=electronic-circuit+copper-cable reach"
+        ]
+      },
+      "note": "AM2 事实：同 7 台单周期，道上型（5 道问题同 am1-single-lanes）"
+    },
+    {
+      "name": "ecbelt-am1-single-reach",
+      "params": {
+        "belt_inputs": [
+          "electronic-circuit"
+        ],
+        "members": [
+          "1:6 x1 reach"
+        ]
+      },
+      "note": "事实（advanced-circuit-0.5-ecbelt.json）：电路板从带上来时 7 台单周期、带输入铜板 1 / 电路板 1 / 塑料 1。**不可直接比**：电路板要站点另一条链供（1/s），台数没算进来；只为看拆开后周期好不好解"
+    },
+    {
+      "name": "am1-open-fewest",
+      "params": {
+        "type_rank": "fewest"
+      },
+      "note": "放开成员（AM1）：16 个类型 × 3 级，按单元机器数取优"
+    },
+    {
+      "name": "am2-open-fewest",
+      "params": {
+        "machine": "assembling-machine-2",
+        "type_rank": "fewest"
+      },
+      "note": "放开成员（AM2）：16 个类型 × 3 级"
+    }
+  ],
+  "grid": {},
+  "rank": "fewest",
+  "asked_by": {
+    "who": "claude-opus-5.5 (phase9/blind-advanced-circuit)",
+    "date": "2026-11-05",
+    "question": "advanced-circuit 0.5/s 盲测：只读 fgen ask chain --no-static 的事实（AM1、AM2、电路板上带各一份），限制成员（单周期、k=2 的道上 / 直插、AM2 单周期）对放开成员，首解与单元键谁好；belt_inputs 默认不写（事实里铜板、铁板、塑料是带输入，电路板与铜线可在周期里做），另开一个电路板上带的成员只作参考"
+  },
+  "library_rerank": true,
+  "chosen": {
+    "variant": "am2-single-lanes-reach",
+    "blueprint_sha": "e7d00bdc162e607b",
+    "table": "compare/advanced-circuit-chain.jsonl",
+    "question": "advanced-circuit 0.5/s 盲测：只读 fgen ask chain --no-static 的事实（AM1、AM2、电路板上带各一份），限制成员（单周期、k=2 的道上 / 直插、AM2 单周期）对放开成员，首解与单元键谁好；belt_inputs 默认不写（事实里铜板、铁板、塑料是带输入，电路板与铜线可在周期里做），另开一个电路板上带的成员只作参考",
+    "rank": 2,
+    "key": [
+      7,
+      189,
+      6,
+      24
+    ],
+    "measured_rate": 0.5,
+    "by": "claude-opus-5.5 (blind)",
+    "date": "2026-11-05",
+    "why": "fewest 第 2，但第 1 的 ecbelt 要站点另供电路板 1/s（台数没算进单元），不可比；自足的成员里最少：7 台 / 189 格，放开的 AM2 成员同解；平地实测 0.5/s"
+  }
+}

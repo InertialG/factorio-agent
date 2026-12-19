@@ -1,0 +1,7072 @@
+{
+ "excluded": [],
+ "format": "fgen-chain-question/1",
+ "levels": [
+  {
+   "belts": [
+    "transport-belt"
+   ],
+   "covers": [
+    "reach"
+   ],
+   "inserters": [
+    "fast-inserter",
+    "long-handed-inserter"
+   ],
+   "level": "reach",
+   "poles": [
+    "small-electric-pole"
+   ],
+   "undergrounds": []
+  },
+  {
+   "belts": [
+    "transport-belt",
+    "express-transport-belt",
+    "fast-transport-belt"
+   ],
+   "covers": [
+    "no-underground"
+   ],
+   "inserters": [
+    "fast-inserter",
+    "bulk-inserter",
+    "inserter",
+    "long-handed-inserter"
+   ],
+   "level": "no-underground",
+   "poles": [
+    "small-electric-pole",
+    "big-electric-pole",
+    "medium-electric-pole",
+    "substation"
+   ],
+   "undergrounds": []
+  },
+  {
+   "belts": [
+    "transport-belt",
+    "express-transport-belt",
+    "fast-transport-belt"
+   ],
+   "covers": [
+    "full"
+   ],
+   "inserters": [
+    "fast-inserter",
+    "bulk-inserter",
+    "inserter",
+    "long-handed-inserter"
+   ],
+   "level": "full",
+   "poles": [
+    "small-electric-pole",
+    "big-electric-pole",
+    "medium-electric-pole",
+    "substation"
+   ],
+   "undergrounds": [
+    "express-underground-belt",
+    "fast-underground-belt",
+    "underground-belt"
+   ]
+  }
+ ],
+ "machine": "assembling-machine-1",
+ "machines": [
+  {
+   "crafting_speed": 0.5,
+   "current": true,
+   "fewest_machines": 39,
+   "machine": "assembling-machine-1",
+   "types": [
+    {
+     "machines": 39,
+     "machines_per_period": 39,
+     "periods": 1,
+     "rate": 0.5,
+     "type": "10:9:1:1:2:4:12 x1 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 39,
+     "machines_per_period": 39,
+     "periods": 1,
+     "rate": 0.5,
+     "type": "10:9:1:1:2:4:12 x1 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 42,
+     "machines_per_period": 21,
+     "periods": 2,
+     "rate": 0.5,
+     "type": "5:5:1:1:1:2:6 x2 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 42,
+     "machines_per_period": 21,
+     "periods": 2,
+     "rate": 0.5,
+     "type": "5:5:1:1:1:2:6 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 48,
+     "machines_per_period": 16,
+     "periods": 3,
+     "rate": 0.5,
+     "type": "4:3:1:1:1:2:4 x3 direct"
+    },
+    {
+     "machines": 48,
+     "machines_per_period": 16,
+     "periods": 3,
+     "rate": 0.5,
+     "type": "4:3:1:1:1:2:4 x3 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 48,
+     "machines_per_period": 16,
+     "periods": 3,
+     "rate": 0.5,
+     "type": "4:3:1:1:1:2:4 x3 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 50,
+     "machines_per_period": 25,
+     "periods": 2,
+     "rate": 0.583333,
+     "type": "6:6:1:1:1:3:7 x2 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 50,
+     "machines_per_period": 25,
+     "periods": 2,
+     "rate": 0.583333,
+     "type": "6:6:1:1:1:3:7 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 52,
+     "machines_per_period": 13,
+     "periods": 4,
+     "rate": 0.5,
+     "type": "3:3:1:1:1:1:3 x4 direct"
+    },
+    {
+     "machines": 52,
+     "machines_per_period": 13,
+     "periods": 4,
+     "rate": 0.5,
+     "type": "3:3:1:1:1:1:3 x4 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 52,
+     "machines_per_period": 13,
+     "periods": 4,
+     "rate": 0.5,
+     "type": "3:3:1:1:1:1:3 x4 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 54,
+     "machines_per_period": 27,
+     "periods": 2,
+     "rate": 0.666667,
+     "type": "7:6:1:1:1:3:8 x2 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 54,
+     "machines_per_period": 27,
+     "periods": 2,
+     "rate": 0.666667,
+     "type": "7:6:1:1:1:3:8 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 57,
+     "machines_per_period": 19,
+     "periods": 3,
+     "rate": 0.625,
+     "type": "5:4:1:1:1:2:5 x3 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 57,
+     "machines_per_period": 19,
+     "periods": 3,
+     "rate": 0.625,
+     "type": "5:4:1:1:1:2:5 x3 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 60,
+     "machines_per_period": 10,
+     "periods": 6,
+     "rate": 0.5,
+     "type": "2:2:1:1:1:1:2 x6 direct"
+    },
+    {
+     "machines": 60,
+     "machines_per_period": 10,
+     "periods": 6,
+     "rate": 0.5,
+     "type": "2:2:1:1:1:1:2 x6 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 60,
+     "machines_per_period": 10,
+     "periods": 6,
+     "rate": 0.5,
+     "type": "2:2:1:1:1:1:2 x6 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 62,
+     "machines_per_period": 31,
+     "periods": 2,
+     "rate": 0.75,
+     "type": "8:7:1:1:2:3:9 x2 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 62,
+     "machines_per_period": 31,
+     "periods": 2,
+     "rate": 0.75,
+     "type": "8:7:1:1:2:3:9 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 70,
+     "machines_per_period": 35,
+     "periods": 2,
+     "rate": 0.833333,
+     "type": "9:8:1:1:2:4:10 x2 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 70,
+     "machines_per_period": 35,
+     "periods": 2,
+     "rate": 0.833333,
+     "type": "9:8:1:1:2:4:10 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 76,
+     "machines_per_period": 38,
+     "periods": 2,
+     "rate": 0.916667,
+     "type": "10:9:1:1:2:4:11 x2 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 76,
+     "machines_per_period": 38,
+     "periods": 2,
+     "rate": 0.916667,
+     "type": "10:9:1:1:2:4:11 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 84,
+     "machines_per_period": 7,
+     "periods": 12,
+     "rate": 0.5,
+     "type": "1:1:1:1:1:1:1 x12 direct"
+    },
+    {
+     "machines": 84,
+     "machines_per_period": 7,
+     "periods": 12,
+     "rate": 0.5,
+     "type": "1:1:1:1:1:1:1 x12 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 84,
+     "machines_per_period": 7,
+     "periods": 12,
+     "rate": 0.5,
+     "type": "1:1:1:1:1:1:1 x12 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    }
+   ]
+  },
+  {
+   "crafting_speed": 0.75,
+   "current": false,
+   "fewest_machines": 27,
+   "machine": "assembling-machine-2",
+   "types": [
+    {
+     "machines": 27,
+     "machines_per_period": 27,
+     "periods": 1,
+     "rate": 0.5,
+     "type": "7:6:1:1:1:3:8 x1 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 27,
+     "machines_per_period": 27,
+     "periods": 1,
+     "rate": 0.5,
+     "type": "7:6:1:1:1:3:8 x1 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 31,
+     "machines_per_period": 31,
+     "periods": 1,
+     "rate": 0.5625,
+     "type": "8:7:1:1:2:3:9 x1 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 31,
+     "machines_per_period": 31,
+     "periods": 1,
+     "rate": 0.5625,
+     "type": "8:7:1:1:2:3:9 x1 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 32,
+     "machines_per_period": 16,
+     "periods": 2,
+     "rate": 0.5,
+     "type": "4:3:1:1:1:2:4 x2 direct"
+    },
+    {
+     "machines": 32,
+     "machines_per_period": 16,
+     "periods": 2,
+     "rate": 0.5,
+     "type": "4:3:1:1:1:2:4 x2 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 32,
+     "machines_per_period": 16,
+     "periods": 2,
+     "rate": 0.5,
+     "type": "4:3:1:1:1:2:4 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 35,
+     "machines_per_period": 35,
+     "periods": 1,
+     "rate": 0.625,
+     "type": "9:8:1:1:2:4:10 x1 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 35,
+     "machines_per_period": 35,
+     "periods": 1,
+     "rate": 0.625,
+     "type": "9:8:1:1:2:4:10 x1 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 38,
+     "machines_per_period": 38,
+     "periods": 1,
+     "rate": 0.6875,
+     "type": "10:9:1:1:2:4:11 x1 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 38,
+     "machines_per_period": 19,
+     "periods": 2,
+     "rate": 0.625,
+     "type": "5:4:1:1:1:2:5 x2 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 38,
+     "machines_per_period": 38,
+     "periods": 1,
+     "rate": 0.6875,
+     "type": "10:9:1:1:2:4:11 x1 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 38,
+     "machines_per_period": 19,
+     "periods": 2,
+     "rate": 0.625,
+     "type": "5:4:1:1:1:2:5 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 39,
+     "machines_per_period": 13,
+     "periods": 3,
+     "rate": 0.5625,
+     "type": "3:3:1:1:1:1:3 x3 direct"
+    },
+    {
+     "machines": 39,
+     "machines_per_period": 39,
+     "periods": 1,
+     "rate": 0.75,
+     "type": "10:9:1:1:2:4:12 x1 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 39,
+     "machines_per_period": 13,
+     "periods": 3,
+     "rate": 0.5625,
+     "type": "3:3:1:1:1:1:3 x3 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 39,
+     "machines_per_period": 39,
+     "periods": 1,
+     "rate": 0.75,
+     "type": "10:9:1:1:2:4:12 x1 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 39,
+     "machines_per_period": 13,
+     "periods": 3,
+     "rate": 0.5625,
+     "type": "3:3:1:1:1:1:3 x3 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 40,
+     "machines_per_period": 10,
+     "periods": 4,
+     "rate": 0.5,
+     "type": "2:2:1:1:1:1:2 x4 direct"
+    },
+    {
+     "machines": 40,
+     "machines_per_period": 10,
+     "periods": 4,
+     "rate": 0.5,
+     "type": "2:2:1:1:1:1:2 x4 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 40,
+     "machines_per_period": 10,
+     "periods": 4,
+     "rate": 0.5,
+     "type": "2:2:1:1:1:1:2 x4 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 42,
+     "machines_per_period": 21,
+     "periods": 2,
+     "rate": 0.75,
+     "type": "5:5:1:1:1:2:6 x2 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 42,
+     "machines_per_period": 21,
+     "periods": 2,
+     "rate": 0.75,
+     "type": "5:5:1:1:1:2:6 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 50,
+     "machines_per_period": 25,
+     "periods": 2,
+     "rate": 0.875,
+     "type": "6:6:1:1:1:3:7 x2 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 50,
+     "machines_per_period": 25,
+     "periods": 2,
+     "rate": 0.875,
+     "type": "6:6:1:1:1:3:7 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 56,
+     "machines_per_period": 7,
+     "periods": 8,
+     "rate": 0.5,
+     "type": "1:1:1:1:1:1:1 x8 direct"
+    },
+    {
+     "machines": 56,
+     "machines_per_period": 7,
+     "periods": 8,
+     "rate": 0.5,
+     "type": "1:1:1:1:1:1:1 x8 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 56,
+     "machines_per_period": 7,
+     "periods": 8,
+     "rate": 0.5,
+     "type": "1:1:1:1:1:1:1 x8 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    }
+   ]
+  },
+  {
+   "crafting_speed": 1.25,
+   "current": false,
+   "fewest_machines": 19,
+   "machine": "assembling-machine-3",
+   "types": [
+    {
+     "machines": 19,
+     "machines_per_period": 19,
+     "periods": 1,
+     "rate": 0.520833,
+     "type": "5:4:1:1:1:2:5 x1 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 19,
+     "machines_per_period": 19,
+     "periods": 1,
+     "rate": 0.520833,
+     "type": "5:4:1:1:1:2:5 x1 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 21,
+     "machines_per_period": 21,
+     "periods": 1,
+     "rate": 0.625,
+     "type": "5:5:1:1:1:2:6 x1 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 21,
+     "machines_per_period": 21,
+     "periods": 1,
+     "rate": 0.625,
+     "type": "5:5:1:1:1:2:6 x1 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 25,
+     "machines_per_period": 25,
+     "periods": 1,
+     "rate": 0.729167,
+     "type": "6:6:1:1:1:3:7 x1 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 25,
+     "machines_per_period": 25,
+     "periods": 1,
+     "rate": 0.729167,
+     "type": "6:6:1:1:1:3:7 x1 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 26,
+     "machines_per_period": 13,
+     "periods": 2,
+     "rate": 0.625,
+     "type": "3:3:1:1:1:1:3 x2 direct"
+    },
+    {
+     "machines": 26,
+     "machines_per_period": 13,
+     "periods": 2,
+     "rate": 0.625,
+     "type": "3:3:1:1:1:1:3 x2 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 26,
+     "machines_per_period": 13,
+     "periods": 2,
+     "rate": 0.625,
+     "type": "3:3:1:1:1:1:3 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 27,
+     "machines_per_period": 27,
+     "periods": 1,
+     "rate": 0.833333,
+     "type": "7:6:1:1:1:3:8 x1 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 27,
+     "machines_per_period": 27,
+     "periods": 1,
+     "rate": 0.833333,
+     "type": "7:6:1:1:1:3:8 x1 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 30,
+     "machines_per_period": 10,
+     "periods": 3,
+     "rate": 0.625,
+     "type": "2:2:1:1:1:1:2 x3 direct"
+    },
+    {
+     "machines": 30,
+     "machines_per_period": 10,
+     "periods": 3,
+     "rate": 0.625,
+     "type": "2:2:1:1:1:1:2 x3 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 30,
+     "machines_per_period": 10,
+     "periods": 3,
+     "rate": 0.625,
+     "type": "2:2:1:1:1:1:2 x3 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 31,
+     "machines_per_period": 31,
+     "periods": 1,
+     "rate": 0.9375,
+     "type": "8:7:1:1:2:3:9 x1 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 31,
+     "machines_per_period": 31,
+     "periods": 1,
+     "rate": 0.9375,
+     "type": "8:7:1:1:2:3:9 x1 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 32,
+     "machines_per_period": 16,
+     "periods": 2,
+     "rate": 0.833333,
+     "type": "4:3:1:1:1:2:4 x2 direct"
+    },
+    {
+     "machines": 32,
+     "machines_per_period": 16,
+     "periods": 2,
+     "rate": 0.833333,
+     "type": "4:3:1:1:1:2:4 x2 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 32,
+     "machines_per_period": 16,
+     "periods": 2,
+     "rate": 0.833333,
+     "type": "4:3:1:1:1:2:4 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 35,
+     "machines_per_period": 7,
+     "periods": 5,
+     "rate": 0.520833,
+     "type": "1:1:1:1:1:1:1 x5 direct"
+    },
+    {
+     "machines": 35,
+     "machines_per_period": 35,
+     "periods": 1,
+     "rate": 1.041667,
+     "type": "9:8:1:1:2:4:10 x1 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 35,
+     "machines_per_period": 7,
+     "periods": 5,
+     "rate": 0.520833,
+     "type": "1:1:1:1:1:1:1 x5 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 35,
+     "machines_per_period": 35,
+     "periods": 1,
+     "rate": 1.041667,
+     "type": "9:8:1:1:2:4:10 x1 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 35,
+     "machines_per_period": 7,
+     "periods": 5,
+     "rate": 0.520833,
+     "type": "1:1:1:1:1:1:1 x5 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 38,
+     "machines_per_period": 38,
+     "periods": 1,
+     "rate": 1.145833,
+     "type": "10:9:1:1:2:4:11 x1 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 38,
+     "machines_per_period": 38,
+     "periods": 1,
+     "rate": 1.145833,
+     "type": "10:9:1:1:2:4:11 x1 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 39,
+     "machines_per_period": 39,
+     "periods": 1,
+     "rate": 1.25,
+     "type": "10:9:1:1:2:4:12 x1 lanes=engine-unit+advanced-circuit"
+    },
+    {
+     "machines": 39,
+     "machines_per_period": 39,
+     "periods": 1,
+     "rate": 1.25,
+     "type": "10:9:1:1:2:4:12 x1 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+    }
+   ]
+  }
+ ],
+ "palette": {
+  "belts": [
+   {
+    "items_per_s": 15.0,
+    "lane_items_per_s": 7.5,
+    "name": "transport-belt"
+   },
+   {
+    "items_per_s": 45.0,
+    "lane_items_per_s": 22.5,
+    "name": "express-transport-belt"
+   },
+   {
+    "items_per_s": 30.0,
+    "lane_items_per_s": 15.0,
+    "name": "fast-transport-belt"
+   }
+  ],
+  "inserters": [
+   {
+    "items_per_s": 2.4,
+    "name": "fast-inserter",
+    "reach": 1
+   },
+   {
+    "items_per_s": 2.4,
+    "name": "bulk-inserter",
+    "reach": 1
+   },
+   {
+    "items_per_s": 0.84,
+    "name": "inserter",
+    "reach": 1
+   },
+   {
+    "items_per_s": 1.2,
+    "name": "long-handed-inserter",
+    "reach": 2
+   }
+  ],
+  "poles": [
+   "small-electric-pole",
+   "big-electric-pole",
+   "medium-electric-pole",
+   "substation"
+  ],
+  "undergrounds": [
+   {
+    "max_distance": 9,
+    "name": "express-underground-belt"
+   },
+   {
+    "max_distance": 7,
+    "name": "fast-underground-belt"
+   },
+   {
+    "max_distance": 5,
+    "name": "underground-belt"
+   }
+  ]
+ },
+ "params": {
+  "backend": "cpsat",
+  "belt": "transport-belt",
+  "belt_inputs": [],
+  "exclude": [],
+  "extra_inserters": [],
+  "inserter": "fast-inserter",
+  "intermediates": "auto",
+  "layout": "solver",
+  "machine": "assembling-machine-1",
+  "max_consumers": 4,
+  "max_lane_consumers": 12,
+  "mirror": false,
+  "palette": "full",
+  "pipe": "pipe",
+  "pipe_to_ground": "pipe-to-ground",
+  "pole": "small-electric-pole",
+  "preset": "compact",
+  "prove": false,
+  "recipe": "chemical-science-pack",
+  "target_rate": 0.5,
+  "time_limit": 60.0
+ },
+ "recipe": "chemical-science-pack",
+ "selection": {
+  "levels": "sub-palette levels to open, of ['reach', 'no-underground', 'full']; empty = every one",
+  "machine": "the chain's machine (params 'machine'), one of `machines`: each has its own period types; `types` above are the current machine's",
+  "members": "exact members '<type> <level>'; empty = every type x level",
+  "period_types": "type names (or a base 'R x k': every kind of it) to open; empty = every type",
+  "type_rank": "how types compare: 'plans' (default: the first type in this order with a period) or a unit preset of ['cheap', 'compact', 'fewest', 'simple']",
+  "unit_presets": {
+   "cheap": [
+    "cost",
+    "area",
+    "poles",
+    "inserters"
+   ],
+   "compact": [
+    "area",
+    "poles",
+    "inserters",
+    "cost"
+   ],
+   "fewest": [
+    "machines",
+    "area",
+    "poles",
+    "inserters"
+   ],
+   "simple": [
+    "kinds",
+    "area",
+    "poles",
+    "inserters"
+   ]
+  }
+ },
+ "static_bounds": {
+  "max_height": 16,
+  "max_width": 32
+ },
+ "static_budget": 32000000,
+ "target_rate": 0.5,
+ "types": [
+  {
+   "base": "10:9:1:1:2:4:12 x1",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.077778,
+     "lane_share": {
+      "express-transport-belt": 0.155556,
+      "fast-transport-belt": 0.233333,
+      "transport-belt": 0.466667
+     },
+     "material": "iron-plate",
+     "per_s": 3.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "steel-plate",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "on": "lane",
+     "supply_per_s": 0.75,
+     "surplus": 0.0
+    },
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 8.0,
+     "surplus": 0.066667
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 2.0,
+     "surplus": 0.333333
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "on": "lane",
+     "supply_per_s": 0.5,
+     "surplus": 0.0
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 1.0,
+     "surplus": 1.0
+    },
+    {
+     "demand_per_s": 1.0,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 1.0,
+     "surplus": 0.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": "static belt rows refute every height up to 16 at width 32"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": "static belt rows refute every height up to 16 at width 32"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 39,
+   "machines_per_period": 39,
+   "order": 0,
+   "over_target": 0.0,
+   "periods": 1,
+   "rate": 0.5,
+   "rate_per_period": 0.5,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": "static belt rows refute every height up to 16 at width 32"
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": null
+   },
+   "stages": [
+    {
+     "machines": 10,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 9,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 2,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 4,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 12,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "10:9:1:1:2:4:12 x1 lanes=engine-unit+advanced-circuit"
+  },
+  {
+   "base": "10:9:1:1:2:4:12 x1",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.077778,
+     "lane_share": {
+      "express-transport-belt": 0.155556,
+      "fast-transport-belt": 0.233333,
+      "transport-belt": 0.466667
+     },
+     "material": "iron-plate",
+     "per_s": 3.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "steel-plate",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "on": "lane",
+     "supply_per_s": 0.75,
+     "surplus": 0.0
+    },
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.333333,
+      "fast-transport-belt": 0.5,
+      "transport-belt": 1.0
+     },
+     "on": "lane",
+     "supply_per_s": 8.0,
+     "surplus": 0.066667
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "on": "lane",
+     "supply_per_s": 2.0,
+     "surplus": 0.333333
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "on": "lane",
+     "supply_per_s": 0.5,
+     "surplus": 0.0
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "on": "lane",
+     "supply_per_s": 1.0,
+     "surplus": 1.0
+    },
+    {
+     "demand_per_s": 1.0,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.044444,
+      "fast-transport-belt": 0.066667,
+      "transport-belt": 0.133333
+     },
+     "on": "lane",
+     "supply_per_s": 1.0,
+     "surplus": 0.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit",
+    "iron-gear-wheel",
+    "pipe",
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": "static belt rows refute every height up to 16 at width 32"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": "static belt rows refute every height up to 16 at width 32"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 39,
+   "machines_per_period": 39,
+   "order": 1,
+   "over_target": 0.0,
+   "periods": 1,
+   "rate": 0.5,
+   "rate_per_period": 0.5,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": "static belt rows refute every height up to 16 at width 32"
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": null
+   },
+   "stages": [
+    {
+     "machines": 10,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 9,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 2,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 4,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 12,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "10:9:1:1:2:4:12 x1 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+  },
+  {
+   "base": "5:5:1:1:1:2:6 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.077778,
+     "lane_share": {
+      "express-transport-belt": 0.155556,
+      "fast-transport-belt": 0.233333,
+      "transport-belt": 0.466667
+     },
+     "material": "iron-plate",
+     "per_s": 3.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "steel-plate",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.016667,
+      "fast-transport-belt": 0.025,
+      "transport-belt": 0.05
+     },
+     "on": "lane",
+     "supply_per_s": 0.833333,
+     "surplus": 0.111111
+    },
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 8.0,
+     "surplus": 0.066667
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 2.0,
+     "surplus": 0.333333
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "on": "lane",
+     "supply_per_s": 0.5,
+     "surplus": 0.0
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 2.0,
+     "surplus": 3.0
+    },
+    {
+     "demand_per_s": 1.0,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 2.0,
+     "surplus": 1.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 13 only (heights 14-16 need 3755934000 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 13 only (heights 14-16 need 3755934000 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 42,
+   "machines_per_period": 21,
+   "order": 2,
+   "over_target": 0.0,
+   "periods": 2,
+   "rate": 0.5,
+   "rate_per_period": 0.25,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": false,
+    "min_reach_without_undergrounds": 1,
+    "unproven": {
+     "1": "static budget: rows checked up to height 13 only (heights 14-16 need 3755934000 row assignments, budget 32000000)",
+     "2": "static budget: rows checked up to height 13 only (heights 14-16 need 3755934000 row assignments, budget 32000000)"
+    }
+   },
+   "stages": [
+    {
+     "machines": 5,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 5,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 2,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 6,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "5:5:1:1:1:2:6 x2 lanes=engine-unit+advanced-circuit"
+  },
+  {
+   "base": "5:5:1:1:1:2:6 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.077778,
+     "lane_share": {
+      "express-transport-belt": 0.155556,
+      "fast-transport-belt": 0.233333,
+      "transport-belt": 0.466667
+     },
+     "material": "iron-plate",
+     "per_s": 3.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "steel-plate",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.016667,
+      "fast-transport-belt": 0.025,
+      "transport-belt": 0.05
+     },
+     "on": "lane",
+     "supply_per_s": 0.833333,
+     "surplus": 0.111111
+    },
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "on": "lane",
+     "supply_per_s": 8.0,
+     "surplus": 0.066667
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "on": "lane",
+     "supply_per_s": 2.0,
+     "surplus": 0.333333
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "on": "lane",
+     "supply_per_s": 0.5,
+     "surplus": 0.0
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "on": "lane",
+     "supply_per_s": 2.0,
+     "surplus": 3.0
+    },
+    {
+     "demand_per_s": 1.0,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "on": "lane",
+     "supply_per_s": 2.0,
+     "surplus": 1.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit",
+    "iron-gear-wheel",
+    "pipe",
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 13 only (heights 14-16 need 43370518791600 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 13 only (heights 14-16 need 43370518791600 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 42,
+   "machines_per_period": 21,
+   "order": 3,
+   "over_target": 0.0,
+   "periods": 2,
+   "rate": 0.5,
+   "rate_per_period": 0.25,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": false,
+    "min_reach_without_undergrounds": 1,
+    "unproven": {
+     "1": "static budget: rows checked up to height 13 only (heights 14-16 need 43370518791600 row assignments, budget 32000000)",
+     "2": "static budget: rows checked up to height 13 only (heights 14-16 need 43370518791600 row assignments, budget 32000000)"
+    }
+   },
+   "stages": [
+    {
+     "machines": 5,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 5,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 2,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 6,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "5:5:1:1:1:2:6 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+  },
+  {
+   "base": "4:3:1:1:1:2:4 x3",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.077778,
+     "lane_share": {
+      "express-transport-belt": 0.155556,
+      "fast-transport-belt": 0.233333,
+      "transport-belt": 0.466667
+     },
+     "material": "iron-plate",
+     "per_s": 3.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "steel-plate",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "advanced-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 0.75,
+     "surplus": 0.0
+    },
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 12.0,
+     "surplus": 0.6
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 3.0,
+     "surplus": 1.0
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "engine-unit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 0.6,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 3.0,
+     "surplus": 5.0
+    },
+    {
+     "demand_per_s": 1.0,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 3.0,
+     "surplus": 2.0
+    }
+   ],
+   "kind": "direct",
+   "lane_items": [],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 48,
+   "machines_per_period": 16,
+   "order": 4,
+   "over_target": 0.0,
+   "periods": 3,
+   "rate": 0.5,
+   "rate_per_period": 0.166667,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 1
+   },
+   "stages": [
+    {
+     "machines": 4,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 3,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 2,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 4,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "4:3:1:1:1:2:4 x3 direct"
+  },
+  {
+   "base": "4:3:1:1:1:2:4 x3",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.077778,
+     "lane_share": {
+      "express-transport-belt": 0.155556,
+      "fast-transport-belt": 0.233333,
+      "transport-belt": 0.466667
+     },
+     "material": "iron-plate",
+     "per_s": 3.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "steel-plate",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "on": "lane",
+     "supply_per_s": 0.75,
+     "surplus": 0.0
+    },
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 12.0,
+     "surplus": 0.6
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 3.0,
+     "surplus": 1.0
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.007407,
+      "fast-transport-belt": 0.011111,
+      "transport-belt": 0.022222
+     },
+     "on": "lane",
+     "supply_per_s": 0.6,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 3.0,
+     "surplus": 5.0
+    },
+    {
+     "demand_per_s": 1.0,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 3.0,
+     "surplus": 2.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 11 only (heights 12-16 need 4896722880 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 11 only (heights 12-16 need 4896722880 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 48,
+   "machines_per_period": 16,
+   "order": 5,
+   "over_target": 0.0,
+   "periods": 3,
+   "rate": 0.5,
+   "rate_per_period": 0.166667,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": false,
+    "min_reach_without_undergrounds": 1,
+    "unproven": {
+     "1": "static budget: rows checked up to height 11 only (heights 12-16 need 4896722880 row assignments, budget 32000000)",
+     "2": "static budget: rows checked up to height 11 only (heights 12-16 need 4896722880 row assignments, budget 32000000)"
+    }
+   },
+   "stages": [
+    {
+     "machines": 4,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 3,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 2,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 4,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "4:3:1:1:1:2:4 x3 lanes=engine-unit+advanced-circuit"
+  },
+  {
+   "base": "4:3:1:1:1:2:4 x3",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.077778,
+     "lane_share": {
+      "express-transport-belt": 0.155556,
+      "fast-transport-belt": 0.233333,
+      "transport-belt": 0.466667
+     },
+     "material": "iron-plate",
+     "per_s": 3.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "steel-plate",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "on": "lane",
+     "supply_per_s": 0.75,
+     "surplus": 0.0
+    },
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.111111,
+      "fast-transport-belt": 0.166667,
+      "transport-belt": 0.333333
+     },
+     "on": "lane",
+     "supply_per_s": 12.0,
+     "surplus": 0.6
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 1.0
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.007407,
+      "fast-transport-belt": 0.011111,
+      "transport-belt": 0.022222
+     },
+     "on": "lane",
+     "supply_per_s": 0.6,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.007407,
+      "fast-transport-belt": 0.011111,
+      "transport-belt": 0.022222
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 5.0
+    },
+    {
+     "demand_per_s": 1.0,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.014815,
+      "fast-transport-belt": 0.022222,
+      "transport-belt": 0.044444
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 2.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit",
+    "iron-gear-wheel",
+    "pipe",
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 12 only (heights 13-16 need 86913350924400 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 12 only (heights 13-16 need 86913350924400 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 48,
+   "machines_per_period": 16,
+   "order": 6,
+   "over_target": 0.0,
+   "periods": 3,
+   "rate": 0.5,
+   "rate_per_period": 0.166667,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": false,
+    "min_reach_without_undergrounds": 1,
+    "unproven": {
+     "1": "static budget: rows checked up to height 12 only (heights 13-16 need 86913350924400 row assignments, budget 32000000)",
+     "2": "static budget: rows checked up to height 12 only (heights 13-16 need 86913350924400 row assignments, budget 32000000)"
+    }
+   },
+   "stages": [
+    {
+     "machines": 4,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 3,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 2,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 4,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "4:3:1:1:1:2:4 x3 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+  },
+  {
+   "base": "6:6:1:1:1:3:7 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.097222,
+     "lane_share": {
+      "express-transport-belt": 0.194444,
+      "fast-transport-belt": 0.291667,
+      "transport-belt": 0.583333
+     },
+     "material": "copper-plate",
+     "per_s": 4.375,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.090741,
+     "lane_share": {
+      "express-transport-belt": 0.181481,
+      "fast-transport-belt": 0.272222,
+      "transport-belt": 0.544444
+     },
+     "material": "iron-plate",
+     "per_s": 4.083333,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.038889,
+     "lane_share": {
+      "express-transport-belt": 0.077778,
+      "fast-transport-belt": 0.116667,
+      "transport-belt": 0.233333
+     },
+     "material": "plastic-bar",
+     "per_s": 1.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.012963,
+     "lane_share": {
+      "express-transport-belt": 0.025926,
+      "fast-transport-belt": 0.038889,
+      "transport-belt": 0.077778
+     },
+     "material": "steel-plate",
+     "per_s": 0.583333,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.006481,
+     "lane_share": {
+      "express-transport-belt": 0.012963,
+      "fast-transport-belt": 0.019444,
+      "transport-belt": 0.038889
+     },
+     "material": "sulfur",
+     "per_s": 0.291667,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.012963,
+     "lane_share": {
+      "express-transport-belt": 0.025926,
+      "fast-transport-belt": 0.038889,
+      "transport-belt": 0.077778
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.583333,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.875,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.019444,
+      "fast-transport-belt": 0.029167,
+      "transport-belt": 0.058333
+     },
+     "on": "lane",
+     "supply_per_s": 1.0,
+     "surplus": 0.142857
+    },
+    {
+     "demand_per_s": 8.75,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 12.0,
+     "surplus": 0.371429
+    },
+    {
+     "demand_per_s": 1.75,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 2.0,
+     "surplus": 0.142857
+    },
+    {
+     "demand_per_s": 0.583333,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.012963,
+      "fast-transport-belt": 0.019444,
+      "transport-belt": 0.038889
+     },
+     "on": "lane",
+     "supply_per_s": 0.6,
+     "surplus": 0.028571
+    },
+    {
+     "demand_per_s": 0.583333,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 2.0,
+     "surplus": 2.428571
+    },
+    {
+     "demand_per_s": 1.166667,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 2.0,
+     "surplus": 0.714286
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 14 only (heights 15-16 need 2312692200 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 14 only (heights 15-16 need 2312692200 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 50,
+   "machines_per_period": 25,
+   "order": 7,
+   "over_target": 0.166667,
+   "periods": 2,
+   "rate": 0.583333,
+   "rate_per_period": 0.291667,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": false,
+    "min_reach_without_undergrounds": 1,
+    "unproven": {
+     "1": "static budget: rows checked up to height 14 only (heights 15-16 need 2312692200 row assignments, budget 32000000)",
+     "2": "static budget: rows checked up to height 14 only (heights 15-16 need 2312692200 row assignments, budget 32000000)"
+    }
+   },
+   "stages": [
+    {
+     "machines": 6,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 6,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 3,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 7,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "6:6:1:1:1:3:7 x2 lanes=engine-unit+advanced-circuit"
+  },
+  {
+   "base": "6:6:1:1:1:3:7 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.097222,
+     "lane_share": {
+      "express-transport-belt": 0.194444,
+      "fast-transport-belt": 0.291667,
+      "transport-belt": 0.583333
+     },
+     "material": "copper-plate",
+     "per_s": 4.375,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.090741,
+     "lane_share": {
+      "express-transport-belt": 0.181481,
+      "fast-transport-belt": 0.272222,
+      "transport-belt": 0.544444
+     },
+     "material": "iron-plate",
+     "per_s": 4.083333,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.038889,
+     "lane_share": {
+      "express-transport-belt": 0.077778,
+      "fast-transport-belt": 0.116667,
+      "transport-belt": 0.233333
+     },
+     "material": "plastic-bar",
+     "per_s": 1.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.012963,
+     "lane_share": {
+      "express-transport-belt": 0.025926,
+      "fast-transport-belt": 0.038889,
+      "transport-belt": 0.077778
+     },
+     "material": "steel-plate",
+     "per_s": 0.583333,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.006481,
+     "lane_share": {
+      "express-transport-belt": 0.012963,
+      "fast-transport-belt": 0.019444,
+      "transport-belt": 0.038889
+     },
+     "material": "sulfur",
+     "per_s": 0.291667,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.012963,
+     "lane_share": {
+      "express-transport-belt": 0.025926,
+      "fast-transport-belt": 0.038889,
+      "transport-belt": 0.077778
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.583333,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.875,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.019444,
+      "fast-transport-belt": 0.029167,
+      "transport-belt": 0.058333
+     },
+     "on": "lane",
+     "supply_per_s": 1.0,
+     "surplus": 0.142857
+    },
+    {
+     "demand_per_s": 8.75,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.194444,
+      "fast-transport-belt": 0.291667,
+      "transport-belt": 0.583333
+     },
+     "on": "lane",
+     "supply_per_s": 12.0,
+     "surplus": 0.371429
+    },
+    {
+     "demand_per_s": 1.75,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.038889,
+      "fast-transport-belt": 0.058333,
+      "transport-belt": 0.116667
+     },
+     "on": "lane",
+     "supply_per_s": 2.0,
+     "surplus": 0.142857
+    },
+    {
+     "demand_per_s": 0.583333,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.012963,
+      "fast-transport-belt": 0.019444,
+      "transport-belt": 0.038889
+     },
+     "on": "lane",
+     "supply_per_s": 0.6,
+     "surplus": 0.028571
+    },
+    {
+     "demand_per_s": 0.583333,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.012963,
+      "fast-transport-belt": 0.019444,
+      "transport-belt": 0.038889
+     },
+     "on": "lane",
+     "supply_per_s": 2.0,
+     "surplus": 2.428571
+    },
+    {
+     "demand_per_s": 1.166667,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.025926,
+      "fast-transport-belt": 0.038889,
+      "transport-belt": 0.077778
+     },
+     "on": "lane",
+     "supply_per_s": 2.0,
+     "surplus": 0.714286
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit",
+    "iron-gear-wheel",
+    "pipe",
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 15 only (heights 16-16 need 599350752000 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 15 only (heights 16-16 need 599350752000 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 50,
+   "machines_per_period": 25,
+   "order": 8,
+   "over_target": 0.166667,
+   "periods": 2,
+   "rate": 0.583333,
+   "rate_per_period": 0.291667,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": false,
+    "min_reach_without_undergrounds": 1,
+    "unproven": {
+     "1": "static budget: rows checked up to height 15 only (heights 16-16 need 599350752000 row assignments, budget 32000000)",
+     "2": "static budget: rows checked up to height 15 only (heights 16-16 need 599350752000 row assignments, budget 32000000)"
+    }
+   },
+   "stages": [
+    {
+     "machines": 6,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 6,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 3,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 7,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "6:6:1:1:1:3:7 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+  },
+  {
+   "base": "3:3:1:1:1:1:3 x4",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.077778,
+     "lane_share": {
+      "express-transport-belt": 0.155556,
+      "fast-transport-belt": 0.233333,
+      "transport-belt": 0.466667
+     },
+     "material": "iron-plate",
+     "per_s": 3.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "steel-plate",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "advanced-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 1.0,
+     "surplus": 0.333333
+    },
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 8.0,
+     "surplus": 0.066667
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 4.0,
+     "surplus": 1.666667
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "engine-unit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 0.6,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 4.0,
+     "surplus": 7.0
+    },
+    {
+     "demand_per_s": 1.0,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 4.0,
+     "surplus": 3.0
+    }
+   ],
+   "kind": "direct",
+   "lane_items": [],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 52,
+   "machines_per_period": 13,
+   "order": 9,
+   "over_target": 0.0,
+   "periods": 4,
+   "rate": 0.5,
+   "rate_per_period": 0.125,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 1
+   },
+   "stages": [
+    {
+     "machines": 3,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 3,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 3,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "3:3:1:1:1:1:3 x4 direct"
+  },
+  {
+   "base": "3:3:1:1:1:1:3 x4",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.077778,
+     "lane_share": {
+      "express-transport-belt": 0.155556,
+      "fast-transport-belt": 0.233333,
+      "transport-belt": 0.466667
+     },
+     "material": "iron-plate",
+     "per_s": 3.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "steel-plate",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.008333,
+      "fast-transport-belt": 0.0125,
+      "transport-belt": 0.025
+     },
+     "on": "lane",
+     "supply_per_s": 1.0,
+     "surplus": 0.333333
+    },
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 8.0,
+     "surplus": 0.066667
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 4.0,
+     "surplus": 1.666667
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.005556,
+      "fast-transport-belt": 0.008333,
+      "transport-belt": 0.016667
+     },
+     "on": "lane",
+     "supply_per_s": 0.6,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 4.0,
+     "surplus": 7.0
+    },
+    {
+     "demand_per_s": 1.0,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 4.0,
+     "surplus": 3.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 10 only (heights 11-16 need 5070542400 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 10 only (heights 11-16 need 5070542400 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 52,
+   "machines_per_period": 13,
+   "order": 10,
+   "over_target": 0.0,
+   "periods": 4,
+   "rate": 0.5,
+   "rate_per_period": 0.125,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": false,
+    "min_reach_without_undergrounds": 1,
+    "unproven": {
+     "1": "static budget: rows checked up to height 10 only (heights 11-16 need 5070542400 row assignments, budget 32000000)",
+     "2": "static budget: rows checked up to height 10 only (heights 11-16 need 5070542400 row assignments, budget 32000000)"
+    }
+   },
+   "stages": [
+    {
+     "machines": 3,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 3,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 3,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "3:3:1:1:1:1:3 x4 lanes=engine-unit+advanced-circuit"
+  },
+  {
+   "base": "3:3:1:1:1:1:3 x4",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.077778,
+     "lane_share": {
+      "express-transport-belt": 0.155556,
+      "fast-transport-belt": 0.233333,
+      "transport-belt": 0.466667
+     },
+     "material": "iron-plate",
+     "per_s": 3.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "steel-plate",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.008333,
+      "fast-transport-belt": 0.0125,
+      "transport-belt": 0.025
+     },
+     "on": "lane",
+     "supply_per_s": 1.0,
+     "surplus": 0.333333
+    },
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.083333,
+      "fast-transport-belt": 0.125,
+      "transport-belt": 0.25
+     },
+     "on": "lane",
+     "supply_per_s": 8.0,
+     "surplus": 0.066667
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.016667,
+      "fast-transport-belt": 0.025,
+      "transport-belt": 0.05
+     },
+     "on": "lane",
+     "supply_per_s": 4.0,
+     "surplus": 1.666667
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.005556,
+      "fast-transport-belt": 0.008333,
+      "transport-belt": 0.016667
+     },
+     "on": "lane",
+     "supply_per_s": 0.6,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.005556,
+      "fast-transport-belt": 0.008333,
+      "transport-belt": 0.016667
+     },
+     "on": "lane",
+     "supply_per_s": 4.0,
+     "surplus": 7.0
+    },
+    {
+     "demand_per_s": 1.0,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "on": "lane",
+     "supply_per_s": 4.0,
+     "surplus": 3.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit",
+    "iron-gear-wheel",
+    "pipe",
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 11 only (heights 12-16 need 113266342450800 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 11 only (heights 12-16 need 113266342450800 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 52,
+   "machines_per_period": 13,
+   "order": 11,
+   "over_target": 0.0,
+   "periods": 4,
+   "rate": 0.5,
+   "rate_per_period": 0.125,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": false,
+    "min_reach_without_undergrounds": 1,
+    "unproven": {
+     "1": "static budget: rows checked up to height 11 only (heights 12-16 need 113266342450800 row assignments, budget 32000000)",
+     "2": "static budget: rows checked up to height 11 only (heights 12-16 need 113266342450800 row assignments, budget 32000000)"
+    }
+   },
+   "stages": [
+    {
+     "machines": 3,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 3,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 3,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "3:3:1:1:1:1:3 x4 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+  },
+  {
+   "base": "7:6:1:1:1:3:8 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.111111,
+     "lane_share": {
+      "express-transport-belt": 0.222222,
+      "fast-transport-belt": 0.333333,
+      "transport-belt": 0.666667
+     },
+     "material": "copper-plate",
+     "per_s": 5.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.103704,
+     "lane_share": {
+      "express-transport-belt": 0.207407,
+      "fast-transport-belt": 0.311111,
+      "transport-belt": 0.622222
+     },
+     "material": "iron-plate",
+     "per_s": 4.666667,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.044444,
+     "lane_share": {
+      "express-transport-belt": 0.088889,
+      "fast-transport-belt": 0.133333,
+      "transport-belt": 0.266667
+     },
+     "material": "plastic-bar",
+     "per_s": 2.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.014815,
+     "lane_share": {
+      "express-transport-belt": 0.02963,
+      "fast-transport-belt": 0.044444,
+      "transport-belt": 0.088889
+     },
+     "material": "steel-plate",
+     "per_s": 0.666667,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.007407,
+     "lane_share": {
+      "express-transport-belt": 0.014815,
+      "fast-transport-belt": 0.022222,
+      "transport-belt": 0.044444
+     },
+     "material": "sulfur",
+     "per_s": 0.333333,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.014815,
+     "lane_share": {
+      "express-transport-belt": 0.02963,
+      "fast-transport-belt": 0.044444,
+      "transport-belt": 0.088889
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.666667,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 1.0,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "on": "lane",
+     "supply_per_s": 1.0,
+     "surplus": 0.0
+    },
+    {
+     "demand_per_s": 10.0,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 12.0,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 2.0,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 2.0,
+     "surplus": 0.0
+    },
+    {
+     "demand_per_s": 0.666667,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.014815,
+      "fast-transport-belt": 0.022222,
+      "transport-belt": 0.044444
+     },
+     "on": "lane",
+     "supply_per_s": 0.7,
+     "surplus": 0.05
+    },
+    {
+     "demand_per_s": 0.666667,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 2.0,
+     "surplus": 2.0
+    },
+    {
+     "demand_per_s": 1.333333,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 2.0,
+     "surplus": 0.5
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 14 only (heights 15-16 need 698279400 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 14 only (heights 15-16 need 698279400 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 54,
+   "machines_per_period": 27,
+   "order": 12,
+   "over_target": 0.333333,
+   "periods": 2,
+   "rate": 0.666667,
+   "rate_per_period": 0.333333,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": false,
+    "min_reach_without_undergrounds": 1,
+    "unproven": {
+     "1": "static budget: rows checked up to height 14 only (heights 15-16 need 698279400 row assignments, budget 32000000)",
+     "2": "static budget: rows checked up to height 14 only (heights 15-16 need 698279400 row assignments, budget 32000000)"
+    }
+   },
+   "stages": [
+    {
+     "machines": 7,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 6,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 3,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 8,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "7:6:1:1:1:3:8 x2 lanes=engine-unit+advanced-circuit"
+  },
+  {
+   "base": "7:6:1:1:1:3:8 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.111111,
+     "lane_share": {
+      "express-transport-belt": 0.222222,
+      "fast-transport-belt": 0.333333,
+      "transport-belt": 0.666667
+     },
+     "material": "copper-plate",
+     "per_s": 5.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.103704,
+     "lane_share": {
+      "express-transport-belt": 0.207407,
+      "fast-transport-belt": 0.311111,
+      "transport-belt": 0.622222
+     },
+     "material": "iron-plate",
+     "per_s": 4.666667,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.044444,
+     "lane_share": {
+      "express-transport-belt": 0.088889,
+      "fast-transport-belt": 0.133333,
+      "transport-belt": 0.266667
+     },
+     "material": "plastic-bar",
+     "per_s": 2.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.014815,
+     "lane_share": {
+      "express-transport-belt": 0.02963,
+      "fast-transport-belt": 0.044444,
+      "transport-belt": 0.088889
+     },
+     "material": "steel-plate",
+     "per_s": 0.666667,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.007407,
+     "lane_share": {
+      "express-transport-belt": 0.014815,
+      "fast-transport-belt": 0.022222,
+      "transport-belt": 0.044444
+     },
+     "material": "sulfur",
+     "per_s": 0.333333,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.014815,
+     "lane_share": {
+      "express-transport-belt": 0.02963,
+      "fast-transport-belt": 0.044444,
+      "transport-belt": 0.088889
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.666667,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 1.0,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "on": "lane",
+     "supply_per_s": 1.0,
+     "surplus": 0.0
+    },
+    {
+     "demand_per_s": 10.0,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.222222,
+      "fast-transport-belt": 0.333333,
+      "transport-belt": 0.666667
+     },
+     "on": "lane",
+     "supply_per_s": 12.0,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 2.0,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.044444,
+      "fast-transport-belt": 0.066667,
+      "transport-belt": 0.133333
+     },
+     "on": "lane",
+     "supply_per_s": 2.0,
+     "surplus": 0.0
+    },
+    {
+     "demand_per_s": 0.666667,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.014815,
+      "fast-transport-belt": 0.022222,
+      "transport-belt": 0.044444
+     },
+     "on": "lane",
+     "supply_per_s": 0.7,
+     "surplus": 0.05
+    },
+    {
+     "demand_per_s": 0.666667,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.014815,
+      "fast-transport-belt": 0.022222,
+      "transport-belt": 0.044444
+     },
+     "on": "lane",
+     "supply_per_s": 2.0,
+     "surplus": 2.0
+    },
+    {
+     "demand_per_s": 1.333333,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.02963,
+      "fast-transport-belt": 0.044444,
+      "transport-belt": 0.088889
+     },
+     "on": "lane",
+     "supply_per_s": 2.0,
+     "surplus": 0.5
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit",
+    "iron-gear-wheel",
+    "pipe",
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 15 only (heights 16-16 need 599350752000 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 15 only (heights 16-16 need 599350752000 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 54,
+   "machines_per_period": 27,
+   "order": 13,
+   "over_target": 0.333333,
+   "periods": 2,
+   "rate": 0.666667,
+   "rate_per_period": 0.333333,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": false,
+    "min_reach_without_undergrounds": 1,
+    "unproven": {
+     "1": "static budget: rows checked up to height 15 only (heights 16-16 need 599350752000 row assignments, budget 32000000)",
+     "2": "static budget: rows checked up to height 15 only (heights 16-16 need 599350752000 row assignments, budget 32000000)"
+    }
+   },
+   "stages": [
+    {
+     "machines": 7,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 6,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 3,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 8,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "7:6:1:1:1:3:8 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+  },
+  {
+   "base": "5:4:1:1:1:2:5 x3",
+   "belts": [
+    {
+     "belt_share_fastest": 0.104167,
+     "lane_share": {
+      "express-transport-belt": 0.208333,
+      "fast-transport-belt": 0.3125,
+      "transport-belt": 0.625
+     },
+     "material": "copper-plate",
+     "per_s": 4.6875,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.097222,
+     "lane_share": {
+      "express-transport-belt": 0.194444,
+      "fast-transport-belt": 0.291667,
+      "transport-belt": 0.583333
+     },
+     "material": "iron-plate",
+     "per_s": 4.375,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.041667,
+     "lane_share": {
+      "express-transport-belt": 0.083333,
+      "fast-transport-belt": 0.125,
+      "transport-belt": 0.25
+     },
+     "material": "plastic-bar",
+     "per_s": 1.875,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.013889,
+     "lane_share": {
+      "express-transport-belt": 0.027778,
+      "fast-transport-belt": 0.041667,
+      "transport-belt": 0.083333
+     },
+     "material": "steel-plate",
+     "per_s": 0.625,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.006944,
+     "lane_share": {
+      "express-transport-belt": 0.013889,
+      "fast-transport-belt": 0.020833,
+      "transport-belt": 0.041667
+     },
+     "material": "sulfur",
+     "per_s": 0.3125,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.013889,
+     "lane_share": {
+      "express-transport-belt": 0.027778,
+      "fast-transport-belt": 0.041667,
+      "transport-belt": 0.083333
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.625,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.9375,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.013889,
+      "fast-transport-belt": 0.020833,
+      "transport-belt": 0.041667
+     },
+     "on": "lane",
+     "supply_per_s": 1.0,
+     "surplus": 0.066667
+    },
+    {
+     "demand_per_s": 9.375,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 12.0,
+     "surplus": 0.28
+    },
+    {
+     "demand_per_s": 1.875,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 3.0,
+     "surplus": 0.6
+    },
+    {
+     "demand_per_s": 0.625,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.009259,
+      "fast-transport-belt": 0.013889,
+      "transport-belt": 0.027778
+     },
+     "on": "lane",
+     "supply_per_s": 0.75,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 0.625,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 3.0,
+     "surplus": 3.8
+    },
+    {
+     "demand_per_s": 1.25,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 3.0,
+     "surplus": 1.4
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 12 only (heights 13-16 need 4518344880 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 12 only (heights 13-16 need 4518344880 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 57,
+   "machines_per_period": 19,
+   "order": 14,
+   "over_target": 0.25,
+   "periods": 3,
+   "rate": 0.625,
+   "rate_per_period": 0.208333,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": false,
+    "min_reach_without_undergrounds": 1,
+    "unproven": {
+     "1": "static budget: rows checked up to height 12 only (heights 13-16 need 4518344880 row assignments, budget 32000000)",
+     "2": "static budget: rows checked up to height 12 only (heights 13-16 need 4518344880 row assignments, budget 32000000)"
+    }
+   },
+   "stages": [
+    {
+     "machines": 5,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 4,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 2,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 5,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "5:4:1:1:1:2:5 x3 lanes=engine-unit+advanced-circuit"
+  },
+  {
+   "base": "5:4:1:1:1:2:5 x3",
+   "belts": [
+    {
+     "belt_share_fastest": 0.104167,
+     "lane_share": {
+      "express-transport-belt": 0.208333,
+      "fast-transport-belt": 0.3125,
+      "transport-belt": 0.625
+     },
+     "material": "copper-plate",
+     "per_s": 4.6875,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.097222,
+     "lane_share": {
+      "express-transport-belt": 0.194444,
+      "fast-transport-belt": 0.291667,
+      "transport-belt": 0.583333
+     },
+     "material": "iron-plate",
+     "per_s": 4.375,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.041667,
+     "lane_share": {
+      "express-transport-belt": 0.083333,
+      "fast-transport-belt": 0.125,
+      "transport-belt": 0.25
+     },
+     "material": "plastic-bar",
+     "per_s": 1.875,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.013889,
+     "lane_share": {
+      "express-transport-belt": 0.027778,
+      "fast-transport-belt": 0.041667,
+      "transport-belt": 0.083333
+     },
+     "material": "steel-plate",
+     "per_s": 0.625,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.006944,
+     "lane_share": {
+      "express-transport-belt": 0.013889,
+      "fast-transport-belt": 0.020833,
+      "transport-belt": 0.041667
+     },
+     "material": "sulfur",
+     "per_s": 0.3125,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.013889,
+     "lane_share": {
+      "express-transport-belt": 0.027778,
+      "fast-transport-belt": 0.041667,
+      "transport-belt": 0.083333
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.625,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.9375,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.013889,
+      "fast-transport-belt": 0.020833,
+      "transport-belt": 0.041667
+     },
+     "on": "lane",
+     "supply_per_s": 1.0,
+     "surplus": 0.066667
+    },
+    {
+     "demand_per_s": 9.375,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.138889,
+      "fast-transport-belt": 0.208333,
+      "transport-belt": 0.416667
+     },
+     "on": "lane",
+     "supply_per_s": 12.0,
+     "surplus": 0.28
+    },
+    {
+     "demand_per_s": 1.875,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.027778,
+      "fast-transport-belt": 0.041667,
+      "transport-belt": 0.083333
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 0.6
+    },
+    {
+     "demand_per_s": 0.625,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.009259,
+      "fast-transport-belt": 0.013889,
+      "transport-belt": 0.027778
+     },
+     "on": "lane",
+     "supply_per_s": 0.75,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 0.625,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.009259,
+      "fast-transport-belt": 0.013889,
+      "transport-belt": 0.027778
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 3.8
+    },
+    {
+     "demand_per_s": 1.25,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.018519,
+      "fast-transport-belt": 0.027778,
+      "transport-belt": 0.055556
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 1.4
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit",
+    "iron-gear-wheel",
+    "pipe",
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 13 only (heights 14-16 need 43370518791600 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 13 only (heights 14-16 need 43370518791600 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 57,
+   "machines_per_period": 19,
+   "order": 15,
+   "over_target": 0.25,
+   "periods": 3,
+   "rate": 0.625,
+   "rate_per_period": 0.208333,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": false,
+    "min_reach_without_undergrounds": 1,
+    "unproven": {
+     "1": "static budget: rows checked up to height 13 only (heights 14-16 need 43370518791600 row assignments, budget 32000000)",
+     "2": "static budget: rows checked up to height 13 only (heights 14-16 need 43370518791600 row assignments, budget 32000000)"
+    }
+   },
+   "stages": [
+    {
+     "machines": 5,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 4,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 2,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 5,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "5:4:1:1:1:2:5 x3 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+  },
+  {
+   "base": "2:2:1:1:1:1:2 x6",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.077778,
+     "lane_share": {
+      "express-transport-belt": 0.155556,
+      "fast-transport-belt": 0.233333,
+      "transport-belt": 0.466667
+     },
+     "material": "iron-plate",
+     "per_s": 3.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "steel-plate",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "advanced-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 1.0,
+     "surplus": 0.333333
+    },
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 12.0,
+     "surplus": 0.6
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 6.0,
+     "surplus": 3.0
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "engine-unit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 0.6,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 6.0,
+     "surplus": 11.0
+    },
+    {
+     "demand_per_s": 1.0,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 6.0,
+     "surplus": 5.0
+    }
+   ],
+   "kind": "direct",
+   "lane_items": [],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 60,
+   "machines_per_period": 10,
+   "order": 16,
+   "over_target": 0.0,
+   "periods": 6,
+   "rate": 0.5,
+   "rate_per_period": 0.083333,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 1
+   },
+   "stages": [
+    {
+     "machines": 2,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 2,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 2,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "2:2:1:1:1:1:2 x6 direct"
+  },
+  {
+   "base": "2:2:1:1:1:1:2 x6",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.077778,
+     "lane_share": {
+      "express-transport-belt": 0.155556,
+      "fast-transport-belt": 0.233333,
+      "transport-belt": 0.466667
+     },
+     "material": "iron-plate",
+     "per_s": 3.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "steel-plate",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.005556,
+      "fast-transport-belt": 0.008333,
+      "transport-belt": 0.016667
+     },
+     "on": "lane",
+     "supply_per_s": 1.0,
+     "surplus": 0.333333
+    },
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 12.0,
+     "surplus": 0.6
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 6.0,
+     "surplus": 3.0
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.003704,
+      "fast-transport-belt": 0.005556,
+      "transport-belt": 0.011111
+     },
+     "on": "lane",
+     "supply_per_s": 0.6,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 6.0,
+     "surplus": 11.0
+    },
+    {
+     "demand_per_s": 1.0,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 6.0,
+     "surplus": 5.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 10 only (heights 11-16 need 5142891600 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 10 only (heights 11-16 need 5142891600 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 60,
+   "machines_per_period": 10,
+   "order": 17,
+   "over_target": 0.0,
+   "periods": 6,
+   "rate": 0.5,
+   "rate_per_period": 0.083333,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": false,
+    "min_reach_without_undergrounds": 1,
+    "unproven": {
+     "1": "static budget: rows checked up to height 10 only (heights 11-16 need 5142891600 row assignments, budget 32000000)",
+     "2": "static budget: rows checked up to height 10 only (heights 11-16 need 5142891600 row assignments, budget 32000000)"
+    }
+   },
+   "stages": [
+    {
+     "machines": 2,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 2,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 2,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "2:2:1:1:1:1:2 x6 lanes=engine-unit+advanced-circuit"
+  },
+  {
+   "base": "2:2:1:1:1:1:2 x6",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.077778,
+     "lane_share": {
+      "express-transport-belt": 0.155556,
+      "fast-transport-belt": 0.233333,
+      "transport-belt": 0.466667
+     },
+     "material": "iron-plate",
+     "per_s": 3.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "steel-plate",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.005556,
+      "fast-transport-belt": 0.008333,
+      "transport-belt": 0.016667
+     },
+     "on": "lane",
+     "supply_per_s": 1.0,
+     "surplus": 0.333333
+    },
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.055556,
+      "fast-transport-belt": 0.083333,
+      "transport-belt": 0.166667
+     },
+     "on": "lane",
+     "supply_per_s": 12.0,
+     "surplus": 0.6
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "on": "lane",
+     "supply_per_s": 6.0,
+     "surplus": 3.0
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.003704,
+      "fast-transport-belt": 0.005556,
+      "transport-belt": 0.011111
+     },
+     "on": "lane",
+     "supply_per_s": 0.6,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.003704,
+      "fast-transport-belt": 0.005556,
+      "transport-belt": 0.011111
+     },
+     "on": "lane",
+     "supply_per_s": 6.0,
+     "surplus": 11.0
+    },
+    {
+     "demand_per_s": 1.0,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.007407,
+      "fast-transport-belt": 0.011111,
+      "transport-belt": 0.022222
+     },
+     "on": "lane",
+     "supply_per_s": 6.0,
+     "surplus": 5.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit",
+    "iron-gear-wheel",
+    "pipe",
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 10 only (heights 11-16 need 122892104134800 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 10 only (heights 11-16 need 122892104134800 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 60,
+   "machines_per_period": 10,
+   "order": 18,
+   "over_target": 0.0,
+   "periods": 6,
+   "rate": 0.5,
+   "rate_per_period": 0.083333,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": false,
+    "min_reach_without_undergrounds": 1,
+    "unproven": {
+     "1": "static budget: rows checked up to height 10 only (heights 11-16 need 122892104134800 row assignments, budget 32000000)",
+     "2": "static budget: rows checked up to height 10 only (heights 11-16 need 122892104134800 row assignments, budget 32000000)"
+    }
+   },
+   "stages": [
+    {
+     "machines": 2,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 2,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 2,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "2:2:1:1:1:1:2 x6 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+  },
+  {
+   "base": "8:7:1:1:2:3:9 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.125,
+     "lane_share": {
+      "express-transport-belt": 0.25,
+      "fast-transport-belt": 0.375,
+      "transport-belt": 0.75
+     },
+     "material": "copper-plate",
+     "per_s": 5.625,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.116667,
+     "lane_share": {
+      "express-transport-belt": 0.233333,
+      "fast-transport-belt": 0.35,
+      "transport-belt": 0.7
+     },
+     "material": "iron-plate",
+     "per_s": 5.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.05,
+     "lane_share": {
+      "express-transport-belt": 0.1,
+      "fast-transport-belt": 0.15,
+      "transport-belt": 0.3
+     },
+     "material": "plastic-bar",
+     "per_s": 2.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "steel-plate",
+     "per_s": 0.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.008333,
+     "lane_share": {
+      "express-transport-belt": 0.016667,
+      "fast-transport-belt": 0.025,
+      "transport-belt": 0.05
+     },
+     "material": "sulfur",
+     "per_s": 0.375,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.75,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 1.125,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.025,
+      "fast-transport-belt": 0.0375,
+      "transport-belt": 0.075
+     },
+     "on": "lane",
+     "supply_per_s": 1.166667,
+     "surplus": 0.037037
+    },
+    {
+     "demand_per_s": 11.25,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 12.0,
+     "surplus": 0.066667
+    },
+    {
+     "demand_per_s": 2.25,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 4.0,
+     "surplus": 0.777778
+    },
+    {
+     "demand_per_s": 0.75,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.016667,
+      "fast-transport-belt": 0.025,
+      "transport-belt": 0.05
+     },
+     "on": "lane",
+     "supply_per_s": 0.8,
+     "surplus": 0.066667
+    },
+    {
+     "demand_per_s": 0.75,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 2.0,
+     "surplus": 1.666667
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 2.0,
+     "surplus": 0.333333
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": "static belt rows refute every height up to 16 at width 32"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": "static belt rows refute every height up to 16 at width 32"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 62,
+   "machines_per_period": 31,
+   "order": 19,
+   "over_target": 0.5,
+   "periods": 2,
+   "rate": 0.75,
+   "rate_per_period": 0.375,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": "static belt rows refute every height up to 16 at width 32"
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": null
+   },
+   "stages": [
+    {
+     "machines": 8,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 7,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 2,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 3,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 9,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "8:7:1:1:2:3:9 x2 lanes=engine-unit+advanced-circuit"
+  },
+  {
+   "base": "8:7:1:1:2:3:9 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.125,
+     "lane_share": {
+      "express-transport-belt": 0.25,
+      "fast-transport-belt": 0.375,
+      "transport-belt": 0.75
+     },
+     "material": "copper-plate",
+     "per_s": 5.625,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.116667,
+     "lane_share": {
+      "express-transport-belt": 0.233333,
+      "fast-transport-belt": 0.35,
+      "transport-belt": 0.7
+     },
+     "material": "iron-plate",
+     "per_s": 5.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.05,
+     "lane_share": {
+      "express-transport-belt": 0.1,
+      "fast-transport-belt": 0.15,
+      "transport-belt": 0.3
+     },
+     "material": "plastic-bar",
+     "per_s": 2.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "steel-plate",
+     "per_s": 0.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.008333,
+     "lane_share": {
+      "express-transport-belt": 0.016667,
+      "fast-transport-belt": 0.025,
+      "transport-belt": 0.05
+     },
+     "material": "sulfur",
+     "per_s": 0.375,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.75,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 1.125,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.025,
+      "fast-transport-belt": 0.0375,
+      "transport-belt": 0.075
+     },
+     "on": "lane",
+     "supply_per_s": 1.166667,
+     "surplus": 0.037037
+    },
+    {
+     "demand_per_s": 11.25,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.25,
+      "fast-transport-belt": 0.375,
+      "transport-belt": 0.75
+     },
+     "on": "lane",
+     "supply_per_s": 12.0,
+     "surplus": 0.066667
+    },
+    {
+     "demand_per_s": 2.25,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.05,
+      "fast-transport-belt": 0.075,
+      "transport-belt": 0.15
+     },
+     "on": "lane",
+     "supply_per_s": 4.0,
+     "surplus": 0.777778
+    },
+    {
+     "demand_per_s": 0.75,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.016667,
+      "fast-transport-belt": 0.025,
+      "transport-belt": 0.05
+     },
+     "on": "lane",
+     "supply_per_s": 0.8,
+     "surplus": 0.066667
+    },
+    {
+     "demand_per_s": 0.75,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.016667,
+      "fast-transport-belt": 0.025,
+      "transport-belt": 0.05
+     },
+     "on": "lane",
+     "supply_per_s": 2.0,
+     "surplus": 1.666667
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "on": "lane",
+     "supply_per_s": 2.0,
+     "surplus": 0.333333
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit",
+    "iron-gear-wheel",
+    "pipe",
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": "static belt rows refute every height up to 16 at width 32"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": "static belt rows refute every height up to 16 at width 32"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 62,
+   "machines_per_period": 31,
+   "order": 20,
+   "over_target": 0.5,
+   "periods": 2,
+   "rate": 0.75,
+   "rate_per_period": 0.375,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": "static belt rows refute every height up to 16 at width 32"
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": null
+   },
+   "stages": [
+    {
+     "machines": 8,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 7,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 2,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 3,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 9,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "8:7:1:1:2:3:9 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+  },
+  {
+   "base": "9:8:1:1:2:4:10 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.138889,
+     "lane_share": {
+      "express-transport-belt": 0.277778,
+      "fast-transport-belt": 0.416667,
+      "transport-belt": 0.833333
+     },
+     "material": "copper-plate",
+     "per_s": 6.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.12963,
+     "lane_share": {
+      "express-transport-belt": 0.259259,
+      "fast-transport-belt": 0.388889,
+      "transport-belt": 0.777778
+     },
+     "material": "iron-plate",
+     "per_s": 5.833333,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.055556,
+     "lane_share": {
+      "express-transport-belt": 0.111111,
+      "fast-transport-belt": 0.166667,
+      "transport-belt": 0.333333
+     },
+     "material": "plastic-bar",
+     "per_s": 2.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.018519,
+     "lane_share": {
+      "express-transport-belt": 0.037037,
+      "fast-transport-belt": 0.055556,
+      "transport-belt": 0.111111
+     },
+     "material": "steel-plate",
+     "per_s": 0.833333,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.009259,
+     "lane_share": {
+      "express-transport-belt": 0.018519,
+      "fast-transport-belt": 0.027778,
+      "transport-belt": 0.055556
+     },
+     "material": "sulfur",
+     "per_s": 0.416667,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.018519,
+     "lane_share": {
+      "express-transport-belt": 0.037037,
+      "fast-transport-belt": 0.055556,
+      "transport-belt": 0.111111
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.833333,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 1.25,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.027778,
+      "fast-transport-belt": 0.041667,
+      "transport-belt": 0.083333
+     },
+     "on": "lane",
+     "supply_per_s": 1.333333,
+     "surplus": 0.066667
+    },
+    {
+     "demand_per_s": 12.5,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 16.0,
+     "surplus": 0.28
+    },
+    {
+     "demand_per_s": 2.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 4.0,
+     "surplus": 0.6
+    },
+    {
+     "demand_per_s": 0.833333,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.018519,
+      "fast-transport-belt": 0.027778,
+      "transport-belt": 0.055556
+     },
+     "on": "lane",
+     "supply_per_s": 0.9,
+     "surplus": 0.08
+    },
+    {
+     "demand_per_s": 0.833333,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 2.0,
+     "surplus": 1.4
+    },
+    {
+     "demand_per_s": 1.666667,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 2.0,
+     "surplus": 0.2
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": "static belt rows refute every height up to 16 at width 32"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": "static belt rows refute every height up to 16 at width 32"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 70,
+   "machines_per_period": 35,
+   "order": 21,
+   "over_target": 0.666667,
+   "periods": 2,
+   "rate": 0.833333,
+   "rate_per_period": 0.416667,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": "static belt rows refute every height up to 16 at width 32"
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": null
+   },
+   "stages": [
+    {
+     "machines": 9,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 8,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 2,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 4,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 10,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "9:8:1:1:2:4:10 x2 lanes=engine-unit+advanced-circuit"
+  },
+  {
+   "base": "9:8:1:1:2:4:10 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.138889,
+     "lane_share": {
+      "express-transport-belt": 0.277778,
+      "fast-transport-belt": 0.416667,
+      "transport-belt": 0.833333
+     },
+     "material": "copper-plate",
+     "per_s": 6.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.12963,
+     "lane_share": {
+      "express-transport-belt": 0.259259,
+      "fast-transport-belt": 0.388889,
+      "transport-belt": 0.777778
+     },
+     "material": "iron-plate",
+     "per_s": 5.833333,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.055556,
+     "lane_share": {
+      "express-transport-belt": 0.111111,
+      "fast-transport-belt": 0.166667,
+      "transport-belt": 0.333333
+     },
+     "material": "plastic-bar",
+     "per_s": 2.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.018519,
+     "lane_share": {
+      "express-transport-belt": 0.037037,
+      "fast-transport-belt": 0.055556,
+      "transport-belt": 0.111111
+     },
+     "material": "steel-plate",
+     "per_s": 0.833333,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.009259,
+     "lane_share": {
+      "express-transport-belt": 0.018519,
+      "fast-transport-belt": 0.027778,
+      "transport-belt": 0.055556
+     },
+     "material": "sulfur",
+     "per_s": 0.416667,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.018519,
+     "lane_share": {
+      "express-transport-belt": 0.037037,
+      "fast-transport-belt": 0.055556,
+      "transport-belt": 0.111111
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.833333,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 1.25,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.027778,
+      "fast-transport-belt": 0.041667,
+      "transport-belt": 0.083333
+     },
+     "on": "lane",
+     "supply_per_s": 1.333333,
+     "surplus": 0.066667
+    },
+    {
+     "demand_per_s": 12.5,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.277778,
+      "fast-transport-belt": 0.416667,
+      "transport-belt": 0.833333
+     },
+     "on": "lane",
+     "supply_per_s": 16.0,
+     "surplus": 0.28
+    },
+    {
+     "demand_per_s": 2.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.055556,
+      "fast-transport-belt": 0.083333,
+      "transport-belt": 0.166667
+     },
+     "on": "lane",
+     "supply_per_s": 4.0,
+     "surplus": 0.6
+    },
+    {
+     "demand_per_s": 0.833333,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.018519,
+      "fast-transport-belt": 0.027778,
+      "transport-belt": 0.055556
+     },
+     "on": "lane",
+     "supply_per_s": 0.9,
+     "surplus": 0.08
+    },
+    {
+     "demand_per_s": 0.833333,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.018519,
+      "fast-transport-belt": 0.027778,
+      "transport-belt": 0.055556
+     },
+     "on": "lane",
+     "supply_per_s": 2.0,
+     "surplus": 1.4
+    },
+    {
+     "demand_per_s": 1.666667,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.037037,
+      "fast-transport-belt": 0.055556,
+      "transport-belt": 0.111111
+     },
+     "on": "lane",
+     "supply_per_s": 2.0,
+     "surplus": 0.2
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit",
+    "iron-gear-wheel",
+    "pipe",
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": "static belt rows refute every height up to 16 at width 32"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": "static belt rows refute every height up to 16 at width 32"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 70,
+   "machines_per_period": 35,
+   "order": 22,
+   "over_target": 0.666667,
+   "periods": 2,
+   "rate": 0.833333,
+   "rate_per_period": 0.416667,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": "static belt rows refute every height up to 16 at width 32"
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": null
+   },
+   "stages": [
+    {
+     "machines": 9,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 8,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 2,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 4,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 10,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "9:8:1:1:2:4:10 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+  },
+  {
+   "base": "10:9:1:1:2:4:11 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.152778,
+     "lane_share": {
+      "express-transport-belt": 0.305556,
+      "fast-transport-belt": 0.458333,
+      "transport-belt": 0.916667
+     },
+     "material": "copper-plate",
+     "per_s": 6.875,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.142593,
+     "lane_share": {
+      "express-transport-belt": 0.285185,
+      "fast-transport-belt": 0.427778,
+      "transport-belt": 0.855556
+     },
+     "material": "iron-plate",
+     "per_s": 6.416667,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.061111,
+     "lane_share": {
+      "express-transport-belt": 0.122222,
+      "fast-transport-belt": 0.183333,
+      "transport-belt": 0.366667
+     },
+     "material": "plastic-bar",
+     "per_s": 2.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.02037,
+     "lane_share": {
+      "express-transport-belt": 0.040741,
+      "fast-transport-belt": 0.061111,
+      "transport-belt": 0.122222
+     },
+     "material": "steel-plate",
+     "per_s": 0.916667,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.010185,
+     "lane_share": {
+      "express-transport-belt": 0.02037,
+      "fast-transport-belt": 0.030556,
+      "transport-belt": 0.061111
+     },
+     "material": "sulfur",
+     "per_s": 0.458333,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.02037,
+     "lane_share": {
+      "express-transport-belt": 0.040741,
+      "fast-transport-belt": 0.061111,
+      "transport-belt": 0.122222
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.916667,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 1.375,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.030556,
+      "fast-transport-belt": 0.045833,
+      "transport-belt": 0.091667
+     },
+     "on": "lane",
+     "supply_per_s": 1.5,
+     "surplus": 0.090909
+    },
+    {
+     "demand_per_s": 13.75,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 16.0,
+     "surplus": 0.163636
+    },
+    {
+     "demand_per_s": 2.75,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 4.0,
+     "surplus": 0.454545
+    },
+    {
+     "demand_per_s": 0.916667,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.02037,
+      "fast-transport-belt": 0.030556,
+      "transport-belt": 0.061111
+     },
+     "on": "lane",
+     "supply_per_s": 1.0,
+     "surplus": 0.090909
+    },
+    {
+     "demand_per_s": 0.916667,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 2.0,
+     "surplus": 1.181818
+    },
+    {
+     "demand_per_s": 1.833333,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 2.0,
+     "surplus": 0.090909
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": "static belt rows refute every height up to 16 at width 32"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": "static belt rows refute every height up to 16 at width 32"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 76,
+   "machines_per_period": 38,
+   "order": 23,
+   "over_target": 0.833333,
+   "periods": 2,
+   "rate": 0.916667,
+   "rate_per_period": 0.458333,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": "static belt rows refute every height up to 16 at width 32"
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": null
+   },
+   "stages": [
+    {
+     "machines": 10,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 9,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 2,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 4,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 11,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "10:9:1:1:2:4:11 x2 lanes=engine-unit+advanced-circuit"
+  },
+  {
+   "base": "10:9:1:1:2:4:11 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.152778,
+     "lane_share": {
+      "express-transport-belt": 0.305556,
+      "fast-transport-belt": 0.458333,
+      "transport-belt": 0.916667
+     },
+     "material": "copper-plate",
+     "per_s": 6.875,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.142593,
+     "lane_share": {
+      "express-transport-belt": 0.285185,
+      "fast-transport-belt": 0.427778,
+      "transport-belt": 0.855556
+     },
+     "material": "iron-plate",
+     "per_s": 6.416667,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.061111,
+     "lane_share": {
+      "express-transport-belt": 0.122222,
+      "fast-transport-belt": 0.183333,
+      "transport-belt": 0.366667
+     },
+     "material": "plastic-bar",
+     "per_s": 2.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.02037,
+     "lane_share": {
+      "express-transport-belt": 0.040741,
+      "fast-transport-belt": 0.061111,
+      "transport-belt": 0.122222
+     },
+     "material": "steel-plate",
+     "per_s": 0.916667,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.010185,
+     "lane_share": {
+      "express-transport-belt": 0.02037,
+      "fast-transport-belt": 0.030556,
+      "transport-belt": 0.061111
+     },
+     "material": "sulfur",
+     "per_s": 0.458333,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.02037,
+     "lane_share": {
+      "express-transport-belt": 0.040741,
+      "fast-transport-belt": 0.061111,
+      "transport-belt": 0.122222
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.916667,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 1.375,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.030556,
+      "fast-transport-belt": 0.045833,
+      "transport-belt": 0.091667
+     },
+     "on": "lane",
+     "supply_per_s": 1.5,
+     "surplus": 0.090909
+    },
+    {
+     "demand_per_s": 13.75,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.305556,
+      "fast-transport-belt": 0.458333,
+      "transport-belt": 0.916667
+     },
+     "on": "lane",
+     "supply_per_s": 16.0,
+     "surplus": 0.163636
+    },
+    {
+     "demand_per_s": 2.75,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.061111,
+      "fast-transport-belt": 0.091667,
+      "transport-belt": 0.183333
+     },
+     "on": "lane",
+     "supply_per_s": 4.0,
+     "surplus": 0.454545
+    },
+    {
+     "demand_per_s": 0.916667,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.02037,
+      "fast-transport-belt": 0.030556,
+      "transport-belt": 0.061111
+     },
+     "on": "lane",
+     "supply_per_s": 1.0,
+     "surplus": 0.090909
+    },
+    {
+     "demand_per_s": 0.916667,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.02037,
+      "fast-transport-belt": 0.030556,
+      "transport-belt": 0.061111
+     },
+     "on": "lane",
+     "supply_per_s": 2.0,
+     "surplus": 1.181818
+    },
+    {
+     "demand_per_s": 1.833333,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.040741,
+      "fast-transport-belt": 0.061111,
+      "transport-belt": 0.122222
+     },
+     "on": "lane",
+     "supply_per_s": 2.0,
+     "surplus": 0.090909
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit",
+    "iron-gear-wheel",
+    "pipe",
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": "static belt rows refute every height up to 16 at width 32"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": "static belt rows refute every height up to 16 at width 32"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 76,
+   "machines_per_period": 38,
+   "order": 24,
+   "over_target": 0.833333,
+   "periods": 2,
+   "rate": 0.916667,
+   "rate_per_period": 0.458333,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": "static belt rows refute every height up to 16 at width 32"
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": null
+   },
+   "stages": [
+    {
+     "machines": 10,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 9,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 2,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 4,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 11,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "10:9:1:1:2:4:11 x2 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+  },
+  {
+   "base": "1:1:1:1:1:1:1 x12",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.077778,
+     "lane_share": {
+      "express-transport-belt": 0.155556,
+      "fast-transport-belt": 0.233333,
+      "transport-belt": 0.466667
+     },
+     "material": "iron-plate",
+     "per_s": 3.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "steel-plate",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "advanced-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 1.0,
+     "surplus": 0.333333
+    },
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 24.0,
+     "surplus": 2.2
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 12.0,
+     "surplus": 7.0
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "engine-unit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 0.6,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 12.0,
+     "surplus": 23.0
+    },
+    {
+     "demand_per_s": 1.0,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 12.0,
+     "surplus": 11.0
+    }
+   ],
+   "kind": "direct",
+   "lane_items": [],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 84,
+   "machines_per_period": 7,
+   "order": 25,
+   "over_target": 0.0,
+   "periods": 12,
+   "rate": 0.5,
+   "rate_per_period": 0.041667,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 1
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 1,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 1,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:1:1:1:1:1 x12 direct"
+  },
+  {
+   "base": "1:1:1:1:1:1:1 x12",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.077778,
+     "lane_share": {
+      "express-transport-belt": 0.155556,
+      "fast-transport-belt": 0.233333,
+      "transport-belt": 0.466667
+     },
+     "material": "iron-plate",
+     "per_s": 3.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "steel-plate",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.002778,
+      "fast-transport-belt": 0.004167,
+      "transport-belt": 0.008333
+     },
+     "on": "lane",
+     "supply_per_s": 1.0,
+     "surplus": 0.333333
+    },
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 24.0,
+     "surplus": 2.2
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 12.0,
+     "surplus": 7.0
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.001852,
+      "fast-transport-belt": 0.002778,
+      "transport-belt": 0.005556
+     },
+     "on": "lane",
+     "supply_per_s": 0.6,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 12.0,
+     "surplus": 23.0
+    },
+    {
+     "demand_per_s": 1.0,
+     "item": "pipe",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 12.0,
+     "surplus": 11.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 9 only (heights 10-16 need 5169301200 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 9 only (heights 10-16 need 5169301200 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 84,
+   "machines_per_period": 7,
+   "order": 26,
+   "over_target": 0.0,
+   "periods": 12,
+   "rate": 0.5,
+   "rate_per_period": 0.041667,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": false,
+    "min_reach_without_undergrounds": 1,
+    "unproven": {
+     "1": "static budget: rows checked up to height 9 only (heights 10-16 need 5169301200 row assignments, budget 32000000)",
+     "2": "static budget: rows checked up to height 9 only (heights 10-16 need 5169301200 row assignments, budget 32000000)"
+    }
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 1,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 1,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:1:1:1:1:1 x12 lanes=engine-unit+advanced-circuit"
+  },
+  {
+   "base": "1:1:1:1:1:1:1 x12",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.077778,
+     "lane_share": {
+      "express-transport-belt": 0.155556,
+      "fast-transport-belt": 0.233333,
+      "transport-belt": 0.466667
+     },
+     "material": "iron-plate",
+     "per_s": 3.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "steel-plate",
+     "per_s": 0.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.005556,
+     "lane_share": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "material": "sulfur",
+     "per_s": 0.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.011111,
+     "lane_share": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "material": "chemical-science-pack",
+     "per_s": 0.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    40,
+    36,
+    2,
+    4,
+    6,
+    15,
+    48
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 0.75,
+     "item": "advanced-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.002778,
+      "fast-transport-belt": 0.004167,
+      "transport-belt": 0.008333
+     },
+     "on": "lane",
+     "supply_per_s": 1.0,
+     "surplus": 0.333333
+    },
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.027778,
+      "fast-transport-belt": 0.041667,
+      "transport-belt": 0.083333
+     },
+     "on": "lane",
+     "supply_per_s": 24.0,
+     "surplus": 2.2
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.005556,
+      "fast-transport-belt": 0.008333,
+      "transport-belt": 0.016667
+     },
+     "on": "lane",
+     "supply_per_s": 12.0,
+     "surplus": 7.0
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "engine-unit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.001852,
+      "fast-transport-belt": 0.002778,
+      "transport-belt": 0.005556
+     },
+     "on": "lane",
+     "supply_per_s": 0.6,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 0.5,
+     "item": "iron-gear-wheel",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.001852,
+      "fast-transport-belt": 0.002778,
+      "transport-belt": 0.005556
+     },
+     "on": "lane",
+     "supply_per_s": 12.0,
+     "surplus": 23.0
+    },
+    {
+     "demand_per_s": 1.0,
+     "item": "pipe",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.003704,
+      "fast-transport-belt": 0.005556,
+      "transport-belt": 0.011111
+     },
+     "on": "lane",
+     "supply_per_s": 12.0,
+     "surplus": 11.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "engine-unit",
+    "advanced-circuit",
+    "iron-gear-wheel",
+    "pipe",
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 9 only (heights 10-16 need 125611436134800 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null,
+     "unproven": "static budget: rows checked up to height 9 only (heights 10-16 need 125611436134800 row assignments, budget 32000000)"
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 84,
+   "machines_per_period": 7,
+   "order": 27,
+   "over_target": 0.0,
+   "periods": 12,
+   "rate": 0.5,
+   "rate_per_period": 0.041667,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": false,
+    "min_reach_without_undergrounds": 1,
+    "unproven": {
+     "1": "static budget: rows checked up to height 9 only (heights 10-16 need 125611436134800 row assignments, budget 32000000)",
+     "2": "static budget: rows checked up to height 9 only (heights 10-16 need 125611436134800 row assignments, budget 32000000)"
+    }
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "engine-unit"
+    },
+    {
+     "machines": 1,
+     "recipe": "advanced-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "iron-gear-wheel"
+    },
+    {
+     "machines": 1,
+     "recipe": "pipe"
+    },
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 1,
+     "recipe": "chemical-science-pack"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:1:1:1:1:1 x12 lanes=engine-unit+advanced-circuit+iron-gear-wheel+pipe+electronic-circuit+copper-cable"
+  }
+ ]
+}

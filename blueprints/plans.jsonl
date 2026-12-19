@@ -1,0 +1,4 @@
+{"date": "2026-11-11", "entities": 175, "ok": true, "product": "automation-science-pack", "rate": 0.5, "sha": "0073d3efb949c6e9", "sources": [{"by": "deploy", "item": 1, "world": "delta"}], "units": 4}
+{"date": "2026-11-11", "entities": 802, "ok": true, "product": "automation-science-pack", "rate": 0.5, "sha": "01dec58fcf4e1785", "sources": [{"by": "plan", "snapshot": "20261111T070941Z.zip", "spec": 2, "world": "gamma"}], "units": 11}
+{"date": "2026-11-11", "entities": 620, "ok": true, "product": "automation-science-pack", "rate": 0.5, "sha": "054bfa35cd3b89d9", "sources": [{"by": "plan", "snapshot": "20261111T065306Z.zip", "spec": 0, "world": "gamma"}], "units": 10}
+{"date": "2026-11-11", "entities": 619, "ok": true, "product": "automation-science-pack", "rate": 0.75, "sha": "0e2e355ca5cc9495", "sources": [{"by": "plan", "snapshot": "20261111T095727Z.zip", "spec": 1, "world": "delta"}], "units": 3}

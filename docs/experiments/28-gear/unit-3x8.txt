@@ -1,0 +1,10 @@
+{"P": 3, "H": 8, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "24.000"}
+   >>>
+   o88
+   ###
+   ###
+   ###
+   888
+   >>>
+   ..o
+   lanes: (0, 2)MN: (0, 0)BE:GI (1, 0)BE:GI (2, 0)BE:GI (0, 6)BE:II (1, 6)BE:II (2, 6)BE:II

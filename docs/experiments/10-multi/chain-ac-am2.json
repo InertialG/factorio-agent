@@ -1,0 +1,2744 @@
+{
+ "excluded": [],
+ "format": "fgen-chain-question/1",
+ "levels": [
+  {
+   "belts": [
+    "transport-belt"
+   ],
+   "covers": [
+    "reach"
+   ],
+   "inserters": [
+    "fast-inserter",
+    "long-handed-inserter"
+   ],
+   "level": "reach",
+   "poles": [
+    "small-electric-pole"
+   ],
+   "undergrounds": []
+  },
+  {
+   "belts": [
+    "transport-belt",
+    "express-transport-belt",
+    "fast-transport-belt"
+   ],
+   "covers": [
+    "no-underground"
+   ],
+   "inserters": [
+    "fast-inserter",
+    "bulk-inserter",
+    "inserter",
+    "long-handed-inserter"
+   ],
+   "level": "no-underground",
+   "poles": [
+    "small-electric-pole",
+    "big-electric-pole",
+    "medium-electric-pole",
+    "substation"
+   ],
+   "undergrounds": []
+  },
+  {
+   "belts": [
+    "transport-belt",
+    "express-transport-belt",
+    "fast-transport-belt"
+   ],
+   "covers": [
+    "full"
+   ],
+   "inserters": [
+    "fast-inserter",
+    "bulk-inserter",
+    "inserter",
+    "long-handed-inserter"
+   ],
+   "level": "full",
+   "poles": [
+    "small-electric-pole",
+    "big-electric-pole",
+    "medium-electric-pole",
+    "substation"
+   ],
+   "undergrounds": [
+    "express-underground-belt",
+    "fast-underground-belt",
+    "underground-belt"
+   ]
+  }
+ ],
+ "machine": "assembling-machine-2",
+ "machines": [
+  {
+   "crafting_speed": 0.5,
+   "current": false,
+   "fewest_machines": 15,
+   "machine": "assembling-machine-1",
+   "types": [
+    {
+     "machines": 15,
+     "machines_per_period": 15,
+     "periods": 1,
+     "rate": 0.75,
+     "type": "2:4:9 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 17,
+     "machines_per_period": 17,
+     "periods": 1,
+     "rate": 0.833333,
+     "type": "2:5:10 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 18,
+     "machines_per_period": 6,
+     "periods": 3,
+     "rate": 0.75,
+     "type": "1:2:3 x3 direct"
+    },
+    {
+     "machines": 18,
+     "machines_per_period": 18,
+     "periods": 1,
+     "rate": 0.916667,
+     "type": "2:5:11 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 18,
+     "machines_per_period": 9,
+     "periods": 2,
+     "rate": 0.833333,
+     "type": "1:3:5 x2 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 18,
+     "machines_per_period": 6,
+     "periods": 3,
+     "rate": 0.75,
+     "type": "1:2:3 x3 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 19,
+     "machines_per_period": 19,
+     "periods": 1,
+     "rate": 1.0,
+     "type": "2:5:12 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 20,
+     "machines_per_period": 4,
+     "periods": 5,
+     "rate": 0.833333,
+     "type": "1:1:2 x5 direct"
+    },
+    {
+     "machines": 20,
+     "machines_per_period": 10,
+     "periods": 2,
+     "rate": 1.0,
+     "type": "1:3:6 x2 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 20,
+     "machines_per_period": 4,
+     "periods": 5,
+     "rate": 0.833333,
+     "type": "1:1:2 x5 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 21,
+     "machines_per_period": 7,
+     "periods": 3,
+     "rate": 1.0,
+     "type": "1:2:4 x3 direct"
+    },
+    {
+     "machines": 21,
+     "machines_per_period": 7,
+     "periods": 3,
+     "rate": 1.0,
+     "type": "1:2:4 x3 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 24,
+     "machines_per_period": 12,
+     "periods": 2,
+     "rate": 1.166667,
+     "type": "2:3:7 x2 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 27,
+     "machines_per_period": 3,
+     "periods": 9,
+     "rate": 0.75,
+     "type": "1:1:1 x9 direct"
+    },
+    {
+     "machines": 27,
+     "machines_per_period": 3,
+     "periods": 9,
+     "rate": 0.75,
+     "type": "1:1:1 x9 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 28,
+     "machines_per_period": 14,
+     "periods": 2,
+     "rate": 1.333333,
+     "type": "2:4:8 x2 lanes=electronic-circuit+copper-cable"
+    }
+   ]
+  },
+  {
+   "crafting_speed": 0.75,
+   "current": true,
+   "fewest_machines": 10,
+   "machine": "assembling-machine-2",
+   "types": [
+    {
+     "machines": 10,
+     "machines_per_period": 10,
+     "periods": 1,
+     "rate": 0.75,
+     "type": "1:3:6 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 12,
+     "machines_per_period": 6,
+     "periods": 2,
+     "rate": 0.75,
+     "type": "1:2:3 x2 direct"
+    },
+    {
+     "machines": 12,
+     "machines_per_period": 4,
+     "periods": 3,
+     "rate": 0.75,
+     "type": "1:1:2 x3 direct"
+    },
+    {
+     "machines": 12,
+     "machines_per_period": 12,
+     "periods": 1,
+     "rate": 0.875,
+     "type": "2:3:7 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 12,
+     "machines_per_period": 6,
+     "periods": 2,
+     "rate": 0.75,
+     "type": "1:2:3 x2 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 12,
+     "machines_per_period": 4,
+     "periods": 3,
+     "rate": 0.75,
+     "type": "1:1:2 x3 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 14,
+     "machines_per_period": 7,
+     "periods": 2,
+     "rate": 1.0,
+     "type": "1:2:4 x2 direct"
+    },
+    {
+     "machines": 14,
+     "machines_per_period": 14,
+     "periods": 1,
+     "rate": 1.0,
+     "type": "2:4:8 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 14,
+     "machines_per_period": 7,
+     "periods": 2,
+     "rate": 1.0,
+     "type": "1:2:4 x2 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 15,
+     "machines_per_period": 15,
+     "periods": 1,
+     "rate": 1.125,
+     "type": "2:4:9 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 17,
+     "machines_per_period": 17,
+     "periods": 1,
+     "rate": 1.25,
+     "type": "2:5:10 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 18,
+     "machines_per_period": 3,
+     "periods": 6,
+     "rate": 0.75,
+     "type": "1:1:1 x6 direct"
+    },
+    {
+     "machines": 18,
+     "machines_per_period": 18,
+     "periods": 1,
+     "rate": 1.375,
+     "type": "2:5:11 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 18,
+     "machines_per_period": 9,
+     "periods": 2,
+     "rate": 1.25,
+     "type": "1:3:5 x2 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 18,
+     "machines_per_period": 3,
+     "periods": 6,
+     "rate": 0.75,
+     "type": "1:1:1 x6 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 19,
+     "machines_per_period": 19,
+     "periods": 1,
+     "rate": 1.5,
+     "type": "2:5:12 x1 lanes=electronic-circuit+copper-cable"
+    }
+   ]
+  },
+  {
+   "crafting_speed": 1.25,
+   "current": false,
+   "fewest_machines": 7,
+   "machine": "assembling-machine-3",
+   "types": [
+    {
+     "machines": 7,
+     "machines_per_period": 7,
+     "periods": 1,
+     "rate": 0.833333,
+     "type": "1:2:4 x1 direct"
+    },
+    {
+     "machines": 7,
+     "machines_per_period": 7,
+     "periods": 1,
+     "rate": 0.833333,
+     "type": "1:2:4 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 8,
+     "machines_per_period": 4,
+     "periods": 2,
+     "rate": 0.833333,
+     "type": "1:1:2 x2 direct"
+    },
+    {
+     "machines": 8,
+     "machines_per_period": 4,
+     "periods": 2,
+     "rate": 0.833333,
+     "type": "1:1:2 x2 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 9,
+     "machines_per_period": 9,
+     "periods": 1,
+     "rate": 1.041667,
+     "type": "1:3:5 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 10,
+     "machines_per_period": 10,
+     "periods": 1,
+     "rate": 1.25,
+     "type": "1:3:6 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 12,
+     "machines_per_period": 6,
+     "periods": 2,
+     "rate": 1.25,
+     "type": "1:2:3 x2 direct"
+    },
+    {
+     "machines": 12,
+     "machines_per_period": 3,
+     "periods": 4,
+     "rate": 0.833333,
+     "type": "1:1:1 x4 direct"
+    },
+    {
+     "machines": 12,
+     "machines_per_period": 12,
+     "periods": 1,
+     "rate": 1.458333,
+     "type": "2:3:7 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 12,
+     "machines_per_period": 6,
+     "periods": 2,
+     "rate": 1.25,
+     "type": "1:2:3 x2 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 12,
+     "machines_per_period": 3,
+     "periods": 4,
+     "rate": 0.833333,
+     "type": "1:1:1 x4 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 14,
+     "machines_per_period": 14,
+     "periods": 1,
+     "rate": 1.666667,
+     "type": "2:4:8 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 15,
+     "machines_per_period": 15,
+     "periods": 1,
+     "rate": 1.875,
+     "type": "2:4:9 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 17,
+     "machines_per_period": 17,
+     "periods": 1,
+     "rate": 2.083333,
+     "type": "2:5:10 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 18,
+     "machines_per_period": 18,
+     "periods": 1,
+     "rate": 2.291667,
+     "type": "2:5:11 x1 lanes=electronic-circuit+copper-cable"
+    },
+    {
+     "machines": 19,
+     "machines_per_period": 19,
+     "periods": 1,
+     "rate": 2.5,
+     "type": "2:5:12 x1 lanes=electronic-circuit+copper-cable"
+    }
+   ]
+  }
+ ],
+ "palette": {
+  "belts": [
+   {
+    "items_per_s": 15.0,
+    "lane_items_per_s": 7.5,
+    "name": "transport-belt"
+   },
+   {
+    "items_per_s": 45.0,
+    "lane_items_per_s": 22.5,
+    "name": "express-transport-belt"
+   },
+   {
+    "items_per_s": 30.0,
+    "lane_items_per_s": 15.0,
+    "name": "fast-transport-belt"
+   }
+  ],
+  "inserters": [
+   {
+    "items_per_s": 2.4,
+    "name": "fast-inserter",
+    "reach": 1
+   },
+   {
+    "items_per_s": 2.4,
+    "name": "bulk-inserter",
+    "reach": 1
+   },
+   {
+    "items_per_s": 0.84,
+    "name": "inserter",
+    "reach": 1
+   },
+   {
+    "items_per_s": 1.2,
+    "name": "long-handed-inserter",
+    "reach": 2
+   }
+  ],
+  "poles": [
+   "small-electric-pole",
+   "big-electric-pole",
+   "medium-electric-pole",
+   "substation"
+  ],
+  "undergrounds": [
+   {
+    "max_distance": 9,
+    "name": "express-underground-belt"
+   },
+   {
+    "max_distance": 7,
+    "name": "fast-underground-belt"
+   },
+   {
+    "max_distance": 5,
+    "name": "underground-belt"
+   }
+  ]
+ },
+ "params": {
+  "backend": "cpsat",
+  "belt": "transport-belt",
+  "belt_inputs": [],
+  "exclude": [],
+  "extra_inserters": [],
+  "inserter": "fast-inserter",
+  "intermediates": "auto",
+  "layout": "solver",
+  "machine": "assembling-machine-2",
+  "max_consumers": 4,
+  "max_lane_consumers": 12,
+  "mirror": false,
+  "palette": "full",
+  "pipe": "pipe",
+  "pipe_to_ground": "pipe-to-ground",
+  "pole": "small-electric-pole",
+  "preset": "compact",
+  "prove": false,
+  "recipe": "advanced-circuit",
+  "target_rate": 0.75,
+  "time_limit": 60.0
+ },
+ "recipe": "advanced-circuit",
+ "selection": {
+  "levels": "sub-palette levels to open, of ['reach', 'no-underground', 'full']; empty = every one",
+  "machine": "the chain's machine (params 'machine'), one of `machines`: each has its own period types; `types` above are the current machine's",
+  "members": "exact members '<type> <level>'; empty = every type x level",
+  "period_types": "type names (or a base 'R x k': every kind of it) to open; empty = every type",
+  "type_rank": "how types compare: 'plans' (default: the first type in this order with a period) or a unit preset of ['cheap', 'compact', 'fewest', 'simple']",
+  "unit_presets": {
+   "cheap": [
+    "cost",
+    "area",
+    "poles",
+    "inserters"
+   ],
+   "compact": [
+    "area",
+    "poles",
+    "inserters",
+    "cost"
+   ],
+   "fewest": [
+    "machines",
+    "area",
+    "poles",
+    "inserters"
+   ],
+   "simple": [
+    "kinds",
+    "area",
+    "poles",
+    "inserters"
+   ]
+  }
+ },
+ "static_bounds": {
+  "max_height": 16,
+  "max_width": 32
+ },
+ "static_budget": 32000000,
+ "target_rate": 0.75,
+ "types": [
+  {
+   "base": "1:3:6 x1",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "iron-plate",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "advanced-circuit",
+     "per_s": 0.75,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    2,
+    5,
+    12
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.333333,
+      "fast-transport-belt": 0.5,
+      "transport-belt": 1.0
+     },
+     "on": "lane",
+     "supply_per_s": 9.0,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "on": "lane",
+     "supply_per_s": 1.5,
+     "surplus": 0.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 10,
+   "machines_per_period": 10,
+   "order": 0,
+   "over_target": 0.0,
+   "periods": 1,
+   "rate": 0.75,
+   "rate_per_period": 0.75,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 3,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 6,
+     "recipe": "advanced-circuit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:3:6 x1 lanes=electronic-circuit+copper-cable"
+  },
+  {
+   "base": "1:2:3 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "iron-plate",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "advanced-circuit",
+     "per_s": 0.75,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    2,
+    5,
+    12
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 12.0,
+     "surplus": 0.6
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 3.0,
+     "surplus": 1.0
+    }
+   ],
+   "kind": "direct",
+   "lane_items": [],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 12,
+   "machines_per_period": 6,
+   "order": 1,
+   "over_target": 0.0,
+   "periods": 2,
+   "rate": 0.75,
+   "rate_per_period": 0.375,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 1
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 2,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 3,
+     "recipe": "advanced-circuit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:2:3 x2 direct"
+  },
+  {
+   "base": "1:1:2 x3",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "iron-plate",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "advanced-circuit",
+     "per_s": 0.75,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    2,
+    5,
+    12
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 9.0,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 4.5,
+     "surplus": 2.0
+    }
+   ],
+   "kind": "direct",
+   "lane_items": [],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 12,
+   "machines_per_period": 4,
+   "order": 2,
+   "over_target": 0.0,
+   "periods": 3,
+   "rate": 0.75,
+   "rate_per_period": 0.25,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 1
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 2,
+     "recipe": "advanced-circuit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:2 x3 direct"
+  },
+  {
+   "base": "2:3:7 x1",
+   "belts": [
+    {
+     "belt_share_fastest": 0.097222,
+     "lane_share": {
+      "express-transport-belt": 0.194444,
+      "fast-transport-belt": 0.291667,
+      "transport-belt": 0.583333
+     },
+     "material": "copper-plate",
+     "per_s": 4.375,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.038889,
+     "lane_share": {
+      "express-transport-belt": 0.077778,
+      "fast-transport-belt": 0.116667,
+      "transport-belt": 0.233333
+     },
+     "material": "iron-plate",
+     "per_s": 1.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.038889,
+     "lane_share": {
+      "express-transport-belt": 0.077778,
+      "fast-transport-belt": 0.116667,
+      "transport-belt": 0.233333
+     },
+     "material": "plastic-bar",
+     "per_s": 1.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.019444,
+     "lane_share": {
+      "express-transport-belt": 0.038889,
+      "fast-transport-belt": 0.058333,
+      "transport-belt": 0.116667
+     },
+     "material": "advanced-circuit",
+     "per_s": 0.875,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    2,
+    5,
+    12
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 8.75,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.388889,
+      "fast-transport-belt": 0.583333,
+      "transport-belt": 1.166667
+     },
+     "on": "lane",
+     "supply_per_s": 9.0,
+     "surplus": 0.028571
+    },
+    {
+     "demand_per_s": 1.75,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.077778,
+      "fast-transport-belt": 0.116667,
+      "transport-belt": 0.233333
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 0.714286
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 12,
+   "machines_per_period": 12,
+   "order": 3,
+   "over_target": 0.166667,
+   "periods": 1,
+   "rate": 0.875,
+   "rate_per_period": 0.875,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 2,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 3,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 7,
+     "recipe": "advanced-circuit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "2:3:7 x1 lanes=electronic-circuit+copper-cable"
+  },
+  {
+   "base": "1:2:3 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "iron-plate",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "advanced-circuit",
+     "per_s": 0.75,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    2,
+    5,
+    12
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "on": "lane",
+     "supply_per_s": 12.0,
+     "surplus": 0.6
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 1.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 12,
+   "machines_per_period": 6,
+   "order": 4,
+   "over_target": 0.0,
+   "periods": 2,
+   "rate": 0.75,
+   "rate_per_period": 0.375,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 2,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 3,
+     "recipe": "advanced-circuit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:2:3 x2 lanes=electronic-circuit+copper-cable"
+  },
+  {
+   "base": "1:1:2 x3",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "iron-plate",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "advanced-circuit",
+     "per_s": 0.75,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    2,
+    5,
+    12
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.111111,
+      "fast-transport-belt": 0.166667,
+      "transport-belt": 0.333333
+     },
+     "on": "lane",
+     "supply_per_s": 9.0,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.022222,
+      "fast-transport-belt": 0.033333,
+      "transport-belt": 0.066667
+     },
+     "on": "lane",
+     "supply_per_s": 4.5,
+     "surplus": 2.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 12,
+   "machines_per_period": 4,
+   "order": 5,
+   "over_target": 0.0,
+   "periods": 3,
+   "rate": 0.75,
+   "rate_per_period": 0.25,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 2,
+     "recipe": "advanced-circuit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:2 x3 lanes=electronic-circuit+copper-cable"
+  },
+  {
+   "base": "1:2:4 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.111111,
+     "lane_share": {
+      "express-transport-belt": 0.222222,
+      "fast-transport-belt": 0.333333,
+      "transport-belt": 0.666667
+     },
+     "material": "copper-plate",
+     "per_s": 5.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.044444,
+     "lane_share": {
+      "express-transport-belt": 0.088889,
+      "fast-transport-belt": 0.133333,
+      "transport-belt": 0.266667
+     },
+     "material": "iron-plate",
+     "per_s": 2.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.044444,
+     "lane_share": {
+      "express-transport-belt": 0.088889,
+      "fast-transport-belt": 0.133333,
+      "transport-belt": 0.266667
+     },
+     "material": "plastic-bar",
+     "per_s": 2.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.022222,
+     "lane_share": {
+      "express-transport-belt": 0.044444,
+      "fast-transport-belt": 0.066667,
+      "transport-belt": 0.133333
+     },
+     "material": "advanced-circuit",
+     "per_s": 1.0,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    2,
+    5,
+    12
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 10.0,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 12.0,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 2.0,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 3.0,
+     "surplus": 0.5
+    }
+   ],
+   "kind": "direct",
+   "lane_items": [],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 14,
+   "machines_per_period": 7,
+   "order": 6,
+   "over_target": 0.333333,
+   "periods": 2,
+   "rate": 1.0,
+   "rate_per_period": 0.5,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 1
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 2,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 4,
+     "recipe": "advanced-circuit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:2:4 x2 direct"
+  },
+  {
+   "base": "2:4:8 x1",
+   "belts": [
+    {
+     "belt_share_fastest": 0.111111,
+     "lane_share": {
+      "express-transport-belt": 0.222222,
+      "fast-transport-belt": 0.333333,
+      "transport-belt": 0.666667
+     },
+     "material": "copper-plate",
+     "per_s": 5.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.044444,
+     "lane_share": {
+      "express-transport-belt": 0.088889,
+      "fast-transport-belt": 0.133333,
+      "transport-belt": 0.266667
+     },
+     "material": "iron-plate",
+     "per_s": 2.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.044444,
+     "lane_share": {
+      "express-transport-belt": 0.088889,
+      "fast-transport-belt": 0.133333,
+      "transport-belt": 0.266667
+     },
+     "material": "plastic-bar",
+     "per_s": 2.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.022222,
+     "lane_share": {
+      "express-transport-belt": 0.044444,
+      "fast-transport-belt": 0.066667,
+      "transport-belt": 0.133333
+     },
+     "material": "advanced-circuit",
+     "per_s": 1.0,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    2,
+    5,
+    12
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 10.0,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.444444,
+      "fast-transport-belt": 0.666667,
+      "transport-belt": 1.333333
+     },
+     "on": "lane",
+     "supply_per_s": 12.0,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 2.0,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.088889,
+      "fast-transport-belt": 0.133333,
+      "transport-belt": 0.266667
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 0.5
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 14,
+   "machines_per_period": 14,
+   "order": 7,
+   "over_target": 0.333333,
+   "periods": 1,
+   "rate": 1.0,
+   "rate_per_period": 1.0,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 2,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 4,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 8,
+     "recipe": "advanced-circuit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "2:4:8 x1 lanes=electronic-circuit+copper-cable"
+  },
+  {
+   "base": "1:2:4 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.111111,
+     "lane_share": {
+      "express-transport-belt": 0.222222,
+      "fast-transport-belt": 0.333333,
+      "transport-belt": 0.666667
+     },
+     "material": "copper-plate",
+     "per_s": 5.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.044444,
+     "lane_share": {
+      "express-transport-belt": 0.088889,
+      "fast-transport-belt": 0.133333,
+      "transport-belt": 0.266667
+     },
+     "material": "iron-plate",
+     "per_s": 2.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.044444,
+     "lane_share": {
+      "express-transport-belt": 0.088889,
+      "fast-transport-belt": 0.133333,
+      "transport-belt": 0.266667
+     },
+     "material": "plastic-bar",
+     "per_s": 2.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.022222,
+     "lane_share": {
+      "express-transport-belt": 0.044444,
+      "fast-transport-belt": 0.066667,
+      "transport-belt": 0.133333
+     },
+     "material": "advanced-circuit",
+     "per_s": 1.0,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    2,
+    5,
+    12
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 10.0,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.222222,
+      "fast-transport-belt": 0.333333,
+      "transport-belt": 0.666667
+     },
+     "on": "lane",
+     "supply_per_s": 12.0,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 2.0,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.044444,
+      "fast-transport-belt": 0.066667,
+      "transport-belt": 0.133333
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 0.5
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 14,
+   "machines_per_period": 7,
+   "order": 8,
+   "over_target": 0.333333,
+   "periods": 2,
+   "rate": 1.0,
+   "rate_per_period": 0.5,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 2,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 4,
+     "recipe": "advanced-circuit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:2:4 x2 lanes=electronic-circuit+copper-cable"
+  },
+  {
+   "base": "2:4:9 x1",
+   "belts": [
+    {
+     "belt_share_fastest": 0.125,
+     "lane_share": {
+      "express-transport-belt": 0.25,
+      "fast-transport-belt": 0.375,
+      "transport-belt": 0.75
+     },
+     "material": "copper-plate",
+     "per_s": 5.625,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.05,
+     "lane_share": {
+      "express-transport-belt": 0.1,
+      "fast-transport-belt": 0.15,
+      "transport-belt": 0.3
+     },
+     "material": "iron-plate",
+     "per_s": 2.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.05,
+     "lane_share": {
+      "express-transport-belt": 0.1,
+      "fast-transport-belt": 0.15,
+      "transport-belt": 0.3
+     },
+     "material": "plastic-bar",
+     "per_s": 2.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.025,
+     "lane_share": {
+      "express-transport-belt": 0.05,
+      "fast-transport-belt": 0.075,
+      "transport-belt": 0.15
+     },
+     "material": "advanced-circuit",
+     "per_s": 1.125,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    2,
+    5,
+    12
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 11.25,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.5,
+      "fast-transport-belt": 0.75,
+      "transport-belt": 1.5
+     },
+     "on": "lane",
+     "supply_per_s": 12.0,
+     "surplus": 0.066667
+    },
+    {
+     "demand_per_s": 2.25,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.1,
+      "fast-transport-belt": 0.15,
+      "transport-belt": 0.3
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 0.333333
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 15,
+   "machines_per_period": 15,
+   "order": 9,
+   "over_target": 0.5,
+   "periods": 1,
+   "rate": 1.125,
+   "rate_per_period": 1.125,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 2,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 4,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 9,
+     "recipe": "advanced-circuit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "2:4:9 x1 lanes=electronic-circuit+copper-cable"
+  },
+  {
+   "base": "2:5:10 x1",
+   "belts": [
+    {
+     "belt_share_fastest": 0.138889,
+     "lane_share": {
+      "express-transport-belt": 0.277778,
+      "fast-transport-belt": 0.416667,
+      "transport-belt": 0.833333
+     },
+     "material": "copper-plate",
+     "per_s": 6.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.055556,
+     "lane_share": {
+      "express-transport-belt": 0.111111,
+      "fast-transport-belt": 0.166667,
+      "transport-belt": 0.333333
+     },
+     "material": "iron-plate",
+     "per_s": 2.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.055556,
+     "lane_share": {
+      "express-transport-belt": 0.111111,
+      "fast-transport-belt": 0.166667,
+      "transport-belt": 0.333333
+     },
+     "material": "plastic-bar",
+     "per_s": 2.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.027778,
+     "lane_share": {
+      "express-transport-belt": 0.055556,
+      "fast-transport-belt": 0.083333,
+      "transport-belt": 0.166667
+     },
+     "material": "advanced-circuit",
+     "per_s": 1.25,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    2,
+    5,
+    12
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 12.5,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.555556,
+      "fast-transport-belt": 0.833333,
+      "transport-belt": 1.666667
+     },
+     "on": "lane",
+     "supply_per_s": 15.0,
+     "surplus": 0.2
+    },
+    {
+     "demand_per_s": 2.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.111111,
+      "fast-transport-belt": 0.166667,
+      "transport-belt": 0.333333
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 0.2
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 17,
+   "machines_per_period": 17,
+   "order": 10,
+   "over_target": 0.666667,
+   "periods": 1,
+   "rate": 1.25,
+   "rate_per_period": 1.25,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 2,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 5,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 10,
+     "recipe": "advanced-circuit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "2:5:10 x1 lanes=electronic-circuit+copper-cable"
+  },
+  {
+   "base": "1:1:1 x6",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "iron-plate",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "advanced-circuit",
+     "per_s": 0.75,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    2,
+    5,
+    12
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 18.0,
+     "surplus": 1.4
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": null,
+     "on": "machine-to-machine",
+     "supply_per_s": 9.0,
+     "surplus": 5.0
+    }
+   ],
+   "kind": "direct",
+   "lane_items": [],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 18,
+   "machines_per_period": 3,
+   "order": 11,
+   "over_target": 0.0,
+   "periods": 6,
+   "rate": 0.75,
+   "rate_per_period": 0.125,
+   "reach": {
+    "by_reach": {
+     "1": null,
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 1
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 1,
+     "recipe": "advanced-circuit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:1 x6 direct"
+  },
+  {
+   "base": "2:5:11 x1",
+   "belts": [
+    {
+     "belt_share_fastest": 0.152778,
+     "lane_share": {
+      "express-transport-belt": 0.305556,
+      "fast-transport-belt": 0.458333,
+      "transport-belt": 0.916667
+     },
+     "material": "copper-plate",
+     "per_s": 6.875,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.061111,
+     "lane_share": {
+      "express-transport-belt": 0.122222,
+      "fast-transport-belt": 0.183333,
+      "transport-belt": 0.366667
+     },
+     "material": "iron-plate",
+     "per_s": 2.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.061111,
+     "lane_share": {
+      "express-transport-belt": 0.122222,
+      "fast-transport-belt": 0.183333,
+      "transport-belt": 0.366667
+     },
+     "material": "plastic-bar",
+     "per_s": 2.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.030556,
+     "lane_share": {
+      "express-transport-belt": 0.061111,
+      "fast-transport-belt": 0.091667,
+      "transport-belt": 0.183333
+     },
+     "material": "advanced-circuit",
+     "per_s": 1.375,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    2,
+    5,
+    12
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 13.75,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.611111,
+      "fast-transport-belt": 0.916667,
+      "transport-belt": 1.833333
+     },
+     "on": "lane",
+     "supply_per_s": 15.0,
+     "surplus": 0.090909
+    },
+    {
+     "demand_per_s": 2.75,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.122222,
+      "fast-transport-belt": 0.183333,
+      "transport-belt": 0.366667
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 0.090909
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 18,
+   "machines_per_period": 18,
+   "order": 12,
+   "over_target": 0.833333,
+   "periods": 1,
+   "rate": 1.375,
+   "rate_per_period": 1.375,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 2,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 5,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 11,
+     "recipe": "advanced-circuit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "2:5:11 x1 lanes=electronic-circuit+copper-cable"
+  },
+  {
+   "base": "1:3:5 x2",
+   "belts": [
+    {
+     "belt_share_fastest": 0.138889,
+     "lane_share": {
+      "express-transport-belt": 0.277778,
+      "fast-transport-belt": 0.416667,
+      "transport-belt": 0.833333
+     },
+     "material": "copper-plate",
+     "per_s": 6.25,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.055556,
+     "lane_share": {
+      "express-transport-belt": 0.111111,
+      "fast-transport-belt": 0.166667,
+      "transport-belt": 0.333333
+     },
+     "material": "iron-plate",
+     "per_s": 2.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.055556,
+     "lane_share": {
+      "express-transport-belt": 0.111111,
+      "fast-transport-belt": 0.166667,
+      "transport-belt": 0.333333
+     },
+     "material": "plastic-bar",
+     "per_s": 2.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.027778,
+     "lane_share": {
+      "express-transport-belt": 0.055556,
+      "fast-transport-belt": 0.083333,
+      "transport-belt": 0.166667
+     },
+     "material": "advanced-circuit",
+     "per_s": 1.25,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    2,
+    5,
+    12
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 12.5,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.277778,
+      "fast-transport-belt": 0.416667,
+      "transport-belt": 0.833333
+     },
+     "on": "lane",
+     "supply_per_s": 18.0,
+     "surplus": 0.44
+    },
+    {
+     "demand_per_s": 2.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.055556,
+      "fast-transport-belt": 0.083333,
+      "transport-belt": 0.166667
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 0.2
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 18,
+   "machines_per_period": 9,
+   "order": 13,
+   "over_target": 0.666667,
+   "periods": 2,
+   "rate": 1.25,
+   "rate_per_period": 0.625,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 3,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 5,
+     "recipe": "advanced-circuit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:3:5 x2 lanes=electronic-circuit+copper-cable"
+  },
+  {
+   "base": "1:1:1 x6",
+   "belts": [
+    {
+     "belt_share_fastest": 0.083333,
+     "lane_share": {
+      "express-transport-belt": 0.166667,
+      "fast-transport-belt": 0.25,
+      "transport-belt": 0.5
+     },
+     "material": "copper-plate",
+     "per_s": 3.75,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "iron-plate",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "plastic-bar",
+     "per_s": 1.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.016667,
+     "lane_share": {
+      "express-transport-belt": 0.033333,
+      "fast-transport-belt": 0.05,
+      "transport-belt": 0.1
+     },
+     "material": "advanced-circuit",
+     "per_s": 0.75,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    2,
+    5,
+    12
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 7.5,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.055556,
+      "fast-transport-belt": 0.083333,
+      "transport-belt": 0.166667
+     },
+     "on": "lane",
+     "supply_per_s": 18.0,
+     "surplus": 1.4
+    },
+    {
+     "demand_per_s": 1.5,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.011111,
+      "fast-transport-belt": 0.016667,
+      "transport-belt": 0.033333
+     },
+     "on": "lane",
+     "supply_per_s": 9.0,
+     "surplus": 5.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 18,
+   "machines_per_period": 3,
+   "order": 14,
+   "over_target": 0.0,
+   "periods": 6,
+   "rate": 0.75,
+   "rate_per_period": 0.125,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 1,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 1,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 1,
+     "recipe": "advanced-circuit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "1:1:1 x6 lanes=electronic-circuit+copper-cable"
+  },
+  {
+   "base": "2:5:12 x1",
+   "belts": [
+    {
+     "belt_share_fastest": 0.166667,
+     "lane_share": {
+      "express-transport-belt": 0.333333,
+      "fast-transport-belt": 0.5,
+      "transport-belt": 1.0
+     },
+     "material": "copper-plate",
+     "per_s": 7.5,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.066667,
+     "lane_share": {
+      "express-transport-belt": 0.133333,
+      "fast-transport-belt": 0.2,
+      "transport-belt": 0.4
+     },
+     "material": "iron-plate",
+     "per_s": 3.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.066667,
+     "lane_share": {
+      "express-transport-belt": 0.133333,
+      "fast-transport-belt": 0.2,
+      "transport-belt": 0.4
+     },
+     "material": "plastic-bar",
+     "per_s": 3.0,
+     "role": "input"
+    },
+    {
+     "belt_share_fastest": 0.033333,
+     "lane_share": {
+      "express-transport-belt": 0.066667,
+      "fast-transport-belt": 0.1,
+      "transport-belt": 0.2
+     },
+     "material": "advanced-circuit",
+     "per_s": 1.5,
+     "role": "output"
+    }
+   ],
+   "exact_ratio": [
+    2,
+    5,
+    12
+   ],
+   "intermediates": [
+    {
+     "demand_per_s": 15.0,
+     "item": "copper-cable",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.666667,
+      "fast-transport-belt": 1.0,
+      "transport-belt": 2.0
+     },
+     "on": "lane",
+     "supply_per_s": 15.0,
+     "surplus": 0.0
+    },
+    {
+     "demand_per_s": 3.0,
+     "item": "electronic-circuit",
+     "lane_share_per_period": {
+      "express-transport-belt": 0.133333,
+      "fast-transport-belt": 0.2,
+      "transport-belt": 0.4
+     },
+     "on": "lane",
+     "supply_per_s": 3.0,
+     "surplus": 0.0
+    }
+   ],
+   "kind": "lane",
+   "lane_items": [
+    "electronic-circuit",
+    "copper-cable"
+   ],
+   "levels": [
+    {
+     "covers": [
+      "reach"
+     ],
+     "level": "reach",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "no-underground"
+     ],
+     "level": "no-underground",
+     "refuted": null
+    },
+    {
+     "covers": [
+      "full"
+     ],
+     "level": "full",
+     "refuted": null
+    }
+   ],
+   "machines": 19,
+   "machines_per_period": 19,
+   "order": 15,
+   "over_target": 1.0,
+   "periods": 1,
+   "rate": 1.5,
+   "rate_per_period": 1.5,
+   "reach": {
+    "by_reach": {
+     "1": "static belt rows refute every height up to 16 at width 32",
+     "2": null
+    },
+    "decided": true,
+    "min_reach_without_undergrounds": 2
+   },
+   "stages": [
+    {
+     "machines": 2,
+     "recipe": "electronic-circuit"
+    },
+    {
+     "machines": 5,
+     "recipe": "copper-cable"
+    },
+    {
+     "machines": 12,
+     "recipe": "advanced-circuit"
+    }
+   ],
+   "throughput_problems": [],
+   "type": "2:5:12 x1 lanes=electronic-circuit+copper-cable"
+  }
+ ]
+}

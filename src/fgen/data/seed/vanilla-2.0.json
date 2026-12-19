@@ -1,0 +1,6392 @@
+{
+  "_provenance": "extracted from factorio 2.1.23 --dump-data (mods: base,space-age,quality,elevated-rails,recycler; see bin/headless.sh dump) by scripts/extract_seed.py",
+  "_version": "2.1.23",
+  "_constants": {
+    "ticks_per_second": 60,
+    "belt_items_per_tile": 8,
+    "belt_lanes": 2,
+    "inserter_base_hand_size": 1,
+    "recipe_default_energy_required": 0.5,
+    "wire_connector_pole_copper": 5,
+    "pipeline_extent": 320,
+    "flow_samples_ten_minutes": 300
+  },
+  "transport-belt": {
+    "transport-belt": {
+      "type": "transport-belt",
+      "name": "transport-belt",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.4,
+          -0.4
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "speed": 0.03125
+    },
+    "fast-transport-belt": {
+      "type": "transport-belt",
+      "name": "fast-transport-belt",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.4,
+          -0.4
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "speed": 0.0625
+    },
+    "express-transport-belt": {
+      "type": "transport-belt",
+      "name": "express-transport-belt",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.4,
+          -0.4
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "speed": 0.09375
+    }
+  },
+  "underground-belt": {
+    "underground-belt": {
+      "type": "underground-belt",
+      "name": "underground-belt",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "max_distance": 5,
+      "collision_box": [
+        [
+          -0.4,
+          -0.4
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "speed": 0.03125
+    },
+    "fast-underground-belt": {
+      "type": "underground-belt",
+      "name": "fast-underground-belt",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "max_distance": 7,
+      "collision_box": [
+        [
+          -0.4,
+          -0.4
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "speed": 0.0625
+    },
+    "express-underground-belt": {
+      "type": "underground-belt",
+      "name": "express-underground-belt",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "max_distance": 9,
+      "collision_box": [
+        [
+          -0.4,
+          -0.4
+        ],
+        [
+          0.4,
+          0.4
+        ]
+      ],
+      "speed": 0.09375
+    }
+  },
+  "splitter": {
+    "splitter": {
+      "type": "splitter",
+      "name": "splitter",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.9,
+          -0.4
+        ],
+        [
+          0.9,
+          0.4
+        ]
+      ],
+      "speed": 0.03125
+    },
+    "fast-splitter": {
+      "type": "splitter",
+      "name": "fast-splitter",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.9,
+          -0.4
+        ],
+        [
+          0.9,
+          0.4
+        ]
+      ],
+      "speed": 0.0625
+    },
+    "express-splitter": {
+      "type": "splitter",
+      "name": "express-splitter",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.9,
+          -0.4
+        ],
+        [
+          0.9,
+          0.4
+        ]
+      ],
+      "speed": 0.09375
+    }
+  },
+  "inserter": {
+    "burner-inserter": {
+      "type": "inserter",
+      "name": "burner-inserter",
+      "flags": [
+        "placeable-neutral",
+        "placeable-player",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.15,
+          -0.15
+        ],
+        [
+          0.15,
+          0.15
+        ]
+      ],
+      "energy_per_movement": "50kJ",
+      "energy_per_rotation": "50kJ",
+      "energy_source": {
+        "type": "burner",
+        "fuel_categories": [
+          "chemical"
+        ],
+        "initial_fuel": "wood",
+        "initial_fuel_percent": 0.25,
+        "effectivity": 1,
+        "fuel_inventory_size": 1,
+        "light_flicker": {
+          "color": [
+            0,
+            0,
+            0
+          ]
+        },
+        "smoke": [
+          {
+            "name": "smoke",
+            "deviation": [
+              0.1,
+              0.1
+            ],
+            "frequency": 9
+          }
+        ]
+      },
+      "extension_speed": 0.035,
+      "rotation_speed": 0.013000000000000001,
+      "pickup_position": [
+        0,
+        -1
+      ],
+      "insert_position": [
+        0,
+        1.2
+      ]
+    },
+    "inserter": {
+      "type": "inserter",
+      "name": "inserter",
+      "flags": [
+        "placeable-neutral",
+        "placeable-player",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.15,
+          -0.15
+        ],
+        [
+          0.15,
+          0.15
+        ]
+      ],
+      "energy_per_movement": "5kJ",
+      "energy_per_rotation": "5kJ",
+      "energy_source": {
+        "type": "electric",
+        "usage_priority": "secondary-input",
+        "drain": "0.4kW"
+      },
+      "extension_speed": 0.035,
+      "rotation_speed": 0.014000000000000002,
+      "pickup_position": [
+        0,
+        -1
+      ],
+      "insert_position": [
+        0,
+        1.2
+      ]
+    },
+    "fast-inserter": {
+      "type": "inserter",
+      "name": "fast-inserter",
+      "flags": [
+        "placeable-neutral",
+        "placeable-player",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.15,
+          -0.15
+        ],
+        [
+          0.15,
+          0.15
+        ]
+      ],
+      "pickup_position": [
+        0,
+        -1
+      ],
+      "insert_position": [
+        0,
+        1.2
+      ],
+      "energy_per_movement": "7kJ",
+      "energy_per_rotation": "7kJ",
+      "energy_source": {
+        "type": "electric",
+        "usage_priority": "secondary-input",
+        "drain": "0.5kW"
+      },
+      "extension_speed": 0.1,
+      "rotation_speed": 0.04
+    },
+    "long-handed-inserter": {
+      "type": "inserter",
+      "name": "long-handed-inserter",
+      "flags": [
+        "placeable-neutral",
+        "placeable-player",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.15,
+          -0.15
+        ],
+        [
+          0.15,
+          0.15
+        ]
+      ],
+      "pickup_position": [
+        0,
+        -2
+      ],
+      "insert_position": [
+        0,
+        2.2
+      ],
+      "energy_per_movement": "5kJ",
+      "energy_per_rotation": "5kJ",
+      "extension_speed": 0.05,
+      "rotation_speed": 0.02,
+      "energy_source": {
+        "type": "electric",
+        "usage_priority": "secondary-input",
+        "drain": "0.4kW"
+      }
+    },
+    "bulk-inserter": {
+      "type": "inserter",
+      "name": "bulk-inserter",
+      "flags": [
+        "placeable-neutral",
+        "placeable-player",
+        "player-creation"
+      ],
+      "bulk": true,
+      "collision_box": [
+        [
+          -0.15,
+          -0.15
+        ],
+        [
+          0.15,
+          0.15
+        ]
+      ],
+      "pickup_position": [
+        0,
+        -1
+      ],
+      "insert_position": [
+        0,
+        1.2
+      ],
+      "energy_per_movement": "20kJ",
+      "energy_per_rotation": "20kJ",
+      "energy_source": {
+        "type": "electric",
+        "usage_priority": "secondary-input",
+        "drain": "1kW"
+      },
+      "extension_speed": 0.1,
+      "rotation_speed": 0.04
+    }
+  },
+  "electric-pole": {
+    "small-electric-pole": {
+      "type": "electric-pole",
+      "name": "small-electric-pole",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.15,
+          -0.15
+        ],
+        [
+          0.15,
+          0.15
+        ]
+      ],
+      "maximum_wire_distance": 7.5,
+      "supply_area_distance": 2.5
+    },
+    "medium-electric-pole": {
+      "type": "electric-pole",
+      "name": "medium-electric-pole",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.15,
+          -0.15
+        ],
+        [
+          0.15,
+          0.15
+        ]
+      ],
+      "maximum_wire_distance": 9,
+      "supply_area_distance": 3.5
+    },
+    "big-electric-pole": {
+      "type": "electric-pole",
+      "name": "big-electric-pole",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.65,
+          -0.65
+        ],
+        [
+          0.65,
+          0.65
+        ]
+      ],
+      "maximum_wire_distance": 32,
+      "supply_area_distance": 2
+    },
+    "substation": {
+      "type": "electric-pole",
+      "name": "substation",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.7,
+          -0.7
+        ],
+        [
+          0.7,
+          0.7
+        ]
+      ],
+      "maximum_wire_distance": 18,
+      "supply_area_distance": 9
+    }
+  },
+  "furnace": {
+    "stone-furnace": {
+      "type": "furnace",
+      "name": "stone-furnace",
+      "flags": [
+        "placeable-neutral",
+        "placeable-player",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.7,
+          -0.7
+        ],
+        [
+          0.7,
+          0.7
+        ]
+      ],
+      "crafting_categories": [
+        "smelting"
+      ],
+      "energy_usage": "90kW",
+      "crafting_speed": 1,
+      "energy_source": {
+        "type": "burner",
+        "fuel_categories": [
+          "chemical"
+        ],
+        "effectivity": 1,
+        "fuel_inventory_size": 1,
+        "emissions_per_minute": {
+          "pollution": 2
+        },
+        "light_flicker": {
+          "color": [
+            0,
+            0,
+            0
+          ],
+          "minimum_intensity": 0.6,
+          "maximum_intensity": 0.95
+        },
+        "smoke": [
+          {
+            "name": "smoke",
+            "deviation": [
+              0.1,
+              0.1
+            ],
+            "frequency": 5,
+            "position": [
+              0,
+              -0.8
+            ],
+            "starting_vertical_speed": 0.08,
+            "starting_frame_deviation": 60
+          }
+        ]
+      }
+    },
+    "steel-furnace": {
+      "type": "furnace",
+      "name": "steel-furnace",
+      "flags": [
+        "placeable-neutral",
+        "placeable-player",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.7,
+          -0.7
+        ],
+        [
+          0.7,
+          0.7
+        ]
+      ],
+      "crafting_categories": [
+        "smelting"
+      ],
+      "energy_usage": "90kW",
+      "crafting_speed": 2,
+      "energy_source": {
+        "type": "burner",
+        "fuel_categories": [
+          "chemical"
+        ],
+        "effectivity": 1,
+        "emissions_per_minute": {
+          "pollution": 4
+        },
+        "fuel_inventory_size": 1,
+        "light_flicker": {
+          "color": [
+            0,
+            0,
+            0
+          ],
+          "minimum_intensity": 0.6,
+          "maximum_intensity": 0.95
+        },
+        "smoke": [
+          {
+            "name": "smoke",
+            "frequency": 10,
+            "position": [
+              0.7,
+              -1.2
+            ],
+            "starting_vertical_speed": 0.08,
+            "starting_frame_deviation": 60
+          }
+        ]
+      }
+    },
+    "electric-furnace": {
+      "type": "furnace",
+      "name": "electric-furnace",
+      "flags": [
+        "placeable-neutral",
+        "placeable-player",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -1.2,
+          -1.2
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "crafting_categories": [
+        "smelting"
+      ],
+      "crafting_speed": 2,
+      "energy_usage": "180kW",
+      "energy_source": {
+        "type": "electric",
+        "usage_priority": "secondary-input",
+        "emissions_per_minute": {
+          "pollution": 1
+        }
+      }
+    }
+  },
+  "assembling-machine": {
+    "assembling-machine-1": {
+      "type": "assembling-machine",
+      "name": "assembling-machine-1",
+      "flags": [
+        "placeable-neutral",
+        "placeable-player",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -1.2,
+          -1.2
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "crafting_categories": [
+        "crafting",
+        "advanced-crafting"
+      ],
+      "crafting_speed": 0.5,
+      "energy_source": {
+        "type": "electric",
+        "usage_priority": "secondary-input",
+        "emissions_per_minute": {
+          "pollution": 4
+        }
+      },
+      "energy_usage": "75kW"
+    },
+    "assembling-machine-2": {
+      "type": "assembling-machine",
+      "name": "assembling-machine-2",
+      "flags": [
+        "placeable-neutral",
+        "placeable-player",
+        "player-creation"
+      ],
+      "fluid_boxes": [
+        {
+          "production_type": "input",
+          "pipe_picture": {
+            "north": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 52,
+              "height": 20,
+              "shift": [
+                0.015625,
+                0.34375
+              ],
+              "line_length": 1,
+              "filename": "__base__/graphics/entity/assembling-machine-2/assembling-machine-2-pipe-N.png"
+            },
+            "east": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 32,
+              "height": 72,
+              "shift": [
+                -0.71875,
+                0.046875
+              ],
+              "line_length": 1,
+              "filename": "__base__/graphics/entity/assembling-machine-2/assembling-machine-2-pipe-E.png"
+            },
+            "south": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 64,
+              "height": 70,
+              "shift": [
+                0,
+                -0.75
+              ],
+              "line_length": 1,
+              "filename": "__base__/graphics/entity/assembling-machine-2/assembling-machine-2-pipe-S.png"
+            },
+            "west": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 30,
+              "height": 74,
+              "shift": [
+                0.71875,
+                0.015625
+              ],
+              "line_length": 1,
+              "filename": "__base__/graphics/entity/assembling-machine-2/assembling-machine-2-pipe-W.png"
+            }
+          },
+          "pipe_covers": {
+            "north": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "east": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "south": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "west": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            }
+          },
+          "volume": 1000,
+          "pipe_connections": [
+            {
+              "flow_direction": "input",
+              "direction": 0,
+              "position": [
+                0,
+                -1
+              ]
+            }
+          ],
+          "secondary_draw_orders": {
+            "north": -1
+          },
+          "pipe_covers_frozen": {
+            "north": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "east": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "south": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "west": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            }
+          },
+          "pipe_picture_frozen": {
+            "north": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 50,
+              "height": 22,
+              "shift": [
+                0,
+                0.34375
+              ],
+              "line_length": 1,
+              "filename": "__space-age__/graphics/entity/frozen/assembling-machine/assembling-machine-pipe-N-frozen.png"
+            },
+            "east": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 32,
+              "height": 62,
+              "shift": [
+                -0.71875,
+                -0.03125
+              ],
+              "line_length": 1,
+              "filename": "__space-age__/graphics/entity/frozen/assembling-machine/assembling-machine-pipe-E-frozen.png"
+            },
+            "south": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 60,
+              "height": 48,
+              "shift": [
+                -0.03125,
+                -0.921875
+              ],
+              "line_length": 1,
+              "filename": "__space-age__/graphics/entity/frozen/assembling-machine/assembling-machine-pipe-S-frozen.png"
+            },
+            "west": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 32,
+              "height": 70,
+              "shift": [
+                0.71875,
+                0
+              ],
+              "line_length": 1,
+              "filename": "__space-age__/graphics/entity/frozen/assembling-machine/assembling-machine-pipe-W-frozen.png"
+            }
+          }
+        },
+        {
+          "production_type": "output",
+          "pipe_picture": {
+            "north": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 52,
+              "height": 20,
+              "shift": [
+                0.015625,
+                0.34375
+              ],
+              "line_length": 1,
+              "filename": "__base__/graphics/entity/assembling-machine-2/assembling-machine-2-pipe-N.png"
+            },
+            "east": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 32,
+              "height": 72,
+              "shift": [
+                -0.71875,
+                0.046875
+              ],
+              "line_length": 1,
+              "filename": "__base__/graphics/entity/assembling-machine-2/assembling-machine-2-pipe-E.png"
+            },
+            "south": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 64,
+              "height": 70,
+              "shift": [
+                0,
+                -0.75
+              ],
+              "line_length": 1,
+              "filename": "__base__/graphics/entity/assembling-machine-2/assembling-machine-2-pipe-S.png"
+            },
+            "west": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 30,
+              "height": 74,
+              "shift": [
+                0.71875,
+                0.015625
+              ],
+              "line_length": 1,
+              "filename": "__base__/graphics/entity/assembling-machine-2/assembling-machine-2-pipe-W.png"
+            }
+          },
+          "pipe_covers": {
+            "north": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "east": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "south": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "west": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            }
+          },
+          "volume": 1000,
+          "pipe_connections": [
+            {
+              "flow_direction": "output",
+              "direction": 8,
+              "position": [
+                0,
+                1
+              ]
+            }
+          ],
+          "secondary_draw_orders": {
+            "north": -1
+          },
+          "pipe_covers_frozen": {
+            "north": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "east": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "south": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "west": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            }
+          },
+          "pipe_picture_frozen": {
+            "north": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 50,
+              "height": 22,
+              "shift": [
+                0,
+                0.34375
+              ],
+              "line_length": 1,
+              "filename": "__space-age__/graphics/entity/frozen/assembling-machine/assembling-machine-pipe-N-frozen.png"
+            },
+            "east": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 32,
+              "height": 62,
+              "shift": [
+                -0.71875,
+                -0.03125
+              ],
+              "line_length": 1,
+              "filename": "__space-age__/graphics/entity/frozen/assembling-machine/assembling-machine-pipe-E-frozen.png"
+            },
+            "south": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 60,
+              "height": 48,
+              "shift": [
+                -0.03125,
+                -0.921875
+              ],
+              "line_length": 1,
+              "filename": "__space-age__/graphics/entity/frozen/assembling-machine/assembling-machine-pipe-S-frozen.png"
+            },
+            "west": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 32,
+              "height": 70,
+              "shift": [
+                0.71875,
+                0
+              ],
+              "line_length": 1,
+              "filename": "__space-age__/graphics/entity/frozen/assembling-machine/assembling-machine-pipe-W-frozen.png"
+            }
+          }
+        }
+      ],
+      "fluid_boxes_off_when_no_fluid_recipe": true,
+      "collision_box": [
+        [
+          -1.2,
+          -1.2
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "crafting_categories": [
+        "crafting",
+        "advanced-crafting",
+        "crafting-with-fluid"
+      ],
+      "crafting_speed": 0.75,
+      "energy_source": {
+        "type": "electric",
+        "usage_priority": "secondary-input",
+        "emissions_per_minute": {
+          "pollution": 3
+        }
+      },
+      "energy_usage": "150kW"
+    },
+    "assembling-machine-3": {
+      "type": "assembling-machine",
+      "name": "assembling-machine-3",
+      "flags": [
+        "placeable-neutral",
+        "placeable-player",
+        "player-creation"
+      ],
+      "fluid_boxes": [
+        {
+          "production_type": "input",
+          "pipe_picture": {
+            "north": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 52,
+              "height": 20,
+              "shift": [
+                0.015625,
+                0.34375
+              ],
+              "line_length": 1,
+              "filename": "__base__/graphics/entity/assembling-machine-3/assembling-machine-3-pipe-N.png"
+            },
+            "east": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 32,
+              "height": 74,
+              "shift": [
+                -0.71875,
+                0.0625
+              ],
+              "line_length": 1,
+              "filename": "__base__/graphics/entity/assembling-machine-3/assembling-machine-3-pipe-E.png"
+            },
+            "south": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 64,
+              "height": 70,
+              "shift": [
+                0,
+                -0.765625
+              ],
+              "line_length": 1,
+              "filename": "__base__/graphics/entity/assembling-machine-3/assembling-machine-3-pipe-S.png"
+            },
+            "west": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 32,
+              "height": 72,
+              "shift": [
+                0.734375,
+                0.015625
+              ],
+              "line_length": 1,
+              "filename": "__base__/graphics/entity/assembling-machine-3/assembling-machine-3-pipe-W.png"
+            }
+          },
+          "pipe_covers": {
+            "north": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "east": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "south": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "west": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            }
+          },
+          "volume": 1000,
+          "pipe_connections": [
+            {
+              "flow_direction": "input",
+              "direction": 0,
+              "position": [
+                0,
+                -1
+              ]
+            }
+          ],
+          "secondary_draw_orders": {
+            "north": -1
+          },
+          "pipe_covers_frozen": {
+            "north": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "east": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "south": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "west": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            }
+          },
+          "pipe_picture_frozen": {
+            "north": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 50,
+              "height": 22,
+              "shift": [
+                0,
+                0.34375
+              ],
+              "line_length": 1,
+              "filename": "__space-age__/graphics/entity/frozen/assembling-machine/assembling-machine-pipe-N-frozen.png"
+            },
+            "east": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 32,
+              "height": 62,
+              "shift": [
+                -0.71875,
+                -0.03125
+              ],
+              "line_length": 1,
+              "filename": "__space-age__/graphics/entity/frozen/assembling-machine/assembling-machine-pipe-E-frozen.png"
+            },
+            "south": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 60,
+              "height": 48,
+              "shift": [
+                -0.03125,
+                -0.921875
+              ],
+              "line_length": 1,
+              "filename": "__space-age__/graphics/entity/frozen/assembling-machine/assembling-machine-pipe-S-frozen.png"
+            },
+            "west": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 32,
+              "height": 70,
+              "shift": [
+                0.71875,
+                0
+              ],
+              "line_length": 1,
+              "filename": "__space-age__/graphics/entity/frozen/assembling-machine/assembling-machine-pipe-W-frozen.png"
+            }
+          }
+        },
+        {
+          "production_type": "output",
+          "pipe_picture": {
+            "north": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 52,
+              "height": 20,
+              "shift": [
+                0.015625,
+                0.34375
+              ],
+              "line_length": 1,
+              "filename": "__base__/graphics/entity/assembling-machine-3/assembling-machine-3-pipe-N.png"
+            },
+            "east": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 32,
+              "height": 74,
+              "shift": [
+                -0.71875,
+                0.0625
+              ],
+              "line_length": 1,
+              "filename": "__base__/graphics/entity/assembling-machine-3/assembling-machine-3-pipe-E.png"
+            },
+            "south": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 64,
+              "height": 70,
+              "shift": [
+                0,
+                -0.765625
+              ],
+              "line_length": 1,
+              "filename": "__base__/graphics/entity/assembling-machine-3/assembling-machine-3-pipe-S.png"
+            },
+            "west": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 32,
+              "height": 72,
+              "shift": [
+                0.734375,
+                0.015625
+              ],
+              "line_length": 1,
+              "filename": "__base__/graphics/entity/assembling-machine-3/assembling-machine-3-pipe-W.png"
+            }
+          },
+          "pipe_covers": {
+            "north": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "east": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "south": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "west": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            }
+          },
+          "volume": 1000,
+          "pipe_connections": [
+            {
+              "flow_direction": "output",
+              "direction": 8,
+              "position": [
+                0,
+                1
+              ]
+            }
+          ],
+          "secondary_draw_orders": {
+            "north": -1
+          },
+          "pipe_covers_frozen": {
+            "north": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "east": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "south": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "west": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            }
+          },
+          "pipe_picture_frozen": {
+            "north": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 50,
+              "height": 22,
+              "shift": [
+                0,
+                0.34375
+              ],
+              "line_length": 1,
+              "filename": "__space-age__/graphics/entity/frozen/assembling-machine/assembling-machine-pipe-N-frozen.png"
+            },
+            "east": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 32,
+              "height": 62,
+              "shift": [
+                -0.71875,
+                -0.03125
+              ],
+              "line_length": 1,
+              "filename": "__space-age__/graphics/entity/frozen/assembling-machine/assembling-machine-pipe-E-frozen.png"
+            },
+            "south": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 60,
+              "height": 48,
+              "shift": [
+                -0.03125,
+                -0.921875
+              ],
+              "line_length": 1,
+              "filename": "__space-age__/graphics/entity/frozen/assembling-machine/assembling-machine-pipe-S-frozen.png"
+            },
+            "west": {
+              "priority": "extra-high",
+              "scale": 0.5,
+              "width": 32,
+              "height": 70,
+              "shift": [
+                0.71875,
+                0
+              ],
+              "line_length": 1,
+              "filename": "__space-age__/graphics/entity/frozen/assembling-machine/assembling-machine-pipe-W-frozen.png"
+            }
+          }
+        }
+      ],
+      "fluid_boxes_off_when_no_fluid_recipe": true,
+      "collision_box": [
+        [
+          -1.2,
+          -1.2
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "crafting_categories": [
+        "crafting",
+        "advanced-crafting",
+        "crafting-with-fluid"
+      ],
+      "crafting_speed": 1.25,
+      "energy_source": {
+        "type": "electric",
+        "usage_priority": "secondary-input",
+        "emissions_per_minute": {
+          "pollution": 2
+        }
+      },
+      "energy_usage": "375kW"
+    },
+    "chemical-plant": {
+      "type": "assembling-machine",
+      "name": "chemical-plant",
+      "flags": [
+        "placeable-neutral",
+        "placeable-player",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -1.2,
+          -1.2
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "use_mirroring": true,
+      "crafting_speed": 1,
+      "energy_source": {
+        "type": "electric",
+        "usage_priority": "secondary-input",
+        "emissions_per_minute": {
+          "pollution": 4
+        }
+      },
+      "energy_usage": "210kW",
+      "crafting_categories": [
+        "chemistry"
+      ],
+      "fluid_boxes": [
+        {
+          "production_type": "input",
+          "pipe_covers": {
+            "north": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "east": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "south": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "west": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            }
+          },
+          "volume": 1000,
+          "pipe_connections": [
+            {
+              "flow_direction": "input",
+              "direction": 0,
+              "position": [
+                -1,
+                -1
+              ]
+            }
+          ],
+          "pipe_covers_frozen": {
+            "north": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "east": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "south": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "west": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            }
+          }
+        },
+        {
+          "production_type": "input",
+          "pipe_covers": {
+            "north": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "east": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "south": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "west": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            }
+          },
+          "volume": 1000,
+          "pipe_connections": [
+            {
+              "flow_direction": "input",
+              "direction": 0,
+              "position": [
+                1,
+                -1
+              ]
+            }
+          ],
+          "pipe_covers_frozen": {
+            "north": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "east": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "south": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "west": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            }
+          }
+        },
+        {
+          "production_type": "output",
+          "pipe_covers": {
+            "north": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "east": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "south": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "west": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            }
+          },
+          "volume": 100,
+          "pipe_connections": [
+            {
+              "flow_direction": "output",
+              "direction": 8,
+              "position": [
+                -1,
+                1
+              ]
+            }
+          ],
+          "pipe_covers_frozen": {
+            "north": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "east": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "south": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "west": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            }
+          }
+        },
+        {
+          "production_type": "output",
+          "pipe_covers": {
+            "north": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "east": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "south": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "west": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            }
+          },
+          "volume": 100,
+          "pipe_connections": [
+            {
+              "flow_direction": "output",
+              "direction": 8,
+              "position": [
+                1,
+                1
+              ]
+            }
+          ],
+          "pipe_covers_frozen": {
+            "north": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "east": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "south": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "west": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            }
+          }
+        }
+      ]
+    },
+    "oil-refinery": {
+      "type": "assembling-machine",
+      "name": "oil-refinery",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -2.2,
+          -2.2
+        ],
+        [
+          2.2,
+          2.2
+        ]
+      ],
+      "crafting_categories": [
+        "oil-processing"
+      ],
+      "crafting_speed": 1,
+      "energy_source": {
+        "type": "electric",
+        "usage_priority": "secondary-input",
+        "emissions_per_minute": {
+          "pollution": 6
+        }
+      },
+      "energy_usage": "420kW",
+      "use_mirroring": true,
+      "fluid_boxes": [
+        {
+          "production_type": "input",
+          "pipe_covers": {
+            "north": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "east": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "south": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "west": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            }
+          },
+          "volume": 1000,
+          "pipe_connections": [
+            {
+              "flow_direction": "input",
+              "direction": 8,
+              "position": [
+                -1,
+                2
+              ]
+            }
+          ],
+          "pipe_covers_frozen": {
+            "north": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "east": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "south": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "west": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            }
+          }
+        },
+        {
+          "production_type": "input",
+          "pipe_covers": {
+            "north": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "east": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "south": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "west": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            }
+          },
+          "volume": 1000,
+          "pipe_connections": [
+            {
+              "flow_direction": "input",
+              "direction": 8,
+              "position": [
+                1,
+                2
+              ]
+            }
+          ],
+          "pipe_covers_frozen": {
+            "north": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "east": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "south": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "west": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            }
+          }
+        },
+        {
+          "production_type": "output",
+          "pipe_covers": {
+            "north": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "east": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "south": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "west": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            }
+          },
+          "volume": 100,
+          "pipe_connections": [
+            {
+              "flow_direction": "output",
+              "direction": 0,
+              "position": [
+                -2,
+                -2
+              ]
+            }
+          ],
+          "pipe_covers_frozen": {
+            "north": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "east": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "south": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "west": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            }
+          }
+        },
+        {
+          "production_type": "output",
+          "pipe_covers": {
+            "north": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "east": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "south": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "west": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            }
+          },
+          "volume": 100,
+          "pipe_connections": [
+            {
+              "flow_direction": "output",
+              "direction": 0,
+              "position": [
+                0,
+                -2
+              ]
+            }
+          ],
+          "pipe_covers_frozen": {
+            "north": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "east": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "south": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "west": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            }
+          }
+        },
+        {
+          "production_type": "output",
+          "pipe_covers": {
+            "north": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "east": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "south": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            },
+            "west": {
+              "layers": [
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5
+                },
+                {
+                  "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                  "priority": "extra-high",
+                  "width": 128,
+                  "height": 128,
+                  "scale": 0.5,
+                  "draw_as_shadow": true
+                }
+              ]
+            }
+          },
+          "volume": 100,
+          "pipe_connections": [
+            {
+              "flow_direction": "output",
+              "direction": 0,
+              "position": [
+                2,
+                -2
+              ]
+            }
+          ],
+          "pipe_covers_frozen": {
+            "north": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "east": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "south": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            },
+            "west": {
+              "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+              "priority": "extra-high",
+              "width": 128,
+              "height": 128,
+              "scale": 0.5
+            }
+          }
+        }
+      ]
+    }
+  },
+  "mining-drill": {
+    "burner-mining-drill": {
+      "type": "mining-drill",
+      "name": "burner-mining-drill",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "resource_categories": [
+        "basic-solid"
+      ],
+      "collision_box": [
+        [
+          -0.7,
+          -0.7
+        ],
+        [
+          0.7,
+          0.7
+        ]
+      ],
+      "mining_speed": 0.25,
+      "energy_source": {
+        "type": "burner",
+        "fuel_categories": [
+          "chemical"
+        ],
+        "effectivity": 1,
+        "fuel_inventory_size": 1,
+        "emissions_per_minute": {
+          "pollution": 12
+        },
+        "light_flicker": {
+          "color": [
+            0,
+            0,
+            0
+          ]
+        },
+        "smoke": [
+          {
+            "name": "smoke",
+            "deviation": [
+              0.1,
+              0.1
+            ],
+            "frequency": 3
+          }
+        ]
+      },
+      "energy_usage": "150kW",
+      "resource_searching_radius": 0.99,
+      "vector_to_place_result": [
+        -0.35,
+        -1.3
+      ]
+    },
+    "electric-mining-drill": {
+      "type": "mining-drill",
+      "name": "electric-mining-drill",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "resource_categories": [
+        "basic-solid"
+      ],
+      "collision_box": [
+        [
+          -1.35,
+          -1.35
+        ],
+        [
+          1.35,
+          1.35
+        ]
+      ],
+      "mining_speed": 0.5,
+      "energy_source": {
+        "type": "electric",
+        "emissions_per_minute": {
+          "pollution": 10
+        },
+        "usage_priority": "secondary-input"
+      },
+      "energy_usage": "90kW",
+      "resource_searching_radius": 2.49,
+      "vector_to_place_result": [
+        0,
+        -1.85
+      ]
+    },
+    "pumpjack": {
+      "type": "mining-drill",
+      "name": "pumpjack",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "resource_categories": [
+        "basic-fluid"
+      ],
+      "collision_box": [
+        [
+          -1.2,
+          -1.2
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "energy_source": {
+        "type": "electric",
+        "emissions_per_minute": {
+          "pollution": 10
+        },
+        "usage_priority": "secondary-input"
+      },
+      "output_fluid_box": {
+        "volume": 1000,
+        "pipe_covers": {
+          "north": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "east": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "south": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "west": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          }
+        },
+        "pipe_connections": [
+          {
+            "direction": 0,
+            "positions": [
+              [
+                1,
+                -1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -1,
+                -1
+              ]
+            ],
+            "flow_direction": "output"
+          }
+        ]
+      },
+      "energy_usage": "90kW",
+      "mining_speed": 1,
+      "resource_searching_radius": 0.49000000000000005,
+      "vector_to_place_result": [
+        0,
+        0
+      ]
+    },
+    "big-mining-drill": {
+      "type": "mining-drill",
+      "name": "big-mining-drill",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "resource_categories": [
+        "basic-solid",
+        "hard-solid"
+      ],
+      "collision_box": [
+        [
+          -2.35,
+          -2.35
+        ],
+        [
+          2.35,
+          2.35
+        ]
+      ],
+      "drops_full_belt_stacks": true,
+      "mining_speed": 2.5,
+      "energy_source": {
+        "type": "electric",
+        "emissions_per_minute": {
+          "pollution": 40
+        },
+        "usage_priority": "secondary-input"
+      },
+      "energy_usage": "300kW",
+      "resource_searching_radius": 6.49,
+      "vector_to_place_result": [
+        0,
+        -2.85
+      ]
+    }
+  },
+  "pipe": {
+    "pipe": {
+      "type": "pipe",
+      "name": "pipe",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.29,
+          -0.29
+        ],
+        [
+          0.29,
+          0.29
+        ]
+      ],
+      "fluid_box": {
+        "volume": 100,
+        "pipe_covers": {
+          "north": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "east": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "south": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "west": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          }
+        },
+        "pipe_connections": [
+          {
+            "direction": 0,
+            "position": [
+              0,
+              0
+            ],
+            "hide_connection_info": true
+          },
+          {
+            "direction": 4,
+            "position": [
+              0,
+              0
+            ],
+            "hide_connection_info": true
+          },
+          {
+            "direction": 8,
+            "position": [
+              0,
+              0
+            ],
+            "hide_connection_info": true
+          },
+          {
+            "direction": 12,
+            "position": [
+              0,
+              0
+            ],
+            "hide_connection_info": true
+          }
+        ],
+        "pipe_covers_frozen": {
+          "north": {
+            "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+            "priority": "extra-high",
+            "width": 128,
+            "height": 128,
+            "scale": 0.5
+          },
+          "east": {
+            "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+            "priority": "extra-high",
+            "width": 128,
+            "height": 128,
+            "scale": 0.5
+          },
+          "south": {
+            "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+            "priority": "extra-high",
+            "width": 128,
+            "height": 128,
+            "scale": 0.5
+          },
+          "west": {
+            "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+            "priority": "extra-high",
+            "width": 128,
+            "height": 128,
+            "scale": 0.5
+          }
+        }
+      }
+    }
+  },
+  "pipe-to-ground": {
+    "pipe-to-ground": {
+      "type": "pipe-to-ground",
+      "name": "pipe-to-ground",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.29,
+          -0.29
+        ],
+        [
+          0.29,
+          0.2
+        ]
+      ],
+      "fluid_box": {
+        "volume": 100,
+        "pipe_covers": {
+          "north": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "east": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "south": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "west": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          }
+        },
+        "pipe_connections": [
+          {
+            "direction": 0,
+            "position": [
+              0,
+              0
+            ],
+            "hide_connection_info": true
+          },
+          {
+            "connection_type": "underground",
+            "direction": 8,
+            "position": [
+              0,
+              0
+            ],
+            "max_underground_distance": 10,
+            "hide_connection_info": true,
+            "underground_collision_mask": {
+              "layers": {
+                "lava_tile": true,
+                "empty_space": true
+              }
+            }
+          }
+        ],
+        "pipe_covers_frozen": {
+          "north": {
+            "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+            "priority": "extra-high",
+            "width": 128,
+            "height": 128,
+            "scale": 0.5
+          },
+          "east": {
+            "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+            "priority": "extra-high",
+            "width": 128,
+            "height": 128,
+            "scale": 0.5
+          },
+          "south": {
+            "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+            "priority": "extra-high",
+            "width": 128,
+            "height": 128,
+            "scale": 0.5
+          },
+          "west": {
+            "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+            "priority": "extra-high",
+            "width": 128,
+            "height": 128,
+            "scale": 0.5
+          }
+        }
+      }
+    }
+  },
+  "offshore-pump": {
+    "offshore-pump": {
+      "type": "offshore-pump",
+      "name": "offshore-pump",
+      "flags": [
+        "placeable-neutral",
+        "player-creation",
+        "filter-directions"
+      ],
+      "tile_buildability_rules": [
+        {
+          "area": [
+            [
+              -0.4,
+              -0.4
+            ],
+            [
+              0.4,
+              0.4
+            ]
+          ],
+          "required_tiles": {
+            "layers": {
+              "ground_tile": true
+            }
+          },
+          "colliding_tiles": {
+            "layers": {
+              "water_tile": true
+            }
+          },
+          "remove_on_collision": true
+        },
+        {
+          "area": [
+            [
+              -1,
+              -2
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          "required_tiles": {
+            "layers": {
+              "water_tile": true
+            }
+          },
+          "colliding_tiles": {
+            "layers": {}
+          }
+        }
+      ],
+      "collision_box": [
+        [
+          -0.6,
+          -1.05
+        ],
+        [
+          0.6,
+          0.3
+        ]
+      ],
+      "fluid_box": {
+        "volume": 100,
+        "pipe_covers": {
+          "north": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "east": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "south": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "west": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          }
+        },
+        "production_type": "output",
+        "pipe_connections": [
+          {
+            "position": [
+              0,
+              0
+            ],
+            "direction": 8,
+            "flow_direction": "output"
+          }
+        ]
+      },
+      "energy_source": {
+        "type": "void"
+      },
+      "pumping_speed": 20,
+      "tile_width": 1,
+      "tile_height": 1
+    }
+  },
+  "storage-tank": {
+    "storage-tank": {
+      "type": "storage-tank",
+      "name": "storage-tank",
+      "flags": [
+        "placeable-player",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -1.3,
+          -1.3
+        ],
+        [
+          1.3,
+          1.3
+        ]
+      ],
+      "fluid_box": {
+        "volume": 25000,
+        "pipe_covers": {
+          "north": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "east": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "south": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "west": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          }
+        },
+        "pipe_connections": [
+          {
+            "direction": 0,
+            "position": [
+              -1,
+              -1
+            ],
+            "hide_connection_info": true
+          },
+          {
+            "direction": 4,
+            "position": [
+              1,
+              1
+            ],
+            "hide_connection_info": true
+          },
+          {
+            "direction": 8,
+            "position": [
+              1,
+              1
+            ],
+            "hide_connection_info": true
+          },
+          {
+            "direction": 12,
+            "position": [
+              -1,
+              -1
+            ],
+            "hide_connection_info": true
+          }
+        ],
+        "pipe_covers_frozen": {
+          "north": {
+            "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+            "priority": "extra-high",
+            "width": 128,
+            "height": 128,
+            "scale": 0.5
+          },
+          "east": {
+            "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+            "priority": "extra-high",
+            "width": 128,
+            "height": 128,
+            "scale": 0.5
+          },
+          "south": {
+            "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+            "priority": "extra-high",
+            "width": 128,
+            "height": 128,
+            "scale": 0.5
+          },
+          "west": {
+            "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+            "priority": "extra-high",
+            "width": 128,
+            "height": 128,
+            "scale": 0.5
+          }
+        }
+      }
+    }
+  },
+  "container": {
+    "wooden-chest": {
+      "type": "container",
+      "name": "wooden-chest",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.35,
+          -0.35
+        ],
+        [
+          0.35,
+          0.35
+        ]
+      ],
+      "inventory_size": 16
+    },
+    "iron-chest": {
+      "type": "container",
+      "name": "iron-chest",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.35,
+          -0.35
+        ],
+        [
+          0.35,
+          0.35
+        ]
+      ],
+      "inventory_size": 32
+    },
+    "steel-chest": {
+      "type": "container",
+      "name": "steel-chest",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.35,
+          -0.35
+        ],
+        [
+          0.35,
+          0.35
+        ]
+      ],
+      "inventory_size": 48
+    }
+  },
+  "loader": {
+    "loader": {
+      "type": "loader",
+      "name": "loader",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.4,
+          -0.9
+        ],
+        [
+          0.4,
+          0.9
+        ]
+      ],
+      "speed": 0.03125
+    },
+    "fast-loader": {
+      "type": "loader",
+      "name": "fast-loader",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.4,
+          -0.9
+        ],
+        [
+          0.4,
+          0.9
+        ]
+      ],
+      "speed": 0.0625
+    },
+    "express-loader": {
+      "type": "loader",
+      "name": "express-loader",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.4,
+          -0.9
+        ],
+        [
+          0.4,
+          0.9
+        ]
+      ],
+      "speed": 0.09375
+    }
+  },
+  "infinity-container": {
+    "infinity-chest": {
+      "type": "infinity-container",
+      "name": "infinity-chest",
+      "flags": [
+        "placeable-player",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.35,
+          -0.35
+        ],
+        [
+          0.35,
+          0.35
+        ]
+      ],
+      "inventory_size": 48
+    }
+  },
+  "electric-energy-interface": {
+    "electric-energy-interface": {
+      "type": "electric-energy-interface",
+      "name": "electric-energy-interface",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.9,
+          -0.9
+        ],
+        [
+          0.9,
+          0.9
+        ]
+      ]
+    }
+  },
+  "item": {
+    "coal": {
+      "type": "item",
+      "name": "coal",
+      "fuel_value": "4MJ",
+      "stack_size": 50
+    },
+    "wood": {
+      "type": "item",
+      "name": "wood",
+      "fuel_value": "2MJ",
+      "stack_size": 100
+    },
+    "iron-ore": {
+      "type": "item",
+      "name": "iron-ore",
+      "stack_size": 50
+    },
+    "copper-ore": {
+      "type": "item",
+      "name": "copper-ore",
+      "stack_size": 50
+    },
+    "stone": {
+      "type": "item",
+      "name": "stone",
+      "stack_size": 50
+    },
+    "iron-plate": {
+      "type": "item",
+      "name": "iron-plate",
+      "stack_size": 100
+    },
+    "copper-plate": {
+      "type": "item",
+      "name": "copper-plate",
+      "stack_size": 100
+    },
+    "steel-plate": {
+      "type": "item",
+      "name": "steel-plate",
+      "stack_size": 100
+    },
+    "stone-brick": {
+      "type": "item",
+      "name": "stone-brick",
+      "stack_size": 100
+    },
+    "copper-cable": {
+      "type": "item",
+      "name": "copper-cable",
+      "stack_size": 200
+    },
+    "electronic-circuit": {
+      "type": "item",
+      "name": "electronic-circuit",
+      "stack_size": 200
+    },
+    "iron-gear-wheel": {
+      "type": "item",
+      "name": "iron-gear-wheel",
+      "stack_size": 100
+    },
+    "sulfur": {
+      "type": "item",
+      "name": "sulfur",
+      "stack_size": 50
+    },
+    "plastic-bar": {
+      "type": "item",
+      "name": "plastic-bar",
+      "stack_size": 100
+    },
+    "battery": {
+      "type": "item",
+      "name": "battery",
+      "stack_size": 200
+    },
+    "electric-engine-unit": {
+      "type": "item",
+      "name": "electric-engine-unit",
+      "stack_size": 50
+    },
+    "flying-robot-frame": {
+      "type": "item",
+      "name": "flying-robot-frame",
+      "stack_size": 50
+    },
+    "construction-robot": {
+      "type": "item",
+      "name": "construction-robot",
+      "stack_size": 50
+    },
+    "electric-furnace": {
+      "type": "item",
+      "name": "electric-furnace",
+      "stack_size": 50
+    },
+    "low-density-structure": {
+      "type": "item",
+      "name": "low-density-structure",
+      "stack_size": 50
+    },
+    "processing-unit": {
+      "type": "item",
+      "name": "processing-unit",
+      "stack_size": 100
+    }
+  },
+  "recipe": {
+    "iron-plate": {
+      "type": "recipe",
+      "name": "iron-plate",
+      "categories": [
+        "smelting"
+      ],
+      "energy_required": 3.2,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-ore",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 1
+        }
+      ]
+    },
+    "copper-plate": {
+      "type": "recipe",
+      "name": "copper-plate",
+      "categories": [
+        "smelting"
+      ],
+      "energy_required": 3.2,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "copper-ore",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "copper-plate",
+          "amount": 1
+        }
+      ]
+    },
+    "stone-brick": {
+      "type": "recipe",
+      "name": "stone-brick",
+      "categories": [
+        "smelting"
+      ],
+      "energy_required": 3.2,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "stone",
+          "amount": 2
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "stone-brick",
+          "amount": 1
+        }
+      ]
+    },
+    "steel-plate": {
+      "type": "recipe",
+      "name": "steel-plate",
+      "categories": [
+        "smelting"
+      ],
+      "energy_required": 16,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 5
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "steel-plate",
+          "amount": 1
+        }
+      ]
+    },
+    "copper-cable": {
+      "type": "recipe",
+      "name": "copper-cable",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "copper-plate",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "copper-cable",
+          "amount": 2
+        }
+      ],
+      "categories": [
+        "crafting",
+        "electromagnetics"
+      ]
+    },
+    "electronic-circuit": {
+      "type": "recipe",
+      "name": "electronic-circuit",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "copper-cable",
+          "amount": 3
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "electronic-circuit",
+          "amount": 1
+        }
+      ],
+      "categories": [
+        "crafting",
+        "electromagnetics"
+      ]
+    },
+    "iron-gear-wheel": {
+      "type": "recipe",
+      "name": "iron-gear-wheel",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 2
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "iron-gear-wheel",
+          "amount": 1
+        }
+      ]
+    },
+    "automation-science-pack": {
+      "name": "automation-science-pack",
+      "energy_required": 5,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "copper-plate",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "iron-gear-wheel",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "automation-science-pack",
+          "amount": 1
+        }
+      ]
+    },
+    "logistic-science-pack": {
+      "name": "logistic-science-pack",
+      "energy_required": 6,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "inserter",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "transport-belt",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "logistic-science-pack",
+          "amount": 1
+        }
+      ]
+    },
+    "inserter": {
+      "name": "inserter",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "electronic-circuit",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "iron-gear-wheel",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "inserter",
+          "amount": 1
+        }
+      ]
+    },
+    "transport-belt": {
+      "name": "transport-belt",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "iron-gear-wheel",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "transport-belt",
+          "amount": 2
+        }
+      ],
+      "categories": [
+        "crafting",
+        "metallurgy"
+      ]
+    },
+    "plastic-bar": {
+      "name": "plastic-bar",
+      "categories": [
+        "chemistry",
+        "cryogenics"
+      ],
+      "energy_required": 1,
+      "ingredients": [
+        {
+          "type": "fluid",
+          "name": "petroleum-gas",
+          "amount": 20
+        },
+        {
+          "type": "item",
+          "name": "coal",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "plastic-bar",
+          "amount": 2
+        }
+      ]
+    },
+    "sulfuric-acid": {
+      "name": "sulfuric-acid",
+      "categories": [
+        "chemistry",
+        "cryogenics"
+      ],
+      "energy_required": 1,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "sulfur",
+          "amount": 5
+        },
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 1
+        },
+        {
+          "type": "fluid",
+          "name": "water",
+          "amount": 100
+        }
+      ],
+      "results": [
+        {
+          "type": "fluid",
+          "name": "sulfuric-acid",
+          "amount": 50
+        }
+      ]
+    },
+    "fast-inserter": {
+      "name": "fast-inserter",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "electronic-circuit",
+          "amount": 2
+        },
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 2
+        },
+        {
+          "type": "item",
+          "name": "inserter",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "fast-inserter",
+          "amount": 1
+        }
+      ]
+    },
+    "long-handed-inserter": {
+      "name": "long-handed-inserter",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-gear-wheel",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "inserter",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "long-handed-inserter",
+          "amount": 1
+        }
+      ]
+    },
+    "bulk-inserter": {
+      "name": "bulk-inserter",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-gear-wheel",
+          "amount": 15
+        },
+        {
+          "type": "item",
+          "name": "electronic-circuit",
+          "amount": 15
+        },
+        {
+          "type": "item",
+          "name": "advanced-circuit",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "fast-inserter",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "bulk-inserter",
+          "amount": 1
+        }
+      ]
+    },
+    "small-electric-pole": {
+      "name": "small-electric-pole",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "wood",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "copper-cable",
+          "amount": 2
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "small-electric-pole",
+          "amount": 2
+        }
+      ],
+      "categories": [
+        "crafting",
+        "electromagnetics"
+      ]
+    },
+    "medium-electric-pole": {
+      "name": "medium-electric-pole",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-stick",
+          "amount": 4
+        },
+        {
+          "type": "item",
+          "name": "steel-plate",
+          "amount": 2
+        },
+        {
+          "type": "item",
+          "name": "copper-cable",
+          "amount": 2
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "medium-electric-pole",
+          "amount": 1
+        }
+      ],
+      "categories": [
+        "crafting",
+        "electromagnetics"
+      ]
+    },
+    "big-electric-pole": {
+      "name": "big-electric-pole",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-stick",
+          "amount": 8
+        },
+        {
+          "type": "item",
+          "name": "steel-plate",
+          "amount": 5
+        },
+        {
+          "type": "item",
+          "name": "copper-cable",
+          "amount": 4
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "big-electric-pole",
+          "amount": 1
+        }
+      ],
+      "categories": [
+        "crafting",
+        "electromagnetics"
+      ]
+    },
+    "substation": {
+      "name": "substation",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "steel-plate",
+          "amount": 10
+        },
+        {
+          "type": "item",
+          "name": "advanced-circuit",
+          "amount": 5
+        },
+        {
+          "type": "item",
+          "name": "copper-cable",
+          "amount": 6
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "substation",
+          "amount": 1
+        }
+      ],
+      "categories": [
+        "crafting",
+        "electromagnetics"
+      ]
+    },
+    "fast-transport-belt": {
+      "name": "fast-transport-belt",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-gear-wheel",
+          "amount": 5
+        },
+        {
+          "type": "item",
+          "name": "transport-belt",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "fast-transport-belt",
+          "amount": 1
+        }
+      ],
+      "categories": [
+        "crafting",
+        "metallurgy"
+      ]
+    },
+    "express-transport-belt": {
+      "name": "express-transport-belt",
+      "categories": [
+        "crafting-with-fluid",
+        "metallurgy"
+      ],
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-gear-wheel",
+          "amount": 10
+        },
+        {
+          "type": "item",
+          "name": "fast-transport-belt",
+          "amount": 1
+        },
+        {
+          "type": "fluid",
+          "name": "lubricant",
+          "amount": 20
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "express-transport-belt",
+          "amount": 1
+        }
+      ]
+    },
+    "underground-belt": {
+      "name": "underground-belt",
+      "energy_required": 1,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 10
+        },
+        {
+          "type": "item",
+          "name": "transport-belt",
+          "amount": 5
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "underground-belt",
+          "amount": 2
+        }
+      ],
+      "categories": [
+        "crafting",
+        "metallurgy"
+      ]
+    },
+    "fast-underground-belt": {
+      "name": "fast-underground-belt",
+      "energy_required": 2,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-gear-wheel",
+          "amount": 40
+        },
+        {
+          "type": "item",
+          "name": "underground-belt",
+          "amount": 2
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "fast-underground-belt",
+          "amount": 2
+        }
+      ],
+      "categories": [
+        "crafting",
+        "metallurgy"
+      ]
+    },
+    "express-underground-belt": {
+      "name": "express-underground-belt",
+      "energy_required": 2,
+      "categories": [
+        "crafting-with-fluid",
+        "metallurgy"
+      ],
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-gear-wheel",
+          "amount": 80
+        },
+        {
+          "type": "item",
+          "name": "fast-underground-belt",
+          "amount": 2
+        },
+        {
+          "type": "fluid",
+          "name": "lubricant",
+          "amount": 40
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "express-underground-belt",
+          "amount": 2
+        }
+      ]
+    },
+    "pipe": {
+      "name": "pipe",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "pipe",
+          "amount": 1
+        }
+      ]
+    },
+    "pipe-to-ground": {
+      "name": "pipe-to-ground",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "pipe",
+          "amount": 10
+        },
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 5
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "pipe-to-ground",
+          "amount": 2
+        }
+      ]
+    },
+    "iron-stick": {
+      "name": "iron-stick",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "iron-stick",
+          "amount": 2
+        }
+      ]
+    },
+    "advanced-circuit": {
+      "name": "advanced-circuit",
+      "energy_required": 6,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "electronic-circuit",
+          "amount": 2
+        },
+        {
+          "type": "item",
+          "name": "plastic-bar",
+          "amount": 2
+        },
+        {
+          "type": "item",
+          "name": "copper-cable",
+          "amount": 4
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "advanced-circuit",
+          "amount": 1
+        }
+      ],
+      "categories": [
+        "crafting",
+        "electromagnetics"
+      ]
+    },
+    "engine-unit": {
+      "name": "engine-unit",
+      "energy_required": 10,
+      "categories": [
+        "advanced-crafting"
+      ],
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "steel-plate",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "iron-gear-wheel",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "pipe",
+          "amount": 2
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "engine-unit",
+          "amount": 1
+        }
+      ]
+    },
+    "basic-oil-processing": {
+      "name": "basic-oil-processing",
+      "categories": [
+        "oil-processing"
+      ],
+      "energy_required": 5,
+      "ingredients": [
+        {
+          "type": "fluid",
+          "name": "crude-oil",
+          "amount": 100,
+          "fluidbox_index": 2
+        }
+      ],
+      "results": [
+        {
+          "type": "fluid",
+          "name": "petroleum-gas",
+          "amount": 45,
+          "fluidbox_index": 3
+        }
+      ]
+    },
+    "advanced-oil-processing": {
+      "name": "advanced-oil-processing",
+      "categories": [
+        "oil-processing"
+      ],
+      "energy_required": 5,
+      "ingredients": [
+        {
+          "type": "fluid",
+          "name": "water",
+          "amount": 50
+        },
+        {
+          "type": "fluid",
+          "name": "crude-oil",
+          "amount": 100
+        }
+      ],
+      "results": [
+        {
+          "type": "fluid",
+          "name": "heavy-oil",
+          "amount": 25
+        },
+        {
+          "type": "fluid",
+          "name": "light-oil",
+          "amount": 45
+        },
+        {
+          "type": "fluid",
+          "name": "petroleum-gas",
+          "amount": 55
+        }
+      ]
+    },
+    "heavy-oil-cracking": {
+      "name": "heavy-oil-cracking",
+      "categories": [
+        "chemistry",
+        "organic"
+      ],
+      "energy_required": 2,
+      "ingredients": [
+        {
+          "type": "fluid",
+          "name": "water",
+          "amount": 30
+        },
+        {
+          "type": "fluid",
+          "name": "heavy-oil",
+          "amount": 40
+        }
+      ],
+      "results": [
+        {
+          "type": "fluid",
+          "name": "light-oil",
+          "amount": 30
+        }
+      ]
+    },
+    "light-oil-cracking": {
+      "name": "light-oil-cracking",
+      "categories": [
+        "chemistry",
+        "organic"
+      ],
+      "energy_required": 2,
+      "ingredients": [
+        {
+          "type": "fluid",
+          "name": "water",
+          "amount": 30
+        },
+        {
+          "type": "fluid",
+          "name": "light-oil",
+          "amount": 30
+        }
+      ],
+      "results": [
+        {
+          "type": "fluid",
+          "name": "petroleum-gas",
+          "amount": 20
+        }
+      ]
+    },
+    "sulfur": {
+      "name": "sulfur",
+      "categories": [
+        "chemistry",
+        "cryogenics"
+      ],
+      "energy_required": 1,
+      "ingredients": [
+        {
+          "type": "fluid",
+          "name": "water",
+          "amount": 30
+        },
+        {
+          "type": "fluid",
+          "name": "petroleum-gas",
+          "amount": 30
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "sulfur",
+          "amount": 2
+        }
+      ]
+    },
+    "lubricant": {
+      "name": "lubricant",
+      "categories": [
+        "chemistry"
+      ],
+      "energy_required": 1,
+      "ingredients": [
+        {
+          "type": "fluid",
+          "name": "heavy-oil",
+          "amount": 10
+        }
+      ],
+      "results": [
+        {
+          "type": "fluid",
+          "name": "lubricant",
+          "amount": 10
+        }
+      ]
+    },
+    "chemical-science-pack": {
+      "name": "chemical-science-pack",
+      "energy_required": 24,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "engine-unit",
+          "amount": 2
+        },
+        {
+          "type": "item",
+          "name": "advanced-circuit",
+          "amount": 3
+        },
+        {
+          "type": "item",
+          "name": "sulfur",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "chemical-science-pack",
+          "amount": 2
+        }
+      ]
+    },
+    "boiler": {
+      "name": "boiler",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "stone-furnace",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "pipe",
+          "amount": 4
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "boiler",
+          "amount": 1
+        }
+      ]
+    },
+    "steam-engine": {
+      "name": "steam-engine",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-gear-wheel",
+          "amount": 8
+        },
+        {
+          "type": "item",
+          "name": "pipe",
+          "amount": 5
+        },
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 10
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "steam-engine",
+          "amount": 1
+        }
+      ]
+    },
+    "offshore-pump": {
+      "name": "offshore-pump",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "pipe",
+          "amount": 3
+        },
+        {
+          "type": "item",
+          "name": "iron-gear-wheel",
+          "amount": 2
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "offshore-pump",
+          "amount": 1
+        }
+      ]
+    },
+    "stone-furnace": {
+      "name": "stone-furnace",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "stone",
+          "amount": 5
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "stone-furnace",
+          "amount": 1
+        }
+      ]
+    },
+    "lab": {
+      "name": "lab",
+      "energy_required": 2,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "electronic-circuit",
+          "amount": 10
+        },
+        {
+          "type": "item",
+          "name": "iron-gear-wheel",
+          "amount": 10
+        },
+        {
+          "type": "item",
+          "name": "transport-belt",
+          "amount": 4
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "lab",
+          "amount": 1
+        }
+      ]
+    },
+    "battery": {
+      "name": "battery",
+      "categories": [
+        "chemistry",
+        "cryogenics"
+      ],
+      "energy_required": 4,
+      "ingredients": [
+        {
+          "type": "fluid",
+          "name": "sulfuric-acid",
+          "amount": 20
+        },
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "copper-plate",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "battery",
+          "amount": 1
+        }
+      ]
+    },
+    "electric-engine-unit": {
+      "name": "electric-engine-unit",
+      "categories": [
+        "crafting-with-fluid"
+      ],
+      "energy_required": 10,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "engine-unit",
+          "amount": 1
+        },
+        {
+          "type": "fluid",
+          "name": "lubricant",
+          "amount": 15
+        },
+        {
+          "type": "item",
+          "name": "electronic-circuit",
+          "amount": 2
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "electric-engine-unit",
+          "amount": 1
+        }
+      ]
+    },
+    "flying-robot-frame": {
+      "name": "flying-robot-frame",
+      "energy_required": 20,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "electric-engine-unit",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "battery",
+          "amount": 2
+        },
+        {
+          "type": "item",
+          "name": "steel-plate",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "electronic-circuit",
+          "amount": 3
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "flying-robot-frame",
+          "amount": 1
+        }
+      ]
+    },
+    "construction-robot": {
+      "name": "construction-robot",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "flying-robot-frame",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "electronic-circuit",
+          "amount": 2
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "construction-robot",
+          "amount": 1
+        }
+      ]
+    },
+    "storage-tank": {
+      "name": "storage-tank",
+      "energy_required": 3,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 20
+        },
+        {
+          "type": "item",
+          "name": "steel-plate",
+          "amount": 5
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "storage-tank",
+          "amount": 1
+        }
+      ]
+    },
+    "production-science-pack": {
+      "name": "production-science-pack",
+      "energy_required": 21,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "electric-furnace",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "productivity-module",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "rail",
+          "amount": 30
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "production-science-pack",
+          "amount": 3
+        }
+      ]
+    },
+    "electric-furnace": {
+      "name": "electric-furnace",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "steel-plate",
+          "amount": 10
+        },
+        {
+          "type": "item",
+          "name": "advanced-circuit",
+          "amount": 5
+        },
+        {
+          "type": "item",
+          "name": "stone-brick",
+          "amount": 10
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "electric-furnace",
+          "amount": 1
+        }
+      ],
+      "energy_required": 5
+    },
+    "productivity-module": {
+      "name": "productivity-module",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "advanced-circuit",
+          "amount": 5
+        },
+        {
+          "type": "item",
+          "name": "electronic-circuit",
+          "amount": 5
+        }
+      ],
+      "energy_required": 15,
+      "results": [
+        {
+          "type": "item",
+          "name": "productivity-module",
+          "amount": 1
+        }
+      ],
+      "categories": [
+        "crafting",
+        "electromagnetics"
+      ]
+    },
+    "rail": {
+      "name": "rail",
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "stone",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "iron-stick",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "steel-plate",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "rail",
+          "amount": 2
+        }
+      ]
+    },
+    "utility-science-pack": {
+      "name": "utility-science-pack",
+      "energy_required": 21,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "low-density-structure",
+          "amount": 3
+        },
+        {
+          "type": "item",
+          "name": "processing-unit",
+          "amount": 2
+        },
+        {
+          "type": "item",
+          "name": "flying-robot-frame",
+          "amount": 1
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "utility-science-pack",
+          "amount": 3
+        }
+      ]
+    },
+    "low-density-structure": {
+      "name": "low-density-structure",
+      "categories": [
+        "crafting"
+      ],
+      "energy_required": 15,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "steel-plate",
+          "amount": 2
+        },
+        {
+          "type": "item",
+          "name": "copper-plate",
+          "amount": 20
+        },
+        {
+          "type": "item",
+          "name": "plastic-bar",
+          "amount": 5
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "low-density-structure",
+          "amount": 1
+        }
+      ]
+    },
+    "processing-unit": {
+      "name": "processing-unit",
+      "categories": [
+        "crafting-with-fluid",
+        "electromagnetics"
+      ],
+      "energy_required": 10,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "electronic-circuit",
+          "amount": 20
+        },
+        {
+          "type": "item",
+          "name": "advanced-circuit",
+          "amount": 2
+        },
+        {
+          "type": "fluid",
+          "name": "sulfuric-acid",
+          "amount": 5
+        }
+      ],
+      "results": [
+        {
+          "type": "item",
+          "name": "processing-unit",
+          "amount": 1
+        }
+      ]
+    }
+  },
+  "resource": {
+    "iron-ore": {
+      "name": "iron-ore",
+      "minable": {
+        "mining_particle": "iron-ore-particle",
+        "mining_time": 1,
+        "result": "iron-ore"
+      }
+    },
+    "copper-ore": {
+      "name": "copper-ore",
+      "minable": {
+        "mining_particle": "copper-ore-particle",
+        "mining_time": 1,
+        "result": "copper-ore"
+      }
+    },
+    "coal": {
+      "name": "coal",
+      "minable": {
+        "mining_particle": "coal-particle",
+        "mining_time": 1,
+        "result": "coal"
+      }
+    },
+    "stone": {
+      "name": "stone",
+      "minable": {
+        "mining_particle": "stone-particle",
+        "mining_time": 1,
+        "result": "stone"
+      }
+    },
+    "uranium-ore": {
+      "name": "uranium-ore",
+      "minable": {
+        "mining_particle": "stone-particle",
+        "mining_time": 2,
+        "result": "uranium-ore",
+        "fluid_amount": 10,
+        "required_fluid": "sulfuric-acid"
+      }
+    },
+    "crude-oil": {
+      "name": "crude-oil",
+      "category": "basic-fluid",
+      "infinite": true,
+      "minimum": 60000,
+      "normal": 300000,
+      "infinite_depletion_amount": 10,
+      "resource_patch_search_radius": 12,
+      "minable": {
+        "mining_time": 1,
+        "results": [
+          {
+            "type": "fluid",
+            "name": "crude-oil",
+            "amount": 10
+          }
+        ]
+      }
+    }
+  },
+  "infinity-pipe": {
+    "infinity-pipe": {
+      "type": "infinity-pipe",
+      "name": "infinity-pipe",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -0.29,
+          -0.29
+        ],
+        [
+          0.29,
+          0.29
+        ]
+      ],
+      "fluid_box": {
+        "volume": 100,
+        "pipe_covers": {
+          "north": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "east": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "south": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "west": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          }
+        },
+        "pipe_connections": [
+          {
+            "direction": 0,
+            "position": [
+              0,
+              0
+            ],
+            "hide_connection_info": true,
+            "connection_category": [
+              "default",
+              "fusion-reactor",
+              "fusion-generator"
+            ]
+          },
+          {
+            "direction": 4,
+            "position": [
+              0,
+              0
+            ],
+            "hide_connection_info": true,
+            "connection_category": [
+              "default",
+              "fusion-reactor",
+              "fusion-generator"
+            ]
+          },
+          {
+            "direction": 8,
+            "position": [
+              0,
+              0
+            ],
+            "hide_connection_info": true,
+            "connection_category": [
+              "default",
+              "fusion-reactor",
+              "fusion-generator"
+            ]
+          },
+          {
+            "direction": 12,
+            "position": [
+              0,
+              0
+            ],
+            "hide_connection_info": true,
+            "connection_category": [
+              "default",
+              "fusion-reactor",
+              "fusion-generator"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "fluid": {
+    "petroleum-gas": {
+      "name": "petroleum-gas",
+      "default_temperature": 25
+    },
+    "water": {
+      "name": "water",
+      "default_temperature": 15,
+      "heat_capacity": "2kJ"
+    },
+    "sulfuric-acid": {
+      "name": "sulfuric-acid",
+      "default_temperature": 25
+    },
+    "crude-oil": {
+      "name": "crude-oil",
+      "default_temperature": 25
+    },
+    "heavy-oil": {
+      "name": "heavy-oil",
+      "default_temperature": 25
+    },
+    "light-oil": {
+      "name": "light-oil",
+      "default_temperature": 25
+    },
+    "lubricant": {
+      "name": "lubricant",
+      "default_temperature": 25
+    },
+    "steam": {
+      "name": "steam",
+      "default_temperature": 15,
+      "heat_capacity": "0.2kJ"
+    }
+  },
+  "boiler": {
+    "boiler": {
+      "type": "boiler",
+      "name": "boiler",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -1.29,
+          -0.79
+        ],
+        [
+          1.29,
+          0.79
+        ]
+      ],
+      "target_temperature": 165,
+      "fluid_box": {
+        "volume": 200,
+        "pipe_covers": {
+          "north": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "east": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "south": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "west": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          }
+        },
+        "pipe_connections": [
+          {
+            "flow_direction": "input-output",
+            "direction": 12,
+            "position": [
+              -1,
+              0.5
+            ]
+          },
+          {
+            "flow_direction": "input-output",
+            "direction": 4,
+            "position": [
+              1,
+              0.5
+            ]
+          }
+        ],
+        "production_type": "input",
+        "filter": "water"
+      },
+      "output_fluid_box": {
+        "volume": 200,
+        "pipe_covers": {
+          "north": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "east": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "south": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "west": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          }
+        },
+        "pipe_connections": [
+          {
+            "flow_direction": "output",
+            "direction": 0,
+            "position": [
+              0,
+              -0.5
+            ]
+          }
+        ],
+        "production_type": "output",
+        "filter": "steam"
+      },
+      "energy_consumption": "1.8MW",
+      "energy_source": {
+        "type": "burner",
+        "fuel_categories": [
+          "chemical"
+        ],
+        "effectivity": 1,
+        "fuel_inventory_size": 1,
+        "emissions_per_minute": {
+          "pollution": 30
+        },
+        "light_flicker": {
+          "color": [
+            0,
+            0,
+            0
+          ],
+          "minimum_intensity": 0.6,
+          "maximum_intensity": 0.95
+        },
+        "smoke": [
+          {
+            "name": "smoke",
+            "north_position": [
+              -1.1875,
+              -1.484375
+            ],
+            "south_position": [
+              1.203125,
+              -1
+            ],
+            "east_position": [
+              0.625,
+              -2.1875
+            ],
+            "west_position": [
+              -0.59375,
+              -0.265625
+            ],
+            "frequency": 15,
+            "starting_vertical_speed": 0,
+            "starting_frame_deviation": 60
+          }
+        ]
+      }
+    }
+  },
+  "generator": {
+    "steam-engine": {
+      "type": "generator",
+      "name": "steam-engine",
+      "flags": [
+        "placeable-neutral",
+        "player-creation"
+      ],
+      "effectivity": 1,
+      "fluid_usage_per_tick": 0.5,
+      "maximum_temperature": 165,
+      "collision_box": [
+        [
+          -1.25,
+          -2.35
+        ],
+        [
+          1.25,
+          2.35
+        ]
+      ],
+      "fluid_box": {
+        "volume": 200,
+        "pipe_covers": {
+          "north": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-north-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "east": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-east-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "south": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-south-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          },
+          "west": {
+            "layers": [
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5
+              },
+              {
+                "filename": "__base__/graphics/entity/pipe-covers/pipe-cover-west-shadow.png",
+                "priority": "extra-high",
+                "width": 128,
+                "height": 128,
+                "scale": 0.5,
+                "draw_as_shadow": true
+              }
+            ]
+          }
+        },
+        "pipe_connections": [
+          {
+            "flow_direction": "input-output",
+            "direction": 8,
+            "position": [
+              0,
+              2
+            ]
+          },
+          {
+            "flow_direction": "input-output",
+            "direction": 0,
+            "position": [
+              0,
+              -2
+            ]
+          }
+        ],
+        "production_type": "input",
+        "filter": "steam",
+        "pipe_covers_frozen": {
+          "north": {
+            "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-north.png",
+            "priority": "extra-high",
+            "width": 128,
+            "height": 128,
+            "scale": 0.5
+          },
+          "east": {
+            "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-east.png",
+            "priority": "extra-high",
+            "width": 128,
+            "height": 128,
+            "scale": 0.5
+          },
+          "south": {
+            "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-south.png",
+            "priority": "extra-high",
+            "width": 128,
+            "height": 128,
+            "scale": 0.5
+          },
+          "west": {
+            "filename": "__space-age__/graphics/entity/frozen/pipe-covers/pipe-cover-west.png",
+            "priority": "extra-high",
+            "width": 128,
+            "height": 128,
+            "scale": 0.5
+          }
+        }
+      },
+      "energy_source": {
+        "type": "electric",
+        "usage_priority": "secondary-output"
+      }
+    }
+  },
+  "tile": {
+    "water": {
+      "name": "water",
+      "collision_mask": {
+        "layers": {
+          "water_tile": true,
+          "resource": true,
+          "item": true,
+          "player": true,
+          "doodad": true,
+          "floor": true
+        }
+      },
+      "fluid": "water"
+    },
+    "deepwater": {
+      "name": "deepwater",
+      "collision_mask": {
+        "layers": {
+          "water_tile": true,
+          "resource": true,
+          "item": true,
+          "player": true,
+          "doodad": true,
+          "floor": true
+        }
+      },
+      "fluid": "water"
+    },
+    "water-green": {
+      "name": "water-green",
+      "collision_mask": {
+        "layers": {
+          "water_tile": true,
+          "resource": true,
+          "item": true,
+          "player": true,
+          "doodad": true,
+          "floor": true
+        }
+      },
+      "fluid": "water"
+    },
+    "deepwater-green": {
+      "name": "deepwater-green",
+      "collision_mask": {
+        "layers": {
+          "water_tile": true,
+          "resource": true,
+          "item": true,
+          "player": true,
+          "doodad": true,
+          "floor": true
+        }
+      },
+      "fluid": "water"
+    },
+    "water-shallow": {
+      "name": "water-shallow",
+      "collision_mask": {
+        "layers": {
+          "water_tile": true,
+          "resource": true,
+          "floor": true
+        }
+      },
+      "fluid": "water"
+    },
+    "water-mud": {
+      "name": "water-mud",
+      "collision_mask": {
+        "layers": {
+          "water_tile": true,
+          "resource": true,
+          "floor": true
+        }
+      },
+      "fluid": "water"
+    }
+  },
+  "lab": {
+    "lab": {
+      "type": "lab",
+      "name": "lab",
+      "flags": [
+        "placeable-player",
+        "player-creation"
+      ],
+      "collision_box": [
+        [
+          -1.2,
+          -1.2
+        ],
+        [
+          1.2,
+          1.2
+        ]
+      ],
+      "energy_source": {
+        "type": "electric",
+        "usage_priority": "secondary-input"
+      },
+      "energy_usage": "60kW",
+      "researching_speed": 1,
+      "inputs": [
+        "automation-science-pack",
+        "logistic-science-pack",
+        "military-science-pack",
+        "chemical-science-pack",
+        "production-science-pack",
+        "utility-science-pack",
+        "space-science-pack",
+        "metallurgic-science-pack",
+        "agricultural-science-pack",
+        "electromagnetic-science-pack",
+        "cryogenic-science-pack",
+        "promethium-science-pack"
+      ]
+    }
+  },
+  "straight-rail": {
+    "straight-rail": {
+      "type": "straight-rail",
+      "name": "straight-rail",
+      "collision_box": [
+        [
+          -1,
+          -1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "flags": [
+        "placeable-neutral",
+        "player-creation",
+        "building-direction-8-way"
+      ]
+    }
+  },
+  "train-stop": {
+    "train-stop": {
+      "type": "train-stop",
+      "name": "train-stop",
+      "flags": [
+        "placeable-neutral",
+        "player-creation",
+        "filter-directions"
+      ],
+      "collision_box": [
+        [
+          -0.5,
+          -0.5
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "tile_width": 2,
+      "tile_height": 2
+    }
+  },
+  "locomotive": {
+    "locomotive": {
+      "type": "locomotive",
+      "name": "locomotive",
+      "flags": [
+        "placeable-neutral",
+        "player-creation",
+        "placeable-off-grid"
+      ],
+      "collision_box": [
+        [
+          -0.6,
+          -2.6
+        ],
+        [
+          0.6,
+          2.6
+        ]
+      ],
+      "selection_box": [
+        [
+          -1,
+          -3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "connection_distance": 3,
+      "joint_distance": 4
+    }
+  },
+  "cargo-wagon": {
+    "cargo-wagon": {
+      "type": "cargo-wagon",
+      "name": "cargo-wagon",
+      "flags": [
+        "placeable-neutral",
+        "player-creation",
+        "placeable-off-grid"
+      ],
+      "inventory_size": 40,
+      "collision_box": [
+        [
+          -0.6,
+          -2.4
+        ],
+        [
+          0.6,
+          2.4
+        ]
+      ],
+      "selection_box": [
+        [
+          -1,
+          -2.703125
+        ],
+        [
+          1,
+          3.296875
+        ]
+      ],
+      "connection_distance": 3,
+      "joint_distance": 4
+    }
+  },
+  "module": {
+    "productivity-module": {}
+  },
+  "rail-planner": {
+    "rail": {}
+  },
+  "curved-rail-a": {
+    "curved-rail-a": {
+      "type": "curved-rail-a",
+      "name": "curved-rail-a",
+      "collision_box": [
+        [
+          -0.75,
+          -2.516
+        ],
+        [
+          0.75,
+          2.516
+        ]
+      ],
+      "flags": [
+        "placeable-neutral",
+        "player-creation",
+        "building-direction-8-way"
+      ]
+    }
+  },
+  "curved-rail-b": {
+    "curved-rail-b": {
+      "type": "curved-rail-b",
+      "name": "curved-rail-b",
+      "collision_box": [
+        [
+          -0.75,
+          -2.441
+        ],
+        [
+          0.75,
+          2.441
+        ]
+      ],
+      "flags": [
+        "placeable-neutral",
+        "player-creation",
+        "building-direction-8-way"
+      ]
+    }
+  },
+  "half-diagonal-rail": {
+    "half-diagonal-rail": {
+      "type": "half-diagonal-rail",
+      "name": "half-diagonal-rail",
+      "collision_box": [
+        [
+          -0.75,
+          -2.236
+        ],
+        [
+          0.75,
+          2.236
+        ]
+      ],
+      "tile_height": 2,
+      "flags": [
+        "placeable-neutral",
+        "player-creation",
+        "building-direction-8-way"
+      ]
+    }
+  }
+}

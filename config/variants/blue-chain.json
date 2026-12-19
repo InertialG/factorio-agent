@@ -1,0 +1,19 @@
+{
+  "name": "blue-chain",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "chemical-science-pack",
+    "target_rate": 0.5,
+    "machine": "assembling-machine-2",
+    "belt_inputs": ["engine-unit", "advanced-circuit"],
+    "backend": "cpsat",
+    "time_limit": 60
+  },
+  "variants": [
+    {"name": "4x2-reach", "params": {"members": ["4 x2 reach"]}, "note": "4 machines per period: the largest period the facts allow (8 AM2 in all); reach 1 is statically refuted, reach 2 (long-handed) is the first level"},
+    {"name": "2x4-reach", "params": {"members": ["2 x4 reach"]}, "note": "smaller model, more periods: the fallback if 4 per period does not solve in the box"},
+    {"name": "open-fewest", "params": {"type_rank": "fewest"}, "note": "open member: every type and level, unit-level fewest"}
+  ],
+  "rank": "fewest",
+  "asked_by": {"who": "Fable 5.1 (phase10/multi)", "date": "2026-11-06", "question": "化学科技包 0.5/s 的一段链（引擎、高级电路上带，硫是液体配方本来就上带）：AM2 8 台，按 `fgen ask chain` 的事实（docs/experiments/10-multi/chain-blue-am2.json：4 x2 / 2 x4 / 1 x8 / 3 x3，够距 1 静态否定）哪种周期在盒内有解、单元多大；选中的行进 blue-site 的链参数"}
+}

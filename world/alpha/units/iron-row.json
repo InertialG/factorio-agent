@@ -1,0 +1,328 @@
+{
+ "deployed": "2026-11-08T14:40:41Z",
+ "family": "belt-fed-row/smelting",
+ "meta": {
+  "blueprint_sha": "26aa5f8ca0701098",
+  "params": {
+   "belt": "transport-belt",
+   "fuel": "coal",
+   "fuel_lane": true,
+   "furnace": "stone-furnace",
+   "inserter": "inserter",
+   "pole": "small-electric-pole",
+   "recipe": "iron-plate",
+   "sides": 1,
+   "target_rate": 1.0
+  },
+  "ports": [
+   {
+    "direction": 8,
+    "kind": "item",
+    "lane": "left",
+    "link": "iron-ore",
+    "material": "iron-ore",
+    "min_rate": 1.0,
+    "port": "iron-row#0",
+    "rate": 1.25,
+    "role": "input",
+    "tile": [
+     52,
+     16
+    ]
+   },
+   {
+    "depletion_s_lower_bound": null,
+    "direction": 8,
+    "initial": 1.25,
+    "kind": "item",
+    "lane": "right",
+    "link": "iron-plate",
+    "material": "iron-plate",
+    "port": "iron-row#2",
+    "role": "output",
+    "sink": null,
+    "tile": [
+     47,
+     23
+    ]
+   },
+   {
+    "direction": 8,
+    "kind": "item",
+    "lane": "right",
+    "link": "coal>iron-row",
+    "material": "coal",
+    "min_rate": 0.072,
+    "port": "iron-row#1",
+    "rate": 0.09,
+    "role": "input",
+    "tile": [
+     52,
+     16
+    ]
+   }
+  ],
+  "product": "automation-science-pack",
+  "rate": 0.5
+ },
+ "name": "iron-row",
+ "placements": [
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    52.5,
+    16.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    52.5,
+    17.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    52.5,
+    18.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    52.5,
+    19.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    52.5,
+    20.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    52.5,
+    21.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    52.5,
+    22.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    52.5,
+    23.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "stone-furnace",
+   "position": [
+    50.0,
+    17.0
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "inserter",
+   "position": [
+    51.5,
+    16.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "inserter",
+   "position": [
+    48.5,
+    16.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "stone-furnace",
+   "position": [
+    50.0,
+    19.0
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "inserter",
+   "position": [
+    51.5,
+    18.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "inserter",
+   "position": [
+    48.5,
+    18.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "stone-furnace",
+   "position": [
+    50.0,
+    21.0
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "inserter",
+   "position": [
+    51.5,
+    20.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "inserter",
+   "position": [
+    48.5,
+    20.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "stone-furnace",
+   "position": [
+    50.0,
+    23.0
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "inserter",
+   "position": [
+    51.5,
+    22.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "inserter",
+   "position": [
+    48.5,
+    22.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    47.5,
+    16.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    47.5,
+    17.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    47.5,
+    18.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    47.5,
+    19.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    47.5,
+    20.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    47.5,
+    21.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    47.5,
+    22.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "transport-belt",
+   "position": [
+    47.5,
+    23.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "small-electric-pole",
+   "position": [
+    51.5,
+    17.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "small-electric-pole",
+   "position": [
+    51.5,
+    21.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "small-electric-pole",
+   "position": [
+    48.5,
+    17.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "small-electric-pole",
+   "position": [
+    48.5,
+    21.5
+   ]
+  }
+ ],
+ "tick": null
+}

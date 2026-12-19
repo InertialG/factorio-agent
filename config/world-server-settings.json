@@ -1,0 +1,25 @@
+{
+  "name": "fgen world",
+  "description": "fgen phase-11 world: a persistent map the agent builds on; players may look around",
+  "tags": [],
+  "max_players": 4,
+  "visibility": {
+    "public": false,
+    "lan": true
+  },
+  "username": "",
+  "password": "",
+  "token": "",
+  "game_password": "",
+  "require_user_verification": false,
+  "allow_commands": "true",
+  "autosave_interval": 10,
+  "autosave_slots": 3,
+  "afk_autokick_interval": 0,
+  "auto_pause": false,
+  "auto_pause_when_players_connect": false,
+  "only_admins_can_pause_the_game": true,
+  "autosave_only_on_server": true,
+  "non_blocking_saving": true,
+  "_comment": "plan-phase11 §2: LAN-visible, never paused (the agent's RCON work goes on with nobody connected), autosave every 10 minutes (the save may lag the live world by that much). RCON stays bound to 127.0.0.1 by the server code."
+}

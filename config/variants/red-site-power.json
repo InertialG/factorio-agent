@@ -1,0 +1,15 @@
+{
+  "name": "red-site-power",
+  "family": "site",
+  "base": {
+    "terrain": "config/terrain/ore-map-r300.json.gz",
+    "product": "automation-science-pack",
+    "resources": ["iron-ore", "copper-ore", "coal"],
+    "power": "steam"
+  },
+  "grid": {
+    "rate": [0.5, 1.0]
+  },
+  "rank": "compact",
+  "asked_by": {"who": "phase10/power (10C)", "date": "2026-11-05", "question": "红瓶站 0.5/s 与 1/s，电与煤成真单元（蒸汽电厂锚在离煤矿最近的岸线、煤矿供两条冶炼列与电厂，电厂走分离器的优先侧）：只剩成品汇一个夹具时能不能放通、路由、实测达标；功率与煤耗的预测与实测（`--measure 2`）"}
+}

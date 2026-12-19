@@ -1,0 +1,17 @@
+{
+  "name": "blind-red",
+  "patches": {
+    "iron-ore": "iron-ore@(-66,35)",
+    "copper-ore": "copper-ore@(-2,61)",
+    "coal": "coal@(-35,28)"
+  },
+  "place_costs": {
+    "resource": 4.0
+  },
+  "answered_by": {
+    "who": "Fable 5.1 (phase10/blind 10F, fresh session)",
+    "date": "2026-11-06",
+    "given": "docs/experiments/10-blind/red-site-q.json + config/decisions/README.md"
+  },
+  "rationale": "红瓶 1/s 只要铁矿 2/s、铜矿 1/s、煤约 0.56/s（问题文件 demand）：最近的一组三块矿彼此 3–36 格，first_dry_s_lower_bound（10766 / 8781 / 7303 s）都在 7200 s 窗口之外，远处的富矿只带来 200 格以上的带。铜矿 45 格内有 315 格水，电厂有岸线。铁矿边上 197 格混矿（煤矿只隔 3 格），所以 resource 提到 4，让自由单元少压矿。"
+}

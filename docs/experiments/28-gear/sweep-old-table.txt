@@ -1,0 +1,282 @@
+{"P": 3, "H": 6, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 0, "bound": 0, "tiles_per_furnace": "-"}
+{"P": 4, "H": 6, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 0, "bound": 0, "tiles_per_furnace": "-"}
+{"P": 5, "H": 6, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "30.000"}
+   <<<<<
+   .444o
+   v###6
+   v###6
+   <###v
+   lL<<<
+   lanes: (1, 2)MN: (0, 0)BW:II (1, 0)BW:II (2, 0)BW:II (3, 0)BW:II (4, 0)BW:II (0, 2)BS:GG (0, 3)BS:GG (0, 4)BW:GG (4, 4)BS:GG (0, 5)OW:GG (1, 5)IW:GG (2, 5)BW:GG (3, 5)BW:GG (4, 5)BW:GG
+{"P": 6, "H": 6, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "36.000"}
+   vl.L<.
+   v2###6
+   D.###.
+   do###o
+   >R888r
+   L<<<<l
+   lanes: (2, 1)MN: (0, 0)BS:GG (1, 0)OW:GG (3, 0)IW:GG (4, 0)BW:GG (0, 1)BS:GG (0, 2)IS:GG (0, 3)OS:GG (0, 4)BE:GG (1, 4)IE:GG (5, 4)OE:GG (0, 5)IW:II (1, 5)BW:II (2, 5)BW:II (3, 5)BW:II (4, 5)BW:II (5, 5)OW:II
+{"P": 7, "H": 6, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "42.000"}
+   <<loL<v
+   .L<<lnD
+   ...8r>R
+   o###6^d
+   6###oNv
+   6###2^<
+   lanes: (1, 3)MN: (0, 0)BW:II (1, 0)BW:II (2, 0)OW:II (4, 0)IW:II (5, 0)BW:II (6, 0)BS:II (1, 1)IW:GG (2, 1)BW:GG (3, 1)BW:GG (4, 1)OW:GG (5, 1)ON:II (6, 1)IS:II (4, 2)OE:GG (5, 2)BE:GG (6, 2)IE:GG (5, 3)BN:GG (6, 3)OS:II (5, 4)IN:II (6, 4)BS:II (5, 5)BN:II (6, 5)BW:II
+{"P": 8, "H": 6, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "48.000"}
+   .rRrRrv.
+   or>>Rv<.
+   .L<<lv4.
+   #6^ov<##
+   #6^<v6##
+   #..^<6##
+   lanes: (6, 3)MN: (1, 0)OE:II (2, 0)IE:II (3, 0)OE:II (4, 0)IE:II (5, 0)OE:II (6, 0)BS:II (1, 1)OE:GI (2, 1)BE:GI (3, 1)BE:GI (4, 1)IE:GI (5, 1)BS:II (6, 1)BW:II (1, 2)IW:IG (2, 2)BW:IG (3, 2)BW:IG (4, 2)OW:IG (5, 2)BS:II (2, 3)BN:IG (4, 3)BS:II (5, 3)BW:II (2, 4)BN:IG (3, 4)BW:IG (4, 4)BS:II (3, 5)BN:II (4, 5)BW:II
+{"P": 9, "H": 6, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "27.000"}
+   <Llo.L<lv
+   ^<<<<lnL<
+   44444.N.4
+   #####6^2#
+   #####o^o#
+   #####6^2#
+   lanes: (2, 3)MN: (8, 3)MN: (0, 0)BW:II (1, 0)IW:GG (2, 0)OW:GG (5, 0)IW:GG (6, 0)BW:GG (7, 0)OW:GG (8, 0)BS:II (0, 1)BN:II (1, 1)BW:II (2, 1)BW:II (3, 1)BW:II (4, 1)BW:II (5, 1)OW:II (6, 1)ON:GG (7, 1)IW:II (8, 1)BW:II (6, 2)IN:GG (6, 3)BN:GG (6, 4)BN:GG (6, 5)BN:GG
+{"P": 10, "H": 6, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "30.000"}
+   <oo.v<<<<<
+   ^<<<<oo444
+   .444.o.###
+   .###6v2###
+   .###6v2###
+   .###L<loLl
+   lanes: (7, 2)MN: (1, 3)MN: (0, 0)BW:II (4, 0)BS:II (5, 0)BW:II (6, 0)BW:II (7, 0)BW:II (8, 0)BW:II (9, 0)BW:II (0, 1)BN:II (1, 1)BW:II (2, 1)BW:II (3, 1)BW:II (4, 1)BW:II (5, 3)BS:GG (5, 4)BS:GG (4, 5)IW:GG (5, 5)BW:GG (6, 5)OW:GG (8, 5)IW:GG (9, 5)OW:GG
+{"P": 3, "H": 7, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 0, "bound": 0, "tiles_per_furnace": "-"}
+{"P": 4, "H": 7, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "28.000"}
+   <lL<
+   8oo8
+   ##o#
+   ##o#
+   ##o#
+   88o8
+   <<<<
+   lanes: (3, 2)MN: (0, 0)BW:GG (1, 0)OW:GG (2, 0)IW:GG (3, 0)BW:GG (0, 6)BW:II (1, 6)BW:II (2, 6)BW:II (3, 6)BW:II
+{"P": 5, "H": 7, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "35.000"}
+   .....
+   <<<<<
+   o444.
+   2###v
+   2###v
+   .###v
+   >>>>>
+   lanes: (1, 3)MN: (0, 1)BW:II (1, 1)BW:II (2, 1)BW:II (3, 1)BW:II (4, 1)BW:II (4, 3)BS:GG (4, 4)BS:GG (4, 5)BS:GG (0, 6)BE:GG (1, 6)BE:GG (2, 6)BE:GG (3, 6)BE:GG (4, 6)BE:GG
+{"P": 6, "H": 7, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "42.000"}
+   <looL<
+   loL<<<
+   L<l444
+   6^2###
+   .oo###
+   oLl###
+   oooooo
+   lanes: (3, 3)MN: (0, 0)BW:GG (1, 0)OW:GG (4, 0)IW:GG (5, 0)BW:GG (0, 1)OW:II (2, 1)IW:II (3, 1)BW:II (4, 1)BW:II (5, 1)BW:II (0, 2)IW:GG (1, 2)BW:GG (2, 2)OW:GG (1, 3)BN:GG (1, 5)IW:GG (2, 5)OW:GG
+{"P": 7, "H": 7, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "49.000"}
+   .......
+   <<<...v
+   .4^<v<<
+   ##2^<6#
+   ##.o..#
+   ##6v<2#
+   ..r>R..
+   lanes: (6, 3)MN: (0, 1)BW:II (1, 1)BW:II (2, 1)BW:II (6, 1)BS:II (2, 2)BN:II (3, 2)BW:II (4, 2)BS:II (5, 2)BW:II (6, 2)BW:II (3, 3)BN:II (4, 3)BW:II (3, 5)BS:GG (4, 5)BW:GG (2, 6)OE:GG (3, 6)BE:GG (4, 6)IE:GG
+{"P": 8, "H": 7, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "28.000"}
+   >>>>>>vo
+   ^444o.>>
+   4###6v44
+   ####v<##
+   ####vo##
+   #6v4v2##
+   or>>>RrR
+   lanes: (1, 2)MN: (6, 3)MN: (0, 0)BE:II (1, 0)BE:II (2, 0)BE:II (3, 0)BE:II (4, 0)BE:II (5, 0)BE:II (6, 0)BS:II (0, 1)BN:II (6, 1)BE:II (7, 1)BE:II (5, 2)BS:GG (4, 3)BS:GG (5, 3)BW:GG (4, 4)BS:GG (2, 5)BS:GG (4, 5)BS:GG (1, 6)OE:GG (2, 6)BE:GG (3, 6)BE:GG (4, 6)BE:GG (5, 6)IE:GG (6, 6)OE:GG (7, 6)IE:GG
+{"P": 9, "H": 7, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "31.500"}
+   Roooor>>>
+   #####ov2#
+   #####6v2#
+   #####6>v#
+   88888ov<8
+   v<<<<lvL<
+   <ooLlL<l^
+   lanes: (2, 1)MN: (8, 1)MN: (0, 0)IE:GG (5, 0)OE:GG (6, 0)BE:GG (7, 0)BE:GG (8, 0)BE:GG (6, 1)BS:GG (6, 2)BS:GG (6, 3)BE:GG (7, 3)BS:GG (6, 4)BS:GG (7, 4)BW:GG (0, 5)BS:II (1, 5)BW:II (2, 5)BW:II (3, 5)BW:II (4, 5)BW:II (5, 5)OW:II (6, 5)BS:GG (7, 5)IW:II (8, 5)BW:II (0, 6)BW:II (3, 6)IW:GG (4, 6)OW:GG (5, 6)IW:GG (6, 6)BW:GG (7, 6)OW:GG (8, 6)BN:II
+{"P": 10, "H": 7, "recipe": "gear", "ug_ends": false, "status": "FEASIBLE", "furnaces": 2, "bound": 3, "tiles_per_furnace": "35.000"}
+   LlLloL<<<l
+   ###2v<^^^o
+   ###2v^<<<6
+   ###L<444^l
+   4v4.o###.o
+   >>>Ro###r>
+   >^<<2###6>
+   lanes: (0, 1)MN: (5, 4)MN: (0, 0)IW:GG (1, 0)OW:GG (2, 0)IW:GG (3, 0)OW:GG (5, 0)IW:GG (6, 0)BW:GG (7, 0)BW:GG (8, 0)BW:GG (9, 0)OW:GG (4, 1)BS:II (5, 1)BW:II (6, 1)BN:GG (7, 1)BN:GG (8, 1)BN:GG (4, 2)BS:II (5, 2)BN:II (6, 2)BW:II (7, 2)BW:II (8, 2)BW:II (3, 3)IW:II (4, 3)BW:II (8, 3)BN:II (9, 3)OW:II (1, 4)BS:GG (0, 5)BE:GG (1, 5)BE:GG (2, 5)BE:GG (3, 5)IE:GG (8, 5)OE:GG (9, 5)BE:GG (0, 6)BE:GG (1, 6)BN:GG (2, 6)BW:GG (3, 6)BW:GG (9, 6)BE:GG
+{"P": 3, "H": 8, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "24.000"}
+   <<<
+   88o
+   ###
+   ###
+   ###
+   888
+   >v>
+   o>^
+   lanes: (0, 2)MN: (0, 0)BW:GG (1, 0)BW:GG (2, 0)BW:GG (0, 6)BE:II (1, 6)BS:II (2, 6)BE:II (1, 7)BE:II (2, 7)BN:II
+{"P": 4, "H": 8, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "32.000"}
+   <<<v
+   <>^<
+   8oo8
+   ##o#
+   ##o#
+   ##o#
+   88o8
+   >>>>
+   lanes: (3, 3)MN: (0, 0)BW:GG (1, 0)BW:GG (2, 0)BW:GG (3, 0)BS:GG (0, 1)BW:GG (1, 1)BE:GG (2, 1)BN:GG (3, 1)BW:GG (0, 7)BE:II (1, 7)BE:II (2, 7)BE:II (3, 7)BE:II
+{"P": 5, "H": 8, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "40.000"}
+   ovlLl
+   2v###
+   2v###
+   2v###
+   o>v44
+   rRv>v
+   >>>>>
+   r>>Ro
+   lanes: (2, 1)MN: (1, 0)BS:II (2, 0)OW:II (3, 0)IW:II (4, 0)OW:II (1, 1)BS:II (1, 2)BS:II (1, 3)BS:II (1, 4)BE:II (2, 4)BS:II (0, 5)OE:IG (1, 5)IE:IG (2, 5)BS:II (3, 5)BE:GG (4, 5)BS:IG (0, 6)BE:IG (1, 6)BE:IG (2, 6)BE:IG (3, 6)BE:IG (4, 6)BE:IG (0, 7)OE:GG (1, 7)BE:GG (2, 7)BE:GG (3, 7)IE:GG
+{"P": 6, "H": 8, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "24.000"}
+   >>>>>>
+   o8o888
+   ######
+   ######
+   ######
+   888888
+   >>v>>v
+   ^o>^o>
+   lanes: (1, 2)MN: (4, 2)MN: (0, 0)BE:GG (1, 0)BE:GG (2, 0)BE:GG (3, 0)BE:GG (4, 0)BE:GG (5, 0)BE:GG (0, 6)BE:II (1, 6)BE:II (2, 6)BS:II (3, 6)BE:II (4, 6)BE:II (5, 6)BS:II (0, 7)BN:II (2, 7)BE:II (3, 7)BN:II (5, 7)BE:II
+{"P": 7, "H": 8, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "28.000"}
+   ###2v<6
+   ###oD^6
+   ###6vno
+   <l4L<<<
+   8L<ld^8
+   ##2v<n#
+   ##2voN#
+   ##2>>^#
+   lanes: (0, 0)MN: (6, 5)MN: (4, 0)BS:II (5, 0)BW:II (4, 1)IS:II (5, 1)BN:II (4, 2)BS:GG (5, 2)ON:II (0, 3)BW:IG (1, 3)OW:IG (3, 3)IW:IG (4, 3)BW:IG (5, 3)BW:IG (6, 3)BW:IG (1, 4)IW:GI (2, 4)BW:GI (3, 4)OW:GI (4, 4)OS:II (5, 4)BN:II (3, 5)BS:II (4, 5)BW:II (5, 5)ON:II (3, 6)BS:II (5, 6)IN:II (3, 7)BE:II (4, 7)BE:II (5, 7)BN:II
+{"P": 8, "H": 8, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "32.000"}
+   <<v<ovlL
+   4nD^<vo.
+   ###2^<v2
+   ###r>>>R
+   ###6^88.
+   8Ndo###o
+   >^v6###2
+   ^<<.###2
+   lanes: (0, 2)MN: (4, 5)MN: (0, 0)BW:II (1, 0)BW:II (2, 0)BS:II (3, 0)BW:II (5, 0)BS:II (6, 0)OW:II (7, 0)IW:II (1, 1)ON:II (2, 1)IS:II (3, 1)BN:II (4, 1)BW:II (5, 1)BS:II (4, 2)BN:II (5, 2)BW:II (6, 2)BS:GG (3, 3)OE:GG (4, 3)BE:GG (5, 3)BE:GG (6, 3)BE:GG (7, 3)IE:GG (4, 4)BN:GG (1, 5)IN:II (2, 5)OS:II (0, 6)BE:II (1, 6)BN:II (2, 6)BS:II (0, 7)BN:II (1, 7)BW:II (2, 7)BW:II
+{"P": 9, "H": 8, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 3, "bound": 3, "tiles_per_furnace": "24.000"}
+   <.o.v<o.v
+   ^<<<<^<<<
+   444444444
+   #########
+   #########
+   #########
+   44.o444o4
+   >>Rr>>>>>
+   lanes: (0, 3)MN: (3, 3)MN: (6, 3)MN: (0, 0)BW:II (4, 0)BS:II (5, 0)BW:II (8, 0)BS:II (0, 1)BN:II (1, 1)BW:II (2, 1)BW:II (3, 1)BW:II (4, 1)BW:II (5, 1)BN:II (6, 1)BW:II (7, 1)BW:II (8, 1)BW:II (0, 7)BE:GG (1, 7)BE:GG (2, 7)IE:GG (3, 7)OE:GG (4, 7)BE:GG (5, 7)BE:GG (6, 7)BE:GG (7, 7)BE:GG (8, 7)BE:GG
+{"P": 10, "H": 8, "recipe": "gear", "ug_ends": false, "status": "FEASIBLE", "furnaces": 3, "bound": 4, "tiles_per_furnace": "26.667"}
+   #2>v.ov2##
+   #2^D>>v2##
+   #2^o88>v##
+   >R^###r>>>
+   8r^###o>R8
+   ##.###2^6#
+   ##od88.^o#
+   ##2>>>>^6#
+   lanes: (8, 0)MN: (3, 3)MN: (9, 5)MN: (2, 0)BE:II (3, 0)BS:II (6, 0)BS:GG (2, 1)BN:II (3, 1)IS:II (4, 1)BE:GG (5, 1)BE:GG (6, 1)BS:GG (2, 2)BN:II (6, 2)BE:GG (7, 2)BS:GG (0, 3)BE:GG (1, 3)IE:GG (2, 3)BN:II (6, 3)OE:GG (7, 3)BE:GG (8, 3)BE:GG (9, 3)BE:GG (1, 4)OE:II (2, 4)BN:II (7, 4)BE:II (8, 4)IE:II (7, 5)BN:II (3, 6)OS:II (7, 6)BN:II (3, 7)BE:II (4, 7)BE:II (5, 7)BE:II (6, 7)BE:II (7, 7)BN:II
+{"P": 3, "H": 9, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "27.000"}
+   ...
+   o..
+   <<<
+   444
+   ###
+   ###
+   ###
+   4o4
+   <<<
+   lanes: (0, 4)MN: (0, 2)BW:II (1, 2)BW:II (2, 2)BW:II (0, 8)BW:GG (1, 8)BW:GG (2, 8)BW:GG
+{"P": 4, "H": 9, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "36.000"}
+   <<<<
+   444o
+   ###.
+   ###.
+   ###o
+   44v<
+   <<<^
+   ....
+   ....
+   lanes: (0, 2)MN: (0, 0)BW:II (1, 0)BW:II (2, 0)BW:II (3, 0)BW:II (2, 5)BS:GG (3, 5)BW:GG (0, 6)BW:GG (1, 6)BW:GG (2, 6)BW:GG (3, 6)BN:GG
+{"P": 5, "H": 9, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "45.000"}
+   l>vL<
+   .nv>^
+   ..v^<
+   ..>^8
+   Ll###
+   oN###
+   6^###
+   v<888
+   <^<<<
+   lanes: (2, 4)MN: (0, 0)OW:GG (1, 0)BE:GG (2, 0)BS:GG (3, 0)IW:GG (4, 0)BW:GG (1, 1)ON:GG (2, 1)BS:GG (3, 1)BE:GG (4, 1)BN:GG (2, 2)BS:GG (3, 2)BN:GG (4, 2)BW:GG (2, 3)BE:GG (3, 3)BN:GG (0, 4)IW:GG (1, 4)OW:GG (1, 5)IN:GG (1, 6)BN:GG (0, 7)BS:II (1, 7)BW:II (0, 8)BW:II (1, 8)BN:II (2, 8)BW:II (3, 8)BW:II (4, 8)BW:II
+{"P": 6, "H": 9, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "27.000"}
+   L<l###
+   >^2###
+   ^<2###
+   >^o888
+   nv<<<<
+   v<4o4^
+   <6###^
+   No###o
+   ^2###6
+   lanes: (3, 0)MN: (2, 6)MN: (0, 0)IW:GG (1, 0)BW:GG (2, 0)OW:GG (0, 1)BE:GG (1, 1)BN:GG (0, 2)BN:GG (1, 2)BW:GG (0, 3)BE:GG (1, 3)BN:GG (0, 4)ON:GG (1, 4)BS:II (2, 4)BW:II (3, 4)BW:II (4, 4)BW:II (5, 4)BW:II (0, 5)BS:II (1, 5)BW:II (5, 5)BN:II (0, 6)BW:II (5, 6)BN:II (0, 7)IN:GG (0, 8)BN:GG
+{"P": 7, "H": 9, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "31.500"}
+   loL<ov<
+   >R>^v<r
+   8o^<D4.
+   #2>^d##
+   #2^<<##
+   #o444##
+   4o###o.
+   <l###L<
+   ^2###6^
+   lanes: (5, 3)MN: (2, 6)MN: (0, 0)OW:II (2, 0)IW:II (3, 0)BW:II (5, 0)BS:II (6, 0)BW:II (0, 1)BE:GG (1, 1)IE:GG (2, 1)BE:II (3, 1)BN:II (4, 1)BS:II (5, 1)BW:II (6, 1)OE:GG (2, 2)BN:II (3, 2)BW:II (4, 2)IS:II (2, 3)BE:II (3, 3)BN:II (4, 3)OS:II (2, 4)BN:II (3, 4)BW:II (4, 4)BW:II (0, 7)BW:GG (1, 7)OW:GG (5, 7)IW:GG (6, 7)BW:GG (0, 8)BN:GG (6, 8)BN:GG
+{"P": 8, "H": 9, "recipe": "gear", "ug_ends": false, "status": "OPTIMAL", "furnaces": 3, "bound": 3, "tiles_per_furnace": "24.000"}
+   ##r>>>R#
+   ##o88^2#
+   #####^2#
+   88###no8
+   >v###>>>
+   4v888^44
+   #>>>>^##
+   #6vooN##
+   #6>>>^##
+   lanes: (7, 0)MN: (2, 2)MN: (6, 6)MN: (2, 0)OE:GG (3, 0)BE:GG (4, 0)BE:GG (5, 0)BE:GG (6, 0)IE:GG (5, 1)BN:GG (5, 2)BN:GG (5, 3)ON:GG (0, 4)BE:II (1, 4)BS:II (5, 4)BE:II (6, 4)BE:II (7, 4)BE:II (1, 5)BS:II (5, 5)BN:II (1, 6)BE:II (2, 6)BE:II (3, 6)BE:II (4, 6)BE:II (5, 6)BN:II (2, 7)BS:GG (5, 7)IN:GG (2, 8)BE:GG (3, 8)BE:GG (4, 8)BE:GG (5, 8)BN:GG
+{"P": 9, "H": 9, "recipe": "gear", "ug_ends": false, "status": "FEASIBLE", "furnaces": 3, "bound": 4, "tiles_per_furnace": "27.000"}
+   2######6v
+   o######oD
+   2######6v
+   v888888v<
+   vv<<<<<v>
+   Dv.4o4^>^
+   L<6###^ld
+   dv2###6v<
+   >>R###r>>
+   lanes: (1, 0)MN: (4, 0)MN: (3, 6)MN: (8, 0)BS:GG (8, 1)IS:GG (8, 2)BS:GG (0, 3)BS:GG (7, 3)BS:GG (8, 3)BW:GG (0, 4)BS:GG (1, 4)BS:II (2, 4)BW:II (3, 4)BW:II (4, 4)BW:II (5, 4)BW:II (6, 4)BW:II (7, 4)BS:GG (8, 4)BE:GG (0, 5)IS:GG (1, 5)BS:II (6, 5)BN:II (7, 5)BE:GG (8, 5)BN:GG (0, 6)IW:II (1, 6)BW:II (6, 6)BN:II (7, 6)OW:II (8, 6)OS:GG (0, 7)OS:GG (1, 7)BS:GG (7, 7)BS:GG (8, 7)BW:GG (0, 8)BE:GG (1, 8)BE:GG (2, 8)IE:GG (6, 8)OE:GG (7, 8)BE:GG (8, 8)BE:GG
+{"P": 10, "H": 9, "recipe": "gear", "ug_ends": false, "status": "FEASIBLE", "furnaces": 3, "bound": 5, "tiles_per_furnace": "30.000"}
+   ##6v2###o#
+   ##6v2###.#
+   ##oD.###.#
+   88>>v888.8
+   >>^dD>>>>>
+   o4L<l^<oLl
+   ##6^..^<6#
+   ##6^d>>^6#
+   ##rR>^rR.#
+   lanes: (5, 0)MN: (9, 0)MN: (9, 6)MN: (3, 0)BS:GG (3, 1)BS:GG (3, 2)IS:GG (2, 3)BE:II (3, 3)BE:II (4, 3)BS:II (0, 4)BE:II (1, 4)BE:II (2, 4)BN:II (3, 4)OS:GG (4, 4)IS:II (5, 4)BE:II (6, 4)BE:II (7, 4)BE:II (8, 4)BE:II (9, 4)BE:II (2, 5)IW:GG (3, 5)BW:GG (4, 5)OW:GG (5, 5)BN:II (6, 5)BW:II (8, 5)IW:GG (9, 5)OW:GG (3, 6)BN:GG (6, 6)BN:II (7, 6)BW:II (3, 7)BN:GG (4, 7)OS:II (5, 7)BE:II (6, 7)BE:II (7, 7)BN:II (2, 8)OE:GG (3, 8)IE:GG (4, 8)BE:II (5, 8)BN:II (6, 8)OE:GG (7, 8)IE:GG

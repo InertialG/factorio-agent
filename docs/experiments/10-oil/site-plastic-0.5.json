@@ -1,0 +1,410 @@
+{
+ "order_priority": {
+  "default": [
+   "unit",
+   "placed_neighbours",
+   "linked_rate"
+  ],
+  "meaning": "placement order among the units whose producers are placed: generated units before fixtures, then most placed neighbours, then the largest linked rate; a permutation of these keys"
+ },
+ "patches": {
+  "crude-oil": {
+   "candidates": [
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       336,
+       429
+      ],
+      [
+       360,
+       447
+      ]
+     ],
+     "centroid": [
+      349.3,
+      438.7
+     ],
+     "distance_to_other_candidates": {},
+     "distance_to_spawn": 557.0,
+     "field_at_demand": {
+      "all_wells": [
+       {
+        "amount": 261596,
+        "rate": 8.7199,
+        "tile": [
+         360,
+         429
+        ]
+       },
+       {
+        "amount": 727362,
+        "rate": 24.2454,
+        "tile": [
+         354,
+         433
+        ]
+       },
+       {
+        "amount": 593921,
+        "rate": 19.7974,
+        "tile": [
+         348,
+         434
+        ]
+       },
+       {
+        "amount": 781204,
+        "rate": 26.0401,
+        "tile": [
+         348,
+         440
+        ]
+       },
+       {
+        "amount": 280722,
+        "rate": 9.3574,
+        "tile": [
+         336,
+         446
+        ]
+       },
+       {
+        "amount": 650249,
+        "rate": 21.675,
+        "tile": [
+         347,
+         447
+        ]
+       }
+      ],
+      "demand": 11.11111111111111,
+      "field_rate": 109.8352,
+      "meets_demand": true,
+      "pipes": 1,
+      "pumpjacks": 1,
+      "rate": 26.0401,
+      "rate_after_window": 23.6401,
+      "wells": [
+       {
+        "amount": 781204,
+        "rate": 26.0401,
+        "rate_end": 23.6401,
+        "tile": [
+         348,
+         440
+        ]
+       }
+      ]
+     },
+     "id": "crude-oil@(336,429)",
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "crude-oil",
+     "size": [
+      25,
+      19
+     ],
+     "tiles": 6,
+     "total_amount": 3295054,
+     "water_tiles_within_45": 119,
+     "wells": 6
+    },
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       347,
+       463
+      ],
+      [
+       347,
+       463
+      ]
+     ],
+     "centroid": [
+      347.5,
+      463.5
+     ],
+     "distance_to_other_candidates": {},
+     "distance_to_spawn": 579.3,
+     "field_at_demand": {
+      "all_wells": [
+       {
+        "amount": 264237,
+        "rate": 8.8079,
+        "tile": [
+         347,
+         463
+        ]
+       }
+      ],
+      "demand": 11.11111111111111,
+      "error": "the field gives 6.408/s at the end of the window, 11.11/s wanted",
+      "field_rate": 8.8079
+     },
+     "id": "crude-oil@(347,463)",
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "crude-oil",
+     "size": [
+      1,
+      1
+     ],
+     "tiles": 1,
+     "total_amount": 264237,
+     "water_tiles_within_45": 12,
+     "wells": 1
+    },
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       364,
+       450
+      ],
+      [
+       364,
+       450
+      ]
+     ],
+     "centroid": [
+      364.5,
+      450.5
+     ],
+     "distance_to_other_candidates": {},
+     "distance_to_spawn": 579.5,
+     "field_at_demand": {
+      "all_wells": [
+       {
+        "amount": 497534,
+        "rate": 16.5845,
+        "tile": [
+         364,
+         450
+        ]
+       }
+      ],
+      "demand": 11.11111111111111,
+      "field_rate": 16.5845,
+      "meets_demand": true,
+      "pipes": 1,
+      "pumpjacks": 1,
+      "rate": 16.5845,
+      "rate_after_window": 14.1845,
+      "wells": [
+       {
+        "amount": 497534,
+        "rate": 16.5845,
+        "rate_end": 14.1845,
+        "tile": [
+         364,
+         450
+        ]
+       }
+      ]
+     },
+     "id": "crude-oil@(364,450)",
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "crude-oil",
+     "size": [
+      1,
+      1
+     ],
+     "tiles": 1,
+     "total_amount": 497534,
+     "water_tiles_within_45": 0,
+     "wells": 1
+    },
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       410,
+       475
+      ],
+      [
+       430,
+       490
+      ]
+     ],
+     "centroid": [
+      419.5,
+      483.5
+     ],
+     "distance_to_other_candidates": {},
+     "distance_to_spawn": 634.9,
+     "field_at_demand": {
+      "all_wells": [
+       {
+        "amount": 468376,
+        "rate": 15.6125,
+        "tile": [
+         430,
+         475
+        ]
+       },
+       {
+        "amount": 427180,
+        "rate": 14.2393,
+        "tile": [
+         418,
+         477
+        ]
+       },
+       {
+        "amount": 269370,
+        "rate": 8.979,
+        "tile": [
+         410,
+         485
+        ]
+       },
+       {
+        "amount": 700211,
+        "rate": 23.3404,
+        "tile": [
+         417,
+         488
+        ]
+       },
+       {
+        "amount": 901480,
+        "rate": 30.0493,
+        "tile": [
+         420,
+         490
+        ]
+       }
+      ],
+      "demand": 11.11111111111111,
+      "field_rate": 92.2205,
+      "meets_demand": true,
+      "pipes": 1,
+      "pumpjacks": 1,
+      "rate": 30.0493,
+      "rate_after_window": 27.6493,
+      "wells": [
+       {
+        "amount": 901480,
+        "rate": 30.0493,
+        "rate_end": 27.6493,
+        "tile": [
+         420,
+         490
+        ]
+       }
+      ]
+     },
+     "id": "crude-oil@(410,475)",
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "crude-oil",
+     "size": [
+      21,
+      16
+     ],
+     "tiles": 5,
+     "total_amount": 2766617,
+     "water_tiles_within_45": 0,
+     "wells": 5
+    },
+    {
+     "blocked_tiles_within_45": 0,
+     "bounds": [
+      [
+       436,
+       493
+      ],
+      [
+       438,
+       501
+      ]
+     ],
+     "centroid": [
+      437.2,
+      497.5
+     ],
+     "distance_to_other_candidates": {},
+     "distance_to_spawn": 658.8,
+     "field_at_demand": {
+      "all_wells": [
+       {
+        "amount": 522748,
+        "rate": 17.4249,
+        "tile": [
+         436,
+         493
+        ]
+       },
+       {
+        "amount": 422701,
+        "rate": 14.09,
+        "tile": [
+         438,
+         497
+        ]
+       },
+       {
+        "amount": 423977,
+        "rate": 14.1326,
+        "tile": [
+         436,
+         501
+        ]
+       }
+      ],
+      "demand": 11.11111111111111,
+      "field_rate": 45.6475,
+      "meets_demand": true,
+      "pipes": 1,
+      "pumpjacks": 1,
+      "rate": 17.4249,
+      "rate_after_window": 15.0249,
+      "wells": [
+       {
+        "amount": 522748,
+        "rate": 17.4249,
+        "rate_end": 15.0249,
+        "tile": [
+         436,
+         493
+        ]
+       }
+      ]
+     },
+     "id": "crude-oil@(436,493)",
+     "mixed_ore_tiles_at_edge": 0,
+     "resource": "crude-oil",
+     "size": [
+      3,
+      9
+     ],
+     "tiles": 3,
+     "total_amount": 1369426,
+     "water_tiles_within_45": 0,
+     "wells": 3
+    }
+   ],
+   "default": "crude-oil@(336,429)",
+   "demand": 11.11111111111111
+  }
+ },
+ "place_costs": {
+  "default": {
+   "detour": 2.0,
+   "resource": 2.0,
+   "slack": 12,
+   "step": 1.0,
+   "turn": 2.0
+  },
+  "meaning": {
+   "detour": "per tile of overshoot when the goal lies behind the start",
+   "resource": "per footprint tile a free unit would put on an ore tile",
+   "slack": "placement window radius beyond the unit's longer side (tiles); doubled once when nothing fits",
+   "step": "per tile of estimated belt between a unit's port and its neighbour's",
+   "turn": "per 90-degree turn the two ports' directions force on the belt"
+  }
+ },
+ "product": "plastic-bar",
+ "rate": 0.5,
+ "window_s": 7200.0
+}

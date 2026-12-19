@@ -1,0 +1,23 @@
+{"engine": {"pickup": [0, -1], "drop": [0, 1.2], "pole_supply": 2.5, "pole_reach": 7.5}}
+{"rig": "side_moving", "per_s": 0.9384, "items": 845, "seconds": 900.5, "note": "control: from the side of a moving full belt"}
+{"rig": "side_moving_asm", "per_s": 0.9373, "items": 844, "seconds": 900.5, "note": "control as in VERIFY 38: side of a moving belt into an assembler (gears x2)"}
+{"rig": "side_stopped", "per_s": 0.9084, "items": 818, "seconds": 900.5, "note": "from the side of a full belt that does not move (dead end)"}
+{"rig": "belt_end_axial", "per_s": 0.8695, "items": 783, "seconds": 900.5, "note": "facing the end of a belt that flows into it"}
+{"rig": "curve_behind", "per_s": 0.9373, "items": 844, "seconds": 900.5, "note": "behind a curve: the belt flows away from the inserter (fed from the north)"}
+{"rig": "ug_exit_side_moving", "per_s": 0.9373, "items": 844, "seconds": 900.5, "note": "side of an underground exit, moving"}
+{"rig": "ug_exit_side_stopped", "per_s": 0.9084, "items": 818, "seconds": 900.5, "note": "side of an underground exit, dead end after it"}
+{"rig": "ug_exit_axial_back", "per_s": 0.7507, "items": 676, "seconds": 900.5, "note": "behind an underground exit (on its closed side), moving"}
+{"rig": "ug_entry_side_moving", "per_s": 0.9384, "items": 845, "seconds": 900.5, "note": "side of an underground entrance, moving"}
+{"rig": "ug_entry_side_stopped", "per_s": 0.9084, "items": 818, "seconds": 900.5, "note": "side of an underground entrance, dead end after the exit"}
+{"rig": "ug_entry_axial_back", "per_s": 0.8817, "items": 794, "seconds": 900.5, "note": "behind an underground entrance (on its closed side), moving"}
+{"rig": "splitter_side_moving", "per_s": 0.9373, "items": 844, "seconds": 900.5, "note": "side of a splitter, both outputs moving"}
+{"rig": "splitter_side_stopped", "per_s": 0.9095, "items": 819, "seconds": 900.5, "note": "side of a splitter, both outputs dead ends"}
+{"rig": "splitter_axial_front", "per_s": 0.8951, "items": 806, "seconds": 900.5, "note": "in front of a splitter's idle output half; the other half moves"}
+{"rig": "ground_pick", "per_s": 0.8562, "items": 771, "seconds": 900.5, "note": "from the ground; a fast inserter keeps the spot filled"}
+{"rig": "drop_belt_side", "per_s": 0.8573, "items": 772, "seconds": 900.5, "note": "control: drop onto the side of a moving empty belt"}
+{"rig": "drop_ug_exit_side", "per_s": 0.8573, "items": 772, "seconds": 900.5, "note": "drop onto the side of an underground exit"}
+{"rig": "drop_ug_entry_side", "per_s": 0.8573, "items": 772, "seconds": 900.5, "note": "drop onto the side of an underground entrance"}
+{"rig": "drop_splitter_side", "per_s": 0.8573, "items": 772, "seconds": 900.5, "note": "drop onto the side of a splitter (both outputs counted)"}
+{"rig": "drop_ground", "per_s": 0.8573, "items": 772, "seconds": 900.5, "note": "drop onto the ground; a fast inserter clears the spot"}
+{"rig": "ug_entry_sideload", "per_s": 3.3549, "items": 3021, "seconds": 900.5, "note": "C3: belt side-loads an underground entrance (count = throughput)"}
+{"rig": "sink_check", "per_s": 3.1494, "items": 2836, "seconds": 900.5, "note": "harness: a source and a sink straight through (expect 15/s)"}

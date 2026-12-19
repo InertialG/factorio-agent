@@ -1,0 +1,592 @@
+{
+ "_about": "Measured rules the flow model (flow_model_v4.py) uses that are not in the seed. Every number cites the measurement; entries marked assumed are guesses the model makes visible, not measurements.",
+ "inserter_items_per_s": {
+  "_source": "scripts/experiments/inserter_rates.py, 36000 ticks on a flat map, 2.1.23, VERIFY 40; docs/experiments/29-flow-model/inserter-rates.jsonl. 'chest': from an infinity chest (also what a machine as source is taken to be); 'belt': from the side of a moving full belt, the near lane. Keys: hand size.",
+  "inserter": {
+   "chest": {
+    "1": 0.8562,
+    "2": 1.7117
+   },
+   "belt": {
+    "1": 0.9378,
+    "2": 1.705
+   },
+   "belt_far": {
+    "1": 0.8654,
+    "2": 1.585
+   }
+  },
+  "fast-inserter": {
+   "chest": {
+    "1": 2.5003,
+    "2": 5.0018
+   },
+   "belt": {
+    "1": 2.8135,
+    "2": 4.9985
+   },
+   "belt_far": {
+    "1": 2.5501,
+    "2": 4.8481
+   }
+  },
+  "long-handed-inserter": {
+   "chest": {
+    "1": 1.251,
+    "2": 2.5009
+   },
+   "belt": {
+    "1": 1.1994,
+    "2": 2.3677
+   },
+   "belt_far": {
+    "1": 1.1688,
+    "2": 2.2557
+   }
+  }
+ },
+ "far_lane_factor": 0.9234,
+ "far_lane_source": "VERIFY 38: plain inserter, hand 1, 0.866 from the far lane against 0.938 from the near lane. Assumed the same factor for the other inserters and for hand 2.",
+ "other_hand_sizes": "assumed: hand h not in the table gets h x the hand-1 figure",
+ "power_scales_speed": "assumed: at power satisfaction p machines craft at p x speed and inserters swing at p x rate; not measured (VERIFY 40, open)",
+ "dead_end_lane": "a lane that reaches no output and where an item arrives at a station that picks another item, with nobody at or past that station picking it, clogs (VERIFY 51 in fgen-kernel, green 1 / rowstack 210 read 0.000; the hand-derived line of the same task reads 0.750); the rule was written after seeing both, so those two do not test it",
+ "belt_far_source": "VERIFY 41: drop_lane_probe.py pick rigs (both lanes of a yellow belt full, pickers in a row into void chests, 108000 ticks after 36000): mean rate of the pickers after the near lane is used up and before the far lane runs out. Hand 2 plain: 6 pickers 1.535-1.628 (the two partial ones excluded); fast hand 2 and long hand 2: one and two pickers only (the belt runs out fast).",
+ "near_first": "VERIFY 38, 41: a picker beside a belt takes the near lane first: it takes an item from the far lane only when nothing of that item passes it on the near lane (pick rigs: 8 plain pickers at 0.938, then 8 at 0.866).",
+ "_v3": "v3 = v1 + near_first + belt_far (frozen as tag flow-model-v3). Drop lanes: no rule added (VERIFY 41: no systematic loss; phase-locked shortfalls of up to 3.3% near capacity are not a function the model can evaluate).",
+ "pick_density": {
+  "_source": "VERIFY 42: scripts/experiments/pick_density_probe.py, docs/experiments/29-flow-model/pick-density/probe-bonus{0,1}.jsonl (36000 warm + 54000 ticks, 2 replicas each), tabulated by scripts/experiments/flow_rules_v4_tables.py. 'poi' rows only (near lane fed at random gaps, rate rho x lane capacity; the far lane full of another item). Per inserter kind and hand size: points [rho, total items/s, near share q], each the mean of the 'stop' and 'mov' rows (each the mean of its replicas); rho = near-lane arriving flow / lane capacity. Hand 1: s = (total - total(rho 0)) / (total(rho 1) - total(rho 0)); the model uses r = r_far + (r_near - r_far) x s with r_far, r_near from inserter_items_per_s (s is slightly negative below rho 0.35 for the plain inserter: measured, kept). Hand 2: no s; r(rho) is the total itself (it dips 15-27% below both pure rates at rho 0.1-0.35). capture: from the 'none' rows (no far lane): near items taken / near items arriving, for one picker that always has room; at rho >= 0.999 no cap (the old behaviour). Linear interpolation in rho, clamped at the ends; capture below the first point is the first point's value.",
+  "fast-inserter": {
+   "1": {
+    "points": [
+     [
+      0.0,
+      2.5541,
+      0.0
+     ],
+     [
+      0.0998,
+      2.5813,
+      0.2547
+     ],
+     [
+      0.2009,
+      2.5937,
+      0.4562
+     ],
+     [
+      0.3483,
+      2.6188,
+      0.6665
+     ],
+     [
+      0.4947,
+      2.6502,
+      0.8057
+     ],
+     [
+      0.6904,
+      2.7071,
+      0.9212
+     ],
+     [
+      0.8488,
+      2.7623,
+      0.9667
+     ],
+     [
+      1.0,
+      2.8126,
+      1.0
+     ]
+    ],
+    "capture": [
+     [
+      0.0968,
+      0.9732
+     ],
+     [
+      0.2039,
+      0.8896
+     ],
+     [
+      0.3552,
+      0.7448
+     ],
+     [
+      0.4994,
+      0.6293
+     ],
+     [
+      0.7023,
+      0.4989
+     ],
+     [
+      0.8424,
+      0.4317
+     ]
+    ],
+    "s": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0998,
+      0.1052
+     ],
+     [
+      0.2009,
+      0.1532
+     ],
+     [
+      0.3483,
+      0.2503
+     ],
+     [
+      0.4947,
+      0.3718
+     ],
+     [
+      0.6904,
+      0.5919
+     ],
+     [
+      0.8488,
+      0.8054
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "2": {
+    "points": [
+     [
+      0.0,
+      5.0013,
+      0.0
+     ],
+     [
+      0.0998,
+      3.9167,
+      0.1896
+     ],
+     [
+      0.2008,
+      3.6586,
+      0.4013
+     ],
+     [
+      0.3484,
+      3.8245,
+      0.6424
+     ],
+     [
+      0.4947,
+      4.1515,
+      0.7976
+     ],
+     [
+      0.6906,
+      4.5641,
+      0.9176
+     ],
+     [
+      0.8489,
+      4.8229,
+      0.9707
+     ],
+     [
+      1.0,
+      5.0002,
+      1.0
+     ]
+    ],
+    "capture": [
+     [
+      0.0969,
+      1.0
+     ],
+     [
+      0.2037,
+      0.9902
+     ],
+     [
+      0.3549,
+      0.9626
+     ],
+     [
+      0.4994,
+      0.9165
+     ],
+     [
+      0.7025,
+      0.8179
+     ],
+     [
+      0.8425,
+      0.745
+     ]
+    ]
+   }
+  },
+  "inserter": {
+   "1": {
+    "points": [
+     [
+      0.0,
+      0.867,
+      0.0
+     ],
+     [
+      0.1014,
+      0.8587,
+      0.2452
+     ],
+     [
+      0.1956,
+      0.8592,
+      0.4418
+     ],
+     [
+      0.3534,
+      0.8642,
+      0.698
+     ],
+     [
+      0.5015,
+      0.8737,
+      0.8503
+     ],
+     [
+      0.7007,
+      0.8859,
+      0.9404
+     ],
+     [
+      0.8541,
+      0.905,
+      0.9798
+     ],
+     [
+      1.0,
+      0.9375,
+      1.0
+     ]
+    ],
+    "capture": [
+     [
+      0.1031,
+      0.6279
+     ],
+     [
+      0.1982,
+      0.4477
+     ],
+     [
+      0.3464,
+      0.3107
+     ],
+     [
+      0.4932,
+      0.23
+     ],
+     [
+      0.6974,
+      0.1689
+     ],
+     [
+      0.8664,
+      0.1392
+     ]
+    ],
+    "s": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.1014,
+      -0.1177
+     ],
+     [
+      0.1956,
+      -0.1106
+     ],
+     [
+      0.3534,
+      -0.0397
+     ],
+     [
+      0.5015,
+      0.095
+     ],
+     [
+      0.7007,
+      0.2681
+     ],
+     [
+      0.8541,
+      0.539
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "2": {
+    "points": [
+     [
+      0.0,
+      1.7645,
+      0.0
+     ],
+     [
+      0.1014,
+      1.4933,
+      0.1883
+     ],
+     [
+      0.1956,
+      1.4536,
+      0.3856
+     ],
+     [
+      0.3534,
+      1.4725,
+      0.6592
+     ],
+     [
+      0.5012,
+      1.5603,
+      0.8308
+     ],
+     [
+      0.7006,
+      1.6403,
+      0.9526
+     ],
+     [
+      0.8542,
+      1.6945,
+      0.982
+     ],
+     [
+      0.9999,
+      1.7035,
+      1.0
+     ]
+    ],
+    "capture": [
+     [
+      0.1031,
+      0.7299
+     ],
+     [
+      0.1981,
+      0.5837
+     ],
+     [
+      0.3463,
+      0.4719
+     ],
+     [
+      0.4931,
+      0.3898
+     ],
+     [
+      0.6974,
+      0.3084
+     ],
+     [
+      0.8662,
+      0.2603
+     ]
+    ]
+   }
+  },
+  "long-handed-inserter": {
+   "1": {
+    "points": [
+     [
+      0.0,
+      1.1742,
+      0.0
+     ],
+     [
+      0.0977,
+      1.1769,
+      0.3072
+     ],
+     [
+      0.2013,
+      1.1805,
+      0.5397
+     ],
+     [
+      0.3508,
+      1.1858,
+      0.7508
+     ],
+     [
+      0.5086,
+      1.1889,
+      0.8822
+     ],
+     [
+      0.7015,
+      1.1933,
+      0.9556
+     ],
+     [
+      0.8588,
+      1.1975,
+      0.987
+     ],
+     [
+      0.9999,
+      1.2,
+      1.0
+     ]
+    ],
+    "capture": [
+     [
+      0.1012,
+      0.7615
+     ],
+     [
+      0.2055,
+      0.573
+     ],
+     [
+      0.3475,
+      0.4132
+     ],
+     [
+      0.4942,
+      0.3108
+     ],
+     [
+      0.697,
+      0.2262
+     ],
+     [
+      0.847,
+      0.1882
+     ]
+    ],
+    "s": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0977,
+      0.1047
+     ],
+     [
+      0.2013,
+      0.2442
+     ],
+     [
+      0.3508,
+      0.4496
+     ],
+     [
+      0.5086,
+      0.5698
+     ],
+     [
+      0.7015,
+      0.7403
+     ],
+     [
+      0.8588,
+      0.9031
+     ],
+     [
+      0.9999,
+      1.0
+     ]
+    ]
+   },
+   "2": {
+    "points": [
+     [
+      0.0,
+      2.3308,
+      0.0
+     ],
+     [
+      0.0978,
+      1.9354,
+      0.2273
+     ],
+     [
+      0.2012,
+      1.869,
+      0.4871
+     ],
+     [
+      0.3508,
+      1.9827,
+      0.7247
+     ],
+     [
+      0.5087,
+      2.1483,
+      0.8766
+     ],
+     [
+      0.7014,
+      2.2675,
+      0.9566
+     ],
+     [
+      0.8588,
+      2.3262,
+      0.99
+     ],
+     [
+      1.0,
+      2.3681,
+      1.0
+     ]
+    ],
+    "capture": [
+     [
+      0.1011,
+      0.8271
+     ],
+     [
+      0.2055,
+      0.7364
+     ],
+     [
+      0.3475,
+      0.6277
+     ],
+     [
+      0.4942,
+      0.5338
+     ],
+     [
+      0.6969,
+      0.4234
+     ],
+     [
+      0.8471,
+      0.3633
+     ]
+    ]
+   }
+  }
+ },
+ "split_unsure": {
+  "threshold": 0.1,
+  "_source": "record 29, '\u5c42\u5916\u7684\u7c89\u6846' (\u4e00\u53f0\u673a\u5668\u7684\u51fa\u6599\u88ab\u51e0\u53ea\u722a\u5b50\u5206): the game splits a machine's output among its output inserters about evenly, by whoever is ready, not by need (379f4826: copper-cable m2 3/s, its two output inserters 1.501 / 1.501, the LP at least 1.747 for one). A machine is flagged when its output inserters' LP flows differ (max - min) by more than threshold x the machine's output. No rate change. Test: the most even split the LP allows at the best rate (min of max - min over the machine's output inserters)."
+ },
+ "_v4": "v4 = v3 + pick_density (blended rate where the far lane also carries the item, with at least the near share q; capture cap where it does not and the miss can leave at an output; rho read by walking the belt from full inputs; fixed-point iteration from v3's solution, v3's near-first MILP only as the start) + split_unsure (a flag, no rate change). Frozen as tag flow-model-v4."
+}

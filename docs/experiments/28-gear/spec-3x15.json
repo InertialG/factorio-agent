@@ -1,0 +1,4 @@
+{"task": "docs/experiments/28-gear", "machine": "assembling-machine-1", "recipe": "iron-gear-wheel",
+ "inputs": [{"tile": [0, 1], "direction": "E", "item": "iron-plate"}, {"tile": [0, 13], "direction": "E", "item": "iron-plate"}],
+ "outputs": [{"tile": [23, 7], "direction": "E"}],
+ "power": [2, 0]}

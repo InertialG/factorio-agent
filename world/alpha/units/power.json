@@ -1,0 +1,186 @@
+{
+ "deployed": "2026-11-08T14:40:41Z",
+ "family": "power/steam",
+ "meta": {
+  "blueprint_sha": "26aa5f8ca0701098",
+  "params": {
+   "belt": "transport-belt",
+   "boiler": "boiler",
+   "demand_w": 1707200.0,
+   "engine": "steam-engine",
+   "fuel": "coal",
+   "headroom": 0.1,
+   "inserter": "inserter",
+   "pipe": "pipe",
+   "pole": "small-electric-pole",
+   "pump": "offshore-pump"
+  },
+  "ports": [
+   {
+    "direction": 4,
+    "kind": "item",
+    "lane": "both",
+    "link": "coal>power",
+    "material": "coal",
+    "min_rate": 0.4268,
+    "port": "power#0",
+    "rate": 0.9,
+    "role": "input",
+    "tile": [
+     44,
+     -14
+    ]
+   }
+  ],
+  "product": "automation-science-pack",
+  "rate": 0.5
+ },
+ "name": "power",
+ "placements": [
+  {
+   "direction": 8,
+   "name": "boiler",
+   "position": [
+    48.5,
+    -11.0
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "steam-engine",
+   "position": [
+    48.5,
+    -7.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "steam-engine",
+   "position": [
+    48.5,
+    -2.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "inserter",
+   "position": [
+    48.5,
+    -12.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "boiler",
+   "position": [
+    44.5,
+    -11.0
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "steam-engine",
+   "position": [
+    44.5,
+    -7.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "steam-engine",
+   "position": [
+    44.5,
+    -2.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "inserter",
+   "position": [
+    44.5,
+    -12.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "offshore-pump",
+   "position": [
+    50.5,
+    -11.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "pipe",
+   "position": [
+    46.5,
+    -11.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    48.5,
+    -13.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    47.5,
+    -13.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    46.5,
+    -13.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    45.5,
+    -13.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    44.5,
+    -13.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "small-electric-pole",
+   "position": [
+    46.5,
+    -10.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "small-electric-pole",
+   "position": [
+    46.5,
+    -3.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "small-electric-pole",
+   "position": [
+    46.5,
+    0.5
+   ]
+  }
+ ],
+ "tick": null
+}

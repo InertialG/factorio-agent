@@ -1,0 +1,16 @@
+{
+ "created": "2026-11-08T13:33:28Z",
+ "from_save": null,
+ "map_gen": "ore-map-gen-settings.json",
+ "mods": [
+  "base",
+  "space-age",
+  "quality",
+  "elevated-rails",
+  "recycler"
+ ],
+ "name": "alpha",
+ "plan": "docs/plan-phase11.md",
+ "seed": 1535330025,
+ "udp_port": 34197
+}

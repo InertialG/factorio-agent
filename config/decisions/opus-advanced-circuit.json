@@ -1,0 +1,7 @@
+{
+  "name": "opus-advanced-circuit",
+  "patches": {"iron-ore": "iron-ore@(-66,35)", "copper-ore": "copper-ore@(-2,61)"},
+  "place_costs": {"resource": 4.0},
+  "answered_by": {"who": "claude-opus-5.5 (phase9/blind-advanced-circuit)", "date": "2026-11-05", "given": "docs/experiments/9-blind-advanced-circuit/site-advanced-circuit-0.5.json + config/decisions/README.md; demand corrected to decide.ore_demand (copper-ore 2.5/s, iron-ore 1.0/s) because the question file's demand is red science's (defect A2 in docs/experiments/9-blind-advanced-circuit.md)"},
+  "rationale": "铜是大头（2.5/s，铜线），铁只要 1/s；两种矿都选最近的、彼此相距 36 格的那对：铜 36.7 万（按 2.5/s 约 41 小时）、铁 15.7 万（按 1/s 约 43 小时），足够；远处的大铁矿离铜 186 格，带长不值。铁矿边缘 197 格混矿、铜矿旁 315 格水，所以把 resource 权重提到 4，少压矿。"
+}

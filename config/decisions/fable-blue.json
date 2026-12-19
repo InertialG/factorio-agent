@@ -1,0 +1,15 @@
+{
+  "name": "fable-blue",
+  "patches": {
+    "iron-ore": "iron-ore@(277,234)",
+    "copper-ore": "copper-ore@(127,370)",
+    "coal": "coal@(232,170)"
+  },
+  "place_costs": {"pipe": 4.0},
+  "answered_by": {
+    "who": "Fable 5.1 (phase10/multi)",
+    "date": "2026-11-06",
+    "given": "docs/experiments/10-multi/site-chemical-science-pack-0.5.json + config/decisions/README.md"
+  },
+  "rationale": "The oil field (the only one with enough wells: crude-oil@(336,429)) is 550 tiles from the spawn cluster the default picks, and gas cannot cross that (pipeline extent 320): take the ore patches nearest the field instead (iron 208, copper 211, coal 281 tiles from it; all with millions of ore), so every belt is about 200 tiles, not three of 550. Pipe weight 4: the plastic chain, fed by the refinery's gas and by coal from far away, sits by the refinery (a belt has no length limit, a pipe does)."
+}

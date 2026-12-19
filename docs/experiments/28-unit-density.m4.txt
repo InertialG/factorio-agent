@@ -1,0 +1,288 @@
+{"P": 2, "H": 3, "ug_ends": true, "status": "OPTIMAL", "furnaces": 0, "bound": 0, "tiles_per_furnace": "-"}
+{"P": 3, "H": 3, "ug_ends": true, "status": "OPTIMAL", "furnaces": 0, "bound": 0, "tiles_per_furnace": "-"}
+{"P": 4, "H": 3, "ug_ends": true, "status": "OPTIMAL", "furnaces": 0, "bound": 0, "tiles_per_furnace": "-"}
+{"P": 5, "H": 3, "ug_ends": true, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "15.000"}
+   2##Ll
+   b##rR
+   Llo..
+   lanes: (3, 0)IW:AA (4, 0)OW:AA (3, 1)OE:CA (4, 1)IE:CA (0, 2)IW:AC (1, 2)OW:AC
+{"P": 6, "H": 3, "ug_ends": true, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "9.000"}
+   ##ebrR
+   ##o##o
+   Llb##b
+   lanes: (4, 0)OE:CA (5, 0)IE:CA (0, 2)IW:CA (1, 2)OW:CA
+{"P": 7, "H": 3, "ug_ends": true, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "10.500"}
+   ##r>Reb
+   ##.##oo
+   r>R##eb
+   lanes: (2, 0)OE:CA (3, 0)BE:CA (4, 0)IE:CA (0, 2)OE:CA (1, 2)BE:CA (2, 2)IE:CA
+{"P": 8, "H": 3, "ug_ends": true, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "12.000"}
+   #br>%R6#
+   ###2+o+#
+   o##6r>%R
+   lanes: (2, 0)OE:CA (3, 0)BE:CA (4, 0)TE:CA (5, 0)IE:CA (4, 1)YE:CA (6, 1)XE:AP (4, 2)OE:AP (5, 2)BE:AP (6, 2)SE:AP (7, 2)IE:AP
+{"P": 2, "H": 4, "ug_ends": true, "status": "OPTIMAL", "furnaces": 0, "bound": 0, "tiles_per_furnace": "-"}
+{"P": 3, "H": 4, "ug_ends": true, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "12.000"}
+   <<<
+   .84
+   .##
+   o##
+   lanes: (0, 0)BW:CA (1, 0)BW:CA (2, 0)BW:CA
+{"P": 4, "H": 4, "ug_ends": true, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "16.000"}
+   ..##
+   ..##
+   .o84
+   ..Ll
+   lanes: (2, 3)IW:AC (3, 3)OW:AC
+{"P": 5, "H": 4, "ug_ends": true, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "10.000"}
+   ##o##
+   ##.##
+   84+48
+   lr%RL
+   lanes: (2, 2)XE:AP (0, 3)OW:AC (1, 3)OE:AP (2, 3)SE:AP (3, 3)IE:AP (4, 3)IW:AC
+{"P": 6, "H": 4, "ug_ends": true, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "12.000"}
+   ...rR.
+   Re##er
+   oo####
+   Lleb##
+   lanes: (3, 0)OE:AA (4, 0)IE:AA (0, 1)IE:CA (5, 1)OE:CA (0, 3)IW:CA (1, 3)OW:CA
+{"P": 7, "H": 4, "ug_ends": true, "status": "OPTIMAL", "furnaces": 3, "bound": 3, "tiles_per_furnace": "9.333"}
+   ##2+.##
+   ##L%l##
+   4o##o48
+   R6##6r>
+   lanes: (3, 0)YW:CA (2, 1)IW:CA (3, 1)TW:CA (4, 1)OW:CA (0, 3)IE:CA (5, 3)OE:CA (6, 3)BE:CA
+{"P": 8, "H": 4, "ug_ends": true, "status": "OPTIMAL", "furnaces": 3, "bound": 3, "tiles_per_furnace": "10.667"}
+   r%RrRe##
+   2+4o4o##
+   R####r>>
+   e####6^o
+   lanes: (0, 0)OE:CA (1, 0)TE:CA (2, 0)IE:CA (3, 0)OE:CA (4, 0)IE:CA (1, 1)YE:CA (0, 2)IE:PP (5, 2)OE:PP (6, 2)BE:PP (7, 2)BE:PP (6, 3)BN:PP
+{"P": 2, "H": 5, "ug_ends": true, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "10.000"}
+   ##
+   ##
+   84
+   %>
+   +o
+   lanes: (0, 3)TE:CA (1, 3)BE:CA (0, 4)YE:CA
+{"P": 3, "H": 5, "ug_ends": true, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "15.000"}
+   #.#
+   #.#
+   a.c
+   Rr>
+   Ror
+   lanes: (0, 3)IE:PC (1, 3)OE:PC (2, 3)BE:PC (0, 4)IE:CA (2, 4)OE:CA
+{"P": 4, "H": 5, "ug_ends": true, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "10.000"}
+   lL<<
+   oL<l
+   a44a
+   ####
+   ####
+   lanes: (0, 0)OW:PA (1, 0)IW:PA (2, 0)BW:PA (3, 0)BW:PA (1, 1)IW:CA (2, 1)BW:CA (3, 1)OW:CA
+{"P": 5, "H": 5, "ug_ends": true, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "12.500"}
+   #erR#
+   #bLl#
+   .Llco
+   .o##.
+   l2##L
+   lanes: (2, 0)OE:CA (3, 0)IE:CA (2, 1)IW:AA (3, 1)OW:AA (1, 2)IW:PC (2, 2)OW:PC (0, 4)OW:AA (4, 4)IW:AA
+{"P": 6, "H": 5, "ug_ends": true, "status": "OPTIMAL", "furnaces": 4, "bound": 4, "tiles_per_furnace": "7.500"}
+   Lleb##
+   48####
+   ####oo
+   ##84##
+   berR##
+   lanes: (0, 0)IW:CA (1, 0)OW:CA (2, 4)OE:CA (3, 4)IE:CA
+{"P": 7, "H": 5, "ug_ends": true, "status": "OPTIMAL", "furnaces": 4, "bound": 4, "tiles_per_furnace": "8.750"}
+   lb##bL<
+   8.####4
+   #..o###
+   #o##84#
+   eb##r>R
+   lanes: (0, 0)OW:CA (5, 0)IW:CA (6, 0)BW:CA (4, 4)OE:CA (5, 4)BE:CA (6, 4)IE:CA
+{"P": 8, "H": 5, "ug_ends": true, "status": "OPTIMAL", "furnaces": 4, "bound": 4, "tiles_per_furnace": "10.000"}
+   #ebL<<l#
+   #.o#####
+   .o.####o
+   #..4848#
+   #ebrRrR#
+   lanes: (3, 0)IW:CA (4, 0)BW:CA (5, 0)BW:CA (6, 0)OW:CA (3, 4)OE:CA (4, 4)IE:CA (5, 4)OE:CA (6, 4)IE:CA
+{"P": 2, "H": 6, "ug_ends": true, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "12.000"}
+   o.
+   rR
+   84
+   ##
+   ##
+   ..
+   lanes: (0, 1)OE:AC (1, 1)IE:AC
+{"P": 3, "H": 6, "ug_ends": true, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "18.000"}
+   >Rr
+   v<<
+   <c^
+   .ca
+   o##
+   .##
+   lanes: (0, 0)BE:PC (1, 0)IE:PC (2, 0)OE:PC (0, 1)BS:AA (1, 1)BW:AA (2, 1)BW:AA (0, 2)BW:AA (2, 2)BN:AA
+{"P": 4, "H": 6, "ug_ends": true, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "12.000"}
+   RLlr
+   ##o4
+   ####
+   ca##
+   Llo4
+   <<lL
+   lanes: (0, 0)IE:AC (1, 0)IW:CA (2, 0)OW:CA (3, 0)OE:AC (0, 4)IW:AA (1, 4)OW:AA (0, 5)BW:AC (1, 5)BW:AC (2, 5)OW:AC (3, 5)IW:AC
+{"P": 5, "H": 6, "ug_ends": true, "status": "OPTIMAL", "furnaces": 3, "bound": 3, "tiles_per_furnace": "10.000"}
+   ...##
+   2Ll##
+   #..o#
+   #acc#
+   4##o8
+   l##L<
+   lanes: (1, 1)IW:CA (2, 1)OW:CA (0, 5)OW:AC (3, 5)IW:AC (4, 5)BW:AC
+{"P": 6, "H": 6, "ug_ends": true, "status": "OPTIMAL", "furnaces": 4, "bound": 4, "tiles_per_furnace": "9.000"}
+   ######
+   ######
+   ca48oa
+   lorRcL
+   <l##eL
+   eb##rR
+   lanes: (0, 3)OW:PP (2, 3)OE:CA (3, 3)IE:CA (5, 3)IW:PP (0, 4)BW:AC (1, 4)OW:AC (5, 4)IW:AC (4, 5)OE:AP (5, 5)IE:AP
+{"P": 7, "H": 6, "ug_ends": true, "status": "OPTIMAL", "furnaces": 5, "bound": 5, "tiles_per_furnace": "8.400"}
+   >R##eor
+   88####4
+   ###o###
+   ###cac#
+   #8e>ve#
+   #r>^>R#
+   lanes: (0, 0)BE:AC (1, 0)IE:AC (6, 0)OE:AC (3, 4)BE:CA (4, 4)BS:CA (1, 5)OE:CA (2, 5)BE:CA (3, 5)BN:CA (4, 5)BE:CA (5, 5)IE:CA
+{"P": 8, "H": 6, "ug_ends": true, "status": "OPTIMAL", "furnaces": 6, "bound": 6, "tiles_per_furnace": "8.000"}
+   lLl2##2L
+   448o##o8
+   ########
+   ########
+   ##o8448o
+   ##er>>R2
+   lanes: (0, 0)OW:CA (1, 0)IW:CA (2, 0)OW:CA (7, 0)IW:CA (3, 5)OE:CA (4, 5)BE:CA (5, 5)BE:CA (6, 5)IE:CA
+{"P": 2, "H": 7, "ug_ends": true, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "14.000"}
+   ..
+   o.
+   lL
+   o.
+   ca
+   ##
+   ##
+   lanes: (0, 2)OW:CA (1, 2)IW:CA
+{"P": 3, "H": 7, "ug_ends": true, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "10.500"}
+   .Ll
+   ##o
+   ##a
+   #c#
+   #a#
+   rR8
+   oLl
+   lanes: (1, 0)IW:AA (2, 0)OW:AA (0, 5)OE:PP (1, 5)IE:PP (1, 6)IW:AC (2, 6)OW:AC
+{"P": 4, "H": 7, "ug_ends": true, "status": "OPTIMAL", "furnaces": 3, "bound": 3, "tiles_per_furnace": "9.333"}
+   ####
+   ####
+   .88c
+   crRo
+   <l4L
+   ^2##
+   ^<##
+   lanes: (1, 3)OE:CA (2, 3)IE:CA (0, 4)BW:PC (1, 4)OW:PC (3, 4)IW:PC (0, 5)BN:PP (0, 6)BN:PP (1, 6)BW:PP
+{"P": 5, "H": 7, "ug_ends": true, "status": "OPTIMAL", "furnaces": 4, "bound": 4, "tiles_per_furnace": "8.750"}
+   ###.#
+   ###o#
+   a8c##
+   c+6##
+   L%loc
+   rR##b
+   R6##r
+   lanes: (1, 3)YW:AC (0, 4)IW:AC (1, 4)TW:AC (2, 4)OW:AC (0, 5)OE:PP (1, 5)IE:PP (0, 6)IE:CA (4, 6)OE:CA
+{"P": 6, "H": 7, "ug_ends": true, "status": "OPTIMAL", "furnaces": 5, "bound": 5, "tiles_per_furnace": "8.400"}
+   l##ebL
+   4##Ll8
+   ###.o#
+   ###ac#
+   .ca##.
+   #oo###
+   #rReb#
+   lanes: (0, 0)OW:CA (5, 0)IW:CA (3, 1)IW:CA (4, 1)OW:CA (1, 6)OE:CA (2, 6)IE:CA
+{"P": 7, "H": 7, "ug_ends": true, "status": "OPTIMAL", "furnaces": 6, "bound": 6, "tiles_per_furnace": "8.167"}
+   L<l##eb
+   o84####
+   a######
+   #####c#
+   #o.c8a#
+   ##bov<8
+   ##2L<^l
+   lanes: (0, 0)IW:CA (1, 0)BW:CA (2, 0)OW:CA (4, 5)BS:AC (5, 5)BW:AC (3, 6)IW:AC (4, 6)BW:AC (5, 6)BN:AC (6, 6)OW:AC
+{"P": 8, "H": 7, "ug_ends": true, "status": "FEASIBLE", "furnaces": 6, "bound": 8, "tiles_per_furnace": "9.333"}
+   2##eL<<l
+   o##o.848
+   r>>R####
+   8484####
+   ####a.oo
+   ####.o##
+   eL<<l2##
+   lanes: (4, 0)IW:CA (5, 0)BW:CA (6, 0)BW:CA (7, 0)OW:CA (0, 2)OE:AC (1, 2)BE:AC (2, 2)BE:AC (3, 2)IE:AC (1, 6)IW:CA (2, 6)BW:CA (3, 6)BW:CA (4, 6)OW:CA
+{"P": 2, "H": 8, "ug_ends": true, "status": "OPTIMAL", "furnaces": 1, "bound": 1, "tiles_per_furnace": "16.000"}
+   ..
+   ..
+   +o
+   %<
+   c8
+   ##
+   ##
+   ..
+   lanes: (0, 2)YW:CA (0, 3)TW:CA (1, 3)BW:CA
+{"P": 3, "H": 8, "ug_ends": true, "status": "OPTIMAL", "furnaces": 2, "bound": 2, "tiles_per_furnace": "12.000"}
+   o##
+   o##
+   +c8
+   %Rr
+   .rR
+   .8c
+   .##
+   o##
+   lanes: (0, 2)XE:AC (0, 3)SE:AC (1, 3)IE:AC (2, 3)OE:AC (1, 4)OE:PA (2, 4)IE:PA
+{"P": 4, "H": 8, "ug_ends": true, "status": "OPTIMAL", "furnaces": 4, "bound": 4, "tiles_per_furnace": "8.000"}
+   rR##
+   48##
+   ##ca
+   ##.o
+   rRLl
+   8844
+   ####
+   ####
+   lanes: (0, 0)OE:AC (1, 0)IE:AC (0, 4)OE:PC (1, 4)IE:PC (2, 4)IW:AC (3, 4)OW:AC
+{"P": 5, "H": 8, "ug_ends": true, "status": "OPTIMAL", "furnaces": 5, "bound": 5, "tiles_per_furnace": "8.000"}
+   rRb##
+   Ll2##
+   cco##
+   a####
+   ###c#
+   #o4a#
+   #erR#
+   #brR#
+   lanes: (0, 0)OE:CA (1, 0)IE:CA (0, 1)IW:CP (1, 1)OW:CP (2, 6)OE:CA (3, 6)IE:CA (2, 7)OE:CA (3, 7)IE:CA
+{"P": 6, "H": 8, "ug_ends": true, "status": "OPTIMAL", "furnaces": 6, "bound": 6, "tiles_per_furnace": "8.000"}
+   ######
+   ######
+   R44ar>
+   arRoac
+   coLlac
+   Ra84r>
+   ######
+   ######
+   lanes: (0, 2)IE:AC (4, 2)OE:AC (5, 2)BE:AC (1, 3)OE:PA (2, 3)IE:PA (2, 4)IW:CA (3, 4)OW:CA (0, 5)IE:CA (4, 5)OE:CA (5, 5)BE:CA
+{"P": 7, "H": 8, "ug_ends": true, "status": "FEASIBLE", "furnaces": 7, "bound": 8, "tiles_per_furnace": "8.000"}
+   oe##L<l
+   ####448
+   ##a####
+   84o####
+   r>Rbe##
+   4o4co##
+   ###6v2#
+   ###L<l#
+   lanes: (4, 0)IW:CA (5, 0)BW:CA (6, 0)OW:CA (0, 4)OE:CA (1, 4)BE:CA (2, 4)IE:CA (4, 6)BS:PP (3, 7)IW:AP (4, 7)BW:AP (5, 7)OW:AP

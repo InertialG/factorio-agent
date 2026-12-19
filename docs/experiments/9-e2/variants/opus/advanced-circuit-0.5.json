@@ -1,0 +1,23 @@
+{
+  "name": "e2-opus-circuit2-0.5",
+  "family": "direct-chain",
+  "base": {"recipe": "advanced-circuit", "target_rate": 0.5, "backend": "cpsat", "time_limit": 60, "belt_inputs": [], "type_rank": "fewest"},
+  "variants": [
+    {"name": "a1-136x1-reach", "params": {"members": ["1:3:6 x1 reach"]},
+     "note": "机器最少（10 台，k=1，只有上道型）；电缆每周期占一道黄带 0.667、电路供需 1.0/1.0 正好相等，reach 只有黄带，道可能偏满；排除全部超产族（2:3:7、2:4:8、2:4:9、2:5:10–12 x1，1:2:4、1:3:5 x2：12–19 台，富余 0.17–1.0）"},
+    {"name": "a2-136x1-nounder", "params": {"members": ["1:3:6 x1 no-underground"]},
+     "note": "同一类型放宽：快带上电缆只占 0.333 道，解除 reach 级黄带 0.667 道的压力"},
+    {"name": "a3-112x3-reach", "params": {"period_types": ["1:1:2 x3"], "levels": ["reach"]},
+     "note": "12 台、每周期只有 4 台，direct 与上道都开；直插时电缆机供电路机加 2 台高级电路机共 3 个消费者（max_consumers=4 以内），预计首解最快"},
+    {"name": "a4-112x3-nounder", "params": {"period_types": ["1:1:2 x3"], "levels": ["no-underground"]},
+     "note": "1:1:2 x3 放宽一级，看面积能否更小"},
+    {"name": "a5-123x2-reach", "params": {"period_types": ["1:2:3 x2"], "levels": ["reach"]},
+     "note": "同为 12 台的另一种拆法（每周期 6 台、电路富余 1.0、电缆 0.6），与 1:1:2 x3 比面积；排除 1:1:1 x6（18 台，电路机供 6.0 需 1.0）"},
+    {"name": "open-fewest", "params": {},
+     "note": "放开对照：全部 16 个类型、全部级别，type_rank=fewest"},
+    {"name": "open-plans", "params": {"type_rank": "plans"},
+     "note": "放开对照：全部类型、全部级别，默认 plans 序"}
+  ],
+  "rank": "fewest",
+  "asked_by": {"who": "opus", "date": "2026-11-05", "question": "高级电路 0.5/s（从未特征化，电路与电缆在链内）：10 台单周期能不能解出来，解不出时 12 台的两种拆法哪个面积小，限制成员是否命中放开对照？"}
+}

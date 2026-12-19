@@ -1,0 +1,82 @@
+{
+ "deployed": "2026-11-08T14:40:41Z",
+ "family": "anchor/mining-patch",
+ "meta": {
+  "blueprint_sha": "26aa5f8ca0701098",
+  "params": {
+   "allow_mixed": false,
+   "axis": "x",
+   "belt": "transport-belt",
+   "drill": "electric-mining-drill",
+   "flow": "+",
+   "max_belt_rate": 1.0,
+   "max_belts": 1,
+   "min_ore_amount_per_drill": 7200,
+   "min_ore_tiles_per_drill": 1,
+   "pole": "small-electric-pole",
+   "resource": "iron-ore"
+  },
+  "ports": [
+   {
+    "depletion_s_lower_bound": 8301.0,
+    "direction": null,
+    "initial": 1.0,
+    "kind": "item",
+    "lane": "both",
+    "link": "iron-ore",
+    "material": "iron-ore",
+    "note": "position not recovered (unit does not regenerate identically)",
+    "port": "iron-mine#0",
+    "role": "output",
+    "sink": null,
+    "tile": null
+   }
+  ],
+  "product": "automation-science-pack",
+  "rate": 0.5
+ },
+ "name": "iron-mine",
+ "placements": [
+  {
+   "direction": 0,
+   "name": "electric-mining-drill",
+   "position": [
+    51.5,
+    58.5
+   ]
+  },
+  {
+   "direction": 8,
+   "name": "electric-mining-drill",
+   "position": [
+    52.5,
+    54.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    51.5,
+    56.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    52.5,
+    56.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "small-electric-pole",
+   "position": [
+    49.5,
+    55.5
+   ]
+  }
+ ],
+ "tick": null
+}

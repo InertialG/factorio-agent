@@ -1,0 +1,104 @@
+{
+  "name": "blue-site",
+  "family": "site",
+  "base": {
+    "terrain": "config/terrain/ore-map-r600.json.gz",
+    "product": "chemical-science-pack",
+    "rate": 0.5,
+    "resources": [
+      "iron-ore",
+      "copper-ore",
+      "coal",
+      "crude-oil"
+    ],
+    "power": "steam",
+    "water": "pump",
+    "chains": {
+      "chemical-science-pack": {
+        "machine": "assembling-machine-2",
+        "belt_inputs": [
+          "engine-unit",
+          "advanced-circuit"
+        ],
+        "members": [
+          "4 x2 reach"
+        ]
+      },
+      "advanced-circuit": {
+        "machine": "assembling-machine-2",
+        "members": [
+          "1:3:6 x1 lanes=electronic-circuit+copper-cable reach"
+        ]
+      },
+      "engine-unit": {
+        "machine": "assembling-machine-2",
+        "members": [
+          "1:1:7 x1 reach"
+        ]
+      }
+    }
+  },
+  "variants": [
+    {
+      "name": "rate=0.55;decisions=fable-blue",
+      "params": {
+        "rate": 0.55,
+        "decisions": "config/decisions/fable-blue.json",
+        "chains": {
+          "chemical-science-pack": {
+            "machine": "assembling-machine-2",
+            "belt_inputs": [
+              "engine-unit",
+              "advanced-circuit"
+            ],
+            "type_rank": "fewest"
+          },
+          "advanced-circuit": {
+            "machine": "assembling-machine-2",
+            "type_rank": "fewest"
+          },
+          "engine-unit": {
+            "machine": "assembling-machine-2",
+            "type_rank": "fewest"
+          }
+        }
+      },
+      "note": "10% headroom: every chain of the 0.5/s member is sized exactly to 0.5/s (8 AM2 science machines x 0.0625), so its measurement sits on 0.5 +- the 32 s craft quantization of the window; planning for 0.55 (chains open, unit-level fewest) gives the measured rate room above 0.5"
+    }
+  ],
+  "grid": {
+    "decisions": [
+      {
+        "name": "default",
+        "value": null
+      },
+      {
+        "name": "fable-blue",
+        "value": "config/decisions/fable-blue.json"
+      }
+    ]
+  },
+  "rank": "compact",
+  "asked_by": {
+    "who": "Fable 5.1 (phase10/multi)",
+    "date": "2026-11-06",
+    "question": "蓝瓶 0.5/s 整站（plan-phase10 10D）：油田 -> 3 台炼油厂 -> 石油气一张管网分给塑料与硫两条化工厂链、海水泵供硫的水、铁板一列分给引擎链 / 高级电路链 / 钢列、煤矿经分离器供三条列 + 塑料 + 电厂（蒸汽电厂按需求定台数），只剩成品汇一个夹具。链参数指向表行：化学包 blue-chain 4x2-reach 9fa297deda56d8af，高级电路 blue-advanced-circuit-chain single-lanes-reach c512fd865a0dacd3，引擎 engine-chain am2-single-reach a0e7cab061a00ec3。答案：默认（离出生点最近的一组矿，油田 550 格外）对 fable-blue（油田旁的一组矿，管道权重 4）；加一个 0.55/s 成员（10% 余量，链放开取 fewest）：0.5/s 成员每条链都正好 0.5/s，实测落在 0.5 ± 窗口的整次制作量化上"
+  },
+  "chosen": {
+    "variant": "rate=0.55;decisions=fable-blue",
+    "blueprint_sha": "389cbf041a539607",
+    "table": "compare/blue-site.jsonl",
+    "question": "蓝瓶 0.5/s 整站（plan-phase10 10D）：油田 -> 3 台炼油厂 -> 石油气一张管网分给塑料与硫两条化工厂链、海水泵供硫的水、铁板一列分给引擎链 / 高级电路链 / 钢列、煤矿经分离器供三条列 + 塑料 + 电厂（蒸汽电厂按需求定台数），只剩成品汇一个夹具。链参数指向表行：化学包 blue-chain 4x2-reach 9fa297deda56d8af，高级电路 blue-advanced-circuit-chain single-lanes-reach c512fd865a0dacd3，引擎 engine-chain am2-single-reach a0e7cab061a00ec3。答案：默认（离出生点最近的一组矿，油田 550 格外）对 fable-blue（油田旁的一组矿，管道权重 4）；加一个 0.55/s 成员（10% 余量，链放开取 fewest）：0.5/s 成员每条链都正好 0.5/s，实测落在 0.5 ± 窗口的整次制作量化上",
+    "rank": 2,
+    "key": [
+      118560,
+      231,
+      209,
+      null
+    ],
+    "measured_rate": 0.5666666666666667,
+    "by": "main session (phase 10 merge)",
+    "date": "2026-11-07",
+    "why": "同一成员；10G 合并后重跑，链的平手解按完成顺序换了排法（键相同），站点 sha 随之变，实测 0.5667/s 达标，选择不变只重指行"
+  }
+}

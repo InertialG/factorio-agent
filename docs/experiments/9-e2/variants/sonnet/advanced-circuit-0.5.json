@@ -1,0 +1,91 @@
+{
+  "name": "advanced-circuit-0.5",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "advanced-circuit",
+    "target_rate": 0.5,
+    "backend": "cpsat",
+    "time_limit": 60,
+    "type_rank": "fewest"
+  },
+  "variants": [
+    {
+      "name": "x1-10-reach",
+      "params": {
+        "members": [
+          "1:3:6 x1 reach"
+        ]
+      },
+      "note": "机器最少（10 台）、over_target=0，只有一种上道型：电路板与铜缆上道，铜缆占道 0.667（黄带），负载最重，是 reach 能否出解的检验"
+    },
+    {
+      "name": "x1-10-nounder",
+      "params": {
+        "period_types": [
+          "1:3:6 x1"
+        ],
+        "levels": [
+          "no-underground"
+        ]
+      },
+      "note": "同类型换宽一级：快带把铜缆占道降到 0.333"
+    },
+    {
+      "name": "x2-12-reach",
+      "params": {
+        "period_types": [
+          "1:2:3 x2"
+        ],
+        "levels": [
+          "reach"
+        ]
+      },
+      "note": "拆成 2 个 6 台周期，共 12 台、over_target=0；铜缆每周期占道 0.333（上道型）或机器到机器（直插型），直插与上道都开"
+    },
+    {
+      "name": "x3-12-reach",
+      "params": {
+        "period_types": [
+          "1:1:2 x3"
+        ],
+        "levels": [
+          "reach"
+        ]
+      },
+      "note": "每周期 4 台的 3 拆分，共 12 台，铜缆富余仅 0.2（5.0 需求 / 6.0 供给）；周期最小的 12 台方案"
+    },
+    {
+      "name": "x6-18-direct-reach",
+      "params": {
+        "members": [
+          "1:1:1 x6 direct reach"
+        ]
+      },
+      "note": "每周期 3 台、铜缆富余 1.4 的最小周期，共 18 台；过度拆分的保底，相对 10 台多 8 台"
+    },
+    {
+      "name": "x2-12-nounder",
+      "params": {
+        "period_types": [
+          "1:2:3 x2",
+          "1:1:2 x3"
+        ],
+        "levels": [
+          "no-underground"
+        ]
+      },
+      "note": "12 台两族换宽一级，防 reach 在铜/铁/塑料三种原料带 + 成品带下无解"
+    },
+    {
+      "name": "open-all",
+      "params": {},
+      "note": "放开对照：全部类型、全部级别，type_rank=fewest"
+    }
+  ],
+  "rank": "fewest",
+  "asked_by": {
+    "who": "sonnet",
+    "date": "2026-11-05",
+    "question": "高级电路 0.5/s（从未特征化）：10 台单周期与 12 台拆分各在窄级别下能否出解，排除 over_target>0 的整族后放开对照有没有更好的？"
+  }
+}

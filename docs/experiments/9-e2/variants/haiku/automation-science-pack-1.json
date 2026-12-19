@@ -1,0 +1,22 @@
+{
+  "name": "haiku-automation-science-pack-1",
+  "family": "direct-chain",
+  "base": {"recipe": "automation-science-pack", "target_rate": 1.0, "backend": "cpsat", "time_limit": 60, "belt_inputs": []},
+  "variants": [
+    {"name": "fewest-11-reach", "params": {"period_types": ["1:10 x1 lanes=iron-gear-wheel"], "levels": ["reach"]},
+     "note": "11 台、k=1，精确产率里机器最少的类型（事实 types[0]）；齿轮上道，只需一台齿轮机。reach 级：全部类型 min_reach_without_undergrounds=1 且 decided，几何上不需要地下带，先取最窄调色板做首解。"},
+    {"name": "lanes-12-x2-reach", "params": {"period_types": ["1:5 x2 lanes=iron-gear-wheel"], "levels": ["reach"]},
+     "note": "12 台、k=2，精确产率里第二少（types[1]），与 fewest-11 只差一台机器却多一个周期；取它看 k=2 的面积能否胜过 k=1。reach 级理由同上。"},
+    {"name": "direct-15-x5-reach", "params": {"period_types": ["1:2 x5 direct"], "levels": ["reach"]},
+     "note": "15 台、k=5，直插（齿轮机直接喂包机，不占带）。与下一个成员同比例同台数，只差齿轮走不走带；取直插一个检验\"齿轮不上道\"在 1/s 下是否更省事。"},
+    {"name": "lanes-15-x5-reach", "params": {"period_types": ["1:2 x5 lanes=iron-gear-wheel"], "levels": ["reach"]},
+     "note": "15 台、k=5，同比例齿轮上道（types[6]）；与 direct-15-x5 成对，看齿轮上道是否影响首解与面积。"},
+    {"name": "exact-4-types-no-underground", "params": {"period_types": ["1:10 x1 lanes=iron-gear-wheel", "1:5 x2 lanes=iron-gear-wheel", "1:2 x5 direct", "1:2 x5 lanes=iron-gear-wheel"], "levels": ["reach", "no-underground"], "type_rank": "fewest"},
+     "note": "精确产率的四个类型（排除 1:1 x10 两型，20 台，为 11 台的 1.8 倍，k 为全表最大），reach 与 no-underground 两级，按单元 fewest 比。排除理由：机器数是唯一可证的量，20 台的类型不会赢任何 fewest 比较。"},
+    {"name": "fewest-11-full", "params": {"period_types": ["1:10 x1 lanes=iron-gear-wheel"], "levels": ["full"]},
+     "note": "fewest-11-reach 的同一类型放在 full 级：检验窄调色板是否丢了解（梯子另一端）。"},
+    {"name": "open-all-fewest", "params": {"type_rank": "fewest"}, "note": "放开对照：全类型、全级别，按单元 fewest 比。用来检验上面排除的超产类型（rate 1.2–1.8 > 1.0）与 1:1 x10 两型是否被证明更好。"}
+  ],
+  "rank": "fewest",
+  "asked_by": {"who": "haiku", "date": "2026-11-05", "question": "红瓶 1/s：在精确产率、机器最少的几个类型里，哪一个单元（台数、k、带与齿轮布局）按 fewest 比最好，窄调色板是否够用？"}
+}

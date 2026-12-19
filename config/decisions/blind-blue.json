@@ -1,0 +1,18 @@
+{
+  "name": "blind-blue",
+  "patches": {
+    "crude-oil": "crude-oil@(336,429)",
+    "iron-ore": "iron-ore@(277,234)",
+    "copper-ore": "copper-ore@(127,370)",
+    "coal": "coal@(232,170)"
+  },
+  "place_costs": {
+    "pipe": 4.0
+  },
+  "answered_by": {
+    "who": "Fable 5.1 (phase10/blind 10F, fresh session)",
+    "date": "2026-11-06",
+    "given": "docs/experiments/10-blind/blue-site-q-r600.json + config/decisions/README.md"
+  },
+  "rationale": "油田只有一个选择有意义：最近的 crude-oil@(336,429)（6 口井、两台抽油机就 50/s ≥ 41.7/s 需求，45 格内 119 格水给海水泵），离出生点 557 格；默认那组最近矿离油田 658–740 格，管道一段超过 pipeline extent 就不流，而且默认铁矿 iron-ore@(-66,35) 在需求 6/s 下只铺得出 4.5/s 的钻机（问题文件 mining_at_demand.belt_rate），不够。所以取油田旁的一组：铁 iron-ore@(277,234)（离油田 201、离煤 53，12 台钻 6/s，首台采空 7687 s 在窗口外）、铜 copper-ore@(127,370)（离油田 188，1143 格 536 万，8 台钻 4/s）、煤 coal@(232,170)（离铁 53、离油田 307，7 台钻 3.5/s ≥ 3.08/s 需求）。管道权重 4：化工厂（塑料、硫）既吃气又吃带，按 README 贴着炼油厂放。"
+}

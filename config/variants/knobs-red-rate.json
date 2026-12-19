@@ -1,0 +1,83 @@
+{
+  "name": "knobs-red-rate",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "automation-science-pack",
+    "target_rate": 1.0,
+    "backend": "cpsat",
+    "time_limit": 60
+  },
+  "variants": [
+    {
+      "name": "machines-15@0.5",
+      "params": {
+        "max_machines": 15,
+        "target_rate": 0.5
+      },
+      "note": "机器数上限 15 下的最大产率"
+    },
+    {
+      "name": "machines-15@1",
+      "params": {
+        "max_machines": 15,
+        "target_rate": 1.0
+      },
+      "note": "机器数上限 15 下的最大产率"
+    },
+    {
+      "name": "machines-15@1.5",
+      "params": {
+        "max_machines": 15,
+        "target_rate": 1.5
+      },
+      "note": "机器数上限 15 下的最大产率"
+    },
+    {
+      "name": "machines-15@2",
+      "params": {
+        "max_machines": 15,
+        "target_rate": 2.0
+      },
+      "note": "机器数上限 15 下的最大产率"
+    },
+    {
+      "name": "area-450@0.5",
+      "params": {
+        "max_area": 450,
+        "target_rate": 0.5
+      },
+      "note": "面积预算 450 下的最大产率"
+    },
+    {
+      "name": "area-450@1",
+      "params": {
+        "max_area": 450,
+        "target_rate": 1.0
+      },
+      "note": "面积预算 450 下的最大产率"
+    },
+    {
+      "name": "area-450@1.5",
+      "params": {
+        "max_area": 450,
+        "target_rate": 1.5
+      },
+      "note": "面积预算 450 下的最大产率"
+    },
+    {
+      "name": "area-450@2",
+      "params": {
+        "max_area": 450,
+        "target_rate": 2.0
+      },
+      "note": "面积预算 450 下的最大产率"
+    }
+  ],
+  "rank": "rate",
+  "library_rerank": true,
+  "asked_by": {
+    "who": "claude-fable (phase9/knobs)",
+    "date": "2026-11-05",
+    "question": "红瓶：给定机器数或面积上限，最大可行产率"
+  }
+}

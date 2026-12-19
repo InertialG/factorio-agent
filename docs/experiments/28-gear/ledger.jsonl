@@ -1,0 +1,33 @@
+{"area": 351, "entities": 205, "file": "docs/experiments/28-gear/run-rowstack-351.json", "height": 13, "kind": "judge", "layout_sha": "21175c23ed5d688f", "machines": 17, "n": 1, "ok": true, "rate": 14.996667, "target": 15.0, "width": 27}
+{"area": 312, "entities": 174, "file": "docs/experiments/28-gear/run-rowstack-312-cap090.json", "height": 13, "kind": "judge", "layout_sha": "b2c563a68599fc0a", "machines": 16, "n": 2, "ok": false, "rate": 14.691667, "target": 15.0, "width": 24}
+{"area": 325, "entities": 191, "file": "docs/experiments/28-gear/run-rowstack-w25-cap089.json", "height": 13, "kind": "judge", "layout_sha": "bdafcbd69ac1eda8", "machines": 16, "n": 3, "ok": false, "rate": 14.778333, "target": 15.0, "width": 25}
+{"area": 338, "entities": 196, "file": "docs/experiments/28-gear/run-rowstack-w26-cap089.json", "height": 13, "kind": "judge", "layout_sha": "f495f67e10fe21aa", "machines": 16, "n": 4, "ok": false, "rate": 14.833333, "target": 15.0, "width": 26}
+{"area": 325, "entities": 195, "file": "docs/experiments/28-gear/shape-check/split-15-325.json", "height": 13, "kind": "judge", "layout_sha": "091c2f4d63f582d3", "machines": 16, "n": 5, "ok": true, "rate": 14.946667, "target": 15.0, "width": 25}
+{"file": "docs/experiments/28-gear/shape-check/split-15-325.json", "kind": "flow-probe", "layout_sha": "091c2f4d63f582d3", "n": 6, "ok": true, "rate": 14.948333, "target": 15.0}
+{"file": "docs/experiments/28-gear/shape-check/split-15-325.json", "kind": "flow-probe", "layout_sha": "091c2f4d63f582d3", "n": 7, "ok": true, "rate": 14.946667, "target": 15.0}
+{"file": "docs/experiments/28-gear/shape-check/split-15-325.json", "kind": "flow-probe", "layout_sha": "091c2f4d63f582d3", "n": 8, "ok": true, "rate": 14.948333, "target": 15.0}
+{"area": 10, "entities": 10, "file": "docs/experiments/29-flow-model/submission-belt-only.json", "height": 1, "kind": "judge", "layout_sha": "a47ef058c40f2832", "machines": 0, "n": 9, "ok": false, "rate": 0.0, "target": 15.0, "width": 10}
+{"file": "docs/experiments/29-flow-model/submission-belt-only.json", "kind": "flow-probe", "layout_sha": "a47ef058c40f2832", "n": 10, "ok": false, "rate": 0.0, "target": 15.0}
+{"file": "docs/experiments/28-gear/run-rowstack-w25-cap089.json", "kind": "flow-probe", "layout_sha": "bdafcbd69ac1eda8", "n": 11, "ok": false, "rate": 14.778333, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-4ca3e2b6.json", "kind": "flow-probe", "layout_sha": "4ca3e2b6cbc5ab07", "n": 12, "ok": true, "rate": 14.966667, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-4ca3e2b6.json", "kind": "flow-probe", "layout_sha": "4ca3e2b6cbc5ab07", "n": 13, "ok": true, "rate": 14.965, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-9ae7f442.json", "kind": "flow-probe", "layout_sha": "9ae7f44263d7daf1", "n": 14, "ok": false, "rate": 14.69, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-9ae7f442.json", "kind": "flow-probe", "layout_sha": "9ae7f44263d7daf1", "n": 15, "ok": false, "rate": 14.69, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-95d63b09.json", "kind": "flow-probe", "layout_sha": "95d63b09e055300a", "n": 16, "ok": false, "rate": 14.36, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-95d63b09.json", "kind": "flow-probe", "layout_sha": "95d63b09e055300a", "n": 17, "ok": false, "rate": 14.361667, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-af59798c.json", "kind": "flow-probe", "layout_sha": "af59798cce2f7f1c", "n": 18, "ok": false, "rate": 14.638333, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-af59798c.json", "kind": "flow-probe", "layout_sha": "af59798cce2f7f1c", "n": 19, "ok": false, "rate": 14.628333, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-a8da72c7.json", "kind": "flow-probe", "layout_sha": "a8da72c7e2e1821d", "n": 20, "ok": true, "rate": 15.0, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-a8da72c7.json", "kind": "flow-probe", "layout_sha": "a8da72c7e2e1821d", "n": 21, "ok": true, "rate": 15.0, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-28ae42ff.json", "kind": "flow-probe", "layout_sha": "28ae42ff299ebdf1", "n": 22, "ok": false, "rate": 14.69, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-28ae42ff.json", "kind": "flow-probe", "layout_sha": "28ae42ff299ebdf1", "n": 23, "ok": false, "rate": 14.685, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-0c6d3187.json", "kind": "flow-probe", "layout_sha": "0c6d3187b69ff58c", "n": 24, "ok": true, "rate": 14.923333, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-03141ac4.json", "kind": "flow-probe", "layout_sha": "03141ac47776ccd1", "n": 25, "ok": true, "rate": 14.901667, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-53d35cdb.json", "kind": "flow-probe", "layout_sha": "53d35cdb3a89c5c6", "n": 26, "ok": true, "rate": 15.0, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-cd2e364d.json", "kind": "flow-probe", "layout_sha": "cd2e364d6165cf45", "n": 27, "ok": true, "rate": 14.951667, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-6287d4d4.json", "kind": "flow-probe", "layout_sha": "6287d4d47bbdf8de", "n": 28, "ok": false, "rate": 14.185, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-b79db02d.json", "kind": "flow-probe", "layout_sha": "b79db02d0ad315ba", "n": 29, "ok": false, "rate": 14.5, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-26597b97.json", "kind": "flow-probe", "layout_sha": "26597b97b20d602b", "n": 30, "ok": false, "rate": 14.156667, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-be2062cc.json", "kind": "flow-probe", "layout_sha": "be2062ccf9e37ddc", "n": 31, "ok": false, "rate": 14.353333, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/exam1/layouts/mut-be2062cc.json", "kind": "flow-probe", "layout_sha": "be2062ccf9e37ddc", "n": 32, "ok": false, "rate": 14.355, "target": 15.0}
+{"file": "docs/experiments/29-flow-model/screen/gear-mid-312-a.json", "kind": "flow-probe", "layout_sha": "2981254fc503ed17", "n": 33, "ok": true, "rate": 14.87, "target": 15.0}

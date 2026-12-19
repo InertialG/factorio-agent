@@ -1,0 +1,66 @@
+{
+  "name": "blind-advanced-circuit-chain",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "advanced-circuit",
+    "target_rate": 0.75,
+    "backend": "cpsat",
+    "time_limit": 60
+  },
+  "variants": [
+    {
+      "name": "am2-plans",
+      "params": {
+        "machine": "assembling-machine-2"
+      },
+      "note": "AM2, types in plans() order (question: 1:3:6 x1 lanes, 10 machines, 0.75 exact)"
+    },
+    {
+      "name": "am2-fewest",
+      "params": {
+        "machine": "assembling-machine-2",
+        "type_rank": "fewest"
+      },
+      "note": "AM2, every type solved, unit-level fewest"
+    },
+    {
+      "name": "am3-plans",
+      "params": {
+        "machine": "assembling-machine-3"
+      },
+      "note": "AM3: question's fewest is 1:2:4 x1 direct, 7 machines, 0.83/s"
+    },
+    {
+      "name": "am3-fewest",
+      "params": {
+        "machine": "assembling-machine-3",
+        "type_rank": "fewest"
+      },
+      "note": "AM3, unit-level fewest"
+    }
+  ],
+  "grid": {},
+  "rank": "fewest",
+  "asked_by": {
+    "who": "Fable 5.1 (phase10/blind 10F)",
+    "date": "2026-11-06",
+    "question": "蓝瓶 0.5/s 整站的高级电路链（0.75/s = 0.5 包/s × 3 / 2）用哪台机器、哪种类型排序；按单元 fewest 比；问题文件 docs/experiments/10-blind/advanced-circuit-chain-q.json"
+  },
+  "chosen": {
+    "variant": "am2-plans",
+    "blueprint_sha": "c512fd865a0dacd3",
+    "table": "compare/blind-advanced-circuit-chain.jsonl",
+    "question": "蓝瓶 0.5/s 整站的高级电路链（0.75/s = 0.5 包/s × 3 / 2）用哪台机器、哪种类型排序；按单元 fewest 比；问题文件 docs/experiments/10-blind/advanced-circuit-chain-q.json",
+    "rank": 1,
+    "key": [
+      10,
+      270,
+      8,
+      35
+    ],
+    "measured_rate": null,
+    "by": "Fable 5.1 (phase10/blind 10F)",
+    "date": "2026-11-06",
+    "why": "the only feasible machine: AM3 members time-boxed with no period in any of the 16 types (546 s); AM2 1:3:6 x1, 10 machines, 0.75/s exact"
+  }
+}

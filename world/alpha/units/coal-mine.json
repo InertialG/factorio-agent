@@ -1,0 +1,74 @@
+{
+ "deployed": "2026-11-08T14:40:41Z",
+ "family": "anchor/mining-patch",
+ "meta": {
+  "blueprint_sha": "26aa5f8ca0701098",
+  "params": {
+   "allow_mixed": false,
+   "axis": "x",
+   "belt": "transport-belt",
+   "drill": "electric-mining-drill",
+   "flow": "+",
+   "max_belt_rate": 1.0,
+   "max_belts": 1,
+   "min_ore_amount_per_drill": 7200,
+   "min_ore_tiles_per_drill": 1,
+   "pole": "small-electric-pole",
+   "resource": "coal"
+  },
+  "ports": [
+   {
+    "depletion_s_lower_bound": 27945.0,
+    "direction": null,
+    "initial": 1.0,
+    "kind": "item",
+    "lane": "both",
+    "link": "coal",
+    "material": "coal",
+    "note": "position not recovered (unit does not regenerate identically)",
+    "port": "coal-mine#0",
+    "role": "output",
+    "sink": null,
+    "tile": null
+   }
+  ],
+  "product": "automation-science-pack",
+  "rate": 0.5
+ },
+ "name": "coal-mine",
+ "placements": [
+  {
+   "direction": 8,
+   "name": "electric-mining-drill",
+   "position": [
+    12.5,
+    -50.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "electric-mining-drill",
+   "position": [
+    12.5,
+    -46.5
+   ]
+  },
+  {
+   "direction": 4,
+   "name": "transport-belt",
+   "position": [
+    12.5,
+    -48.5
+   ]
+  },
+  {
+   "direction": 0,
+   "name": "small-electric-pole",
+   "position": [
+    9.5,
+    -49.5
+   ]
+  }
+ ],
+ "tick": null
+}

@@ -1,0 +1,17 @@
+{"P": 3, "H": 15, "recipe": "gear", "note": "two 3x8 units mirrored about a shared output belt (composed by hand from the 3x8 unit)"}
+   ..o
+   >>>
+   444
+   ###
+   ###
+   ###
+   o44
+   >>>
+   o88
+   ###
+   ###
+   ###
+   888
+   >>>
+   ..o
+   lanes: (0, 3)MN: (0, 9)MN: (0, 1)BE:II (1, 1)BE:II (2, 1)BE:II (0, 7)BE:GG (1, 7)BE:GG (2, 7)BE:GG (0, 13)BE:II (1, 13)BE:II (2, 13)BE:II

@@ -1,0 +1,12 @@
+{
+  "name": "blind2-oil-pipe4",
+  "patches": {
+    "crude-oil": "crude-oil@(336,429)",
+    "iron-ore": "iron-ore@(277,234)",
+    "copper-ore": "copper-ore@(127,370)",
+    "coal": "coal@(232,170)"
+  },
+  "place_costs": {"pipe": 4.0},
+  "answered_by": {"who": "claude-blind2", "date": "2026-11-07", "given": "docs/experiments/10-blind2/q-site-blue.json (radius 500) + config/decisions/README.md"},
+  "rationale": "Same patches as blind2-oil (the oil cluster: all within the pipeline extent of crude-oil@(336,429), all covering planned_demand). pipe 4 > step 1: the README says a unit fed by both a pipe and a belt from far apart (plastic: gas + coal; sulfur: gas + water) then sits by its fluid producer, since a fluid segment stops at the pipeline extent and a belt never does."
+}

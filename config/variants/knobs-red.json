@@ -1,0 +1,137 @@
+{
+  "name": "knobs-red",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "automation-science-pack",
+    "target_rate": 1.0,
+    "backend": "cpsat",
+    "time_limit": 60
+  },
+  "variants": [
+    {
+      "name": "c0-free/compact",
+      "params": {},
+      "note": "无约束；默认目标：周期预设 compact，类型按 plans() 序（任务 A 的行为）"
+    },
+    {
+      "name": "c0-free/cheap",
+      "params": {
+        "preset": "cheap"
+      },
+      "note": "无约束；周期预设 cheap（成本先）"
+    },
+    {
+      "name": "c0-free/fewest",
+      "params": {
+        "type_rank": "fewest"
+      },
+      "note": "无约束；单元预设 fewest：每个类型都跑，按单元的机器数、面积…取最小"
+    },
+    {
+      "name": "c1-area/compact",
+      "params": {
+        "max_area": 300
+      },
+      "note": "面积预算 300：1:10 x1 的周期 30x14（palette 表 red-r1-compact）= 420 放不下，1:5 x2 的 2 x 140 = 280（9-portfolio）放得下：预算换了类型；默认目标：周期预设 compact，类型按 plans() 序（任务 A 的行为）"
+    },
+    {
+      "name": "c1-area/cheap",
+      "params": {
+        "max_area": 300,
+        "preset": "cheap"
+      },
+      "note": "面积预算 300：1:10 x1 的周期 30x14（palette 表 red-r1-compact）= 420 放不下，1:5 x2 的 2 x 140 = 280（9-portfolio）放得下：预算换了类型；周期预设 cheap（成本先）"
+    },
+    {
+      "name": "c1-area/fewest",
+      "params": {
+        "max_area": 300,
+        "type_rank": "fewest"
+      },
+      "note": "面积预算 300：1:10 x1 的周期 30x14（palette 表 red-r1-compact）= 420 放不下，1:5 x2 的 2 x 140 = 280（9-portfolio）放得下：预算换了类型；单元预设 fewest：每个类型都跑，按单元的机器数、面积…取最小"
+    },
+    {
+      "name": "c2-area+machines/compact",
+      "params": {
+        "max_area": 300,
+        "max_machines": 12
+      },
+      "note": "再加机器数上限 12：只剩 1:10 x1（11 台）与 1:5 x2（12 台）；默认目标：周期预设 compact，类型按 plans() 序（任务 A 的行为）"
+    },
+    {
+      "name": "c2-area+machines/cheap",
+      "params": {
+        "max_area": 300,
+        "max_machines": 12,
+        "preset": "cheap"
+      },
+      "note": "再加机器数上限 12：只剩 1:10 x1（11 台）与 1:5 x2（12 台）；周期预设 cheap（成本先）"
+    },
+    {
+      "name": "c2-area+machines/fewest",
+      "params": {
+        "max_area": 300,
+        "max_machines": 12,
+        "type_rank": "fewest"
+      },
+      "note": "再加机器数上限 12：只剩 1:10 x1（11 台）与 1:5 x2（12 台）；单元预设 fewest：每个类型都跑，按单元的机器数、面积…取最小"
+    },
+    {
+      "name": "c3-area+machines+allowed/compact",
+      "params": {
+        "max_area": 300,
+        "max_machines": 12,
+        "allowed_entities": [
+          "inserter",
+          "long-handed-inserter",
+          "fast-inserter",
+          "small-electric-pole",
+          "transport-belt",
+          "underground-belt"
+        ]
+      },
+      "note": "再加组件清单（早期）；默认目标：周期预设 compact，类型按 plans() 序（任务 A 的行为）"
+    },
+    {
+      "name": "c3-area+machines+allowed/cheap",
+      "params": {
+        "max_area": 300,
+        "max_machines": 12,
+        "allowed_entities": [
+          "inserter",
+          "long-handed-inserter",
+          "fast-inserter",
+          "small-electric-pole",
+          "transport-belt",
+          "underground-belt"
+        ],
+        "preset": "cheap"
+      },
+      "note": "再加组件清单（早期）；周期预设 cheap（成本先）"
+    },
+    {
+      "name": "c3-area+machines+allowed/fewest",
+      "params": {
+        "max_area": 300,
+        "max_machines": 12,
+        "allowed_entities": [
+          "inserter",
+          "long-handed-inserter",
+          "fast-inserter",
+          "small-electric-pole",
+          "transport-belt",
+          "underground-belt"
+        ],
+        "type_rank": "fewest"
+      },
+      "note": "再加组件清单（早期）；单元预设 fewest：每个类型都跑，按单元的机器数、面积…取最小"
+    }
+  ],
+  "rank": "fewest",
+  "library_rerank": true,
+  "asked_by": {
+    "who": "claude-fable (phase9/knobs)",
+    "date": "2026-11-05",
+    "question": "红瓶 1/s：约束逐步收紧 × 目标；面积预算把赢家从 1:10 x1 换到拆分类型时，各目标怎么反应"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "green-site",
+  "family": "site",
+  "base": {
+    "terrain": "config/terrain/ore-map-r300.json.gz",
+    "product": "logistic-science-pack",
+    "rate": 0.5,
+    "resources": ["iron-ore", "copper-ore"]
+  },
+  "grid": {
+    "decisions": [
+      {"name": "default", "value": null},
+      {"name": "haiku-green", "value": "config/decisions/haiku-green.json"}
+    ],
+    "chains": [
+      {"name": "pinned-4b", "value": {"logistic-science-pack": {"belt_inputs": ["electronic-circuit"], "extra_inserters": ["long-handed-inserter"], "max_lane_consumers": 6, "intermediates": "lane", "palette": "given"}}},
+      {"name": "pinned-4b-cheap", "value": {"logistic-science-pack": {"belt_inputs": ["electronic-circuit"], "extra_inserters": ["long-handed-inserter"], "max_lane_consumers": 6, "intermediates": "lane", "palette": "given", "preset": "cheap"}}}
+    ]
+  },
+  "rank": "compact",
+  "asked_by": {"who": "phase9/compare", "date": "2026-11-05", "question": "绿瓶站 0.5/s：默认答案与 haiku 的答案文件 × 阶段 4b 钉的绿瓶链参数按 compact 与 cheap 求解，四个站点并排比（离线规划路由；决赛实测用 --measure）。地形是 `fgen ask site --rate 0.5 --snapshot-out config/terrain/ore-map-r300.json.gz` 写的半径 300 快照"}
+}

@@ -1,0 +1,179 @@
+{
+  "name": "e2-green-0.5",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "logistic-science-pack",
+    "target_rate": 0.5,
+    "backend": "cpsat",
+    "time_limit": 60,
+    "type_rank": "fewest",
+    "belt_inputs": [
+      "electronic-circuit"
+    ],
+    "extra_inserters": [
+      "long-handed-inserter"
+    ]
+  },
+  "variants": [
+    {
+      "name": "haiku/k1-9m-reach",
+      "params": {
+        "period_types": [
+          "1:1:1:6 x1 lanes=inserter+transport-belt",
+          "1:1:1:6 x1 lanes=inserter+transport-belt+iron-gear-wheel"
+        ],
+        "levels": [
+          "reach"
+        ]
+      },
+      "note": "9 台、k=1，全部类型里机器最少（types[0]、types[1]，精确产率，同机器数，只差齿轮是否上道）。电路板已从外面上带，所以 9 台的单元只做 inserter / 传送带 / 齿轮 / 线缆的链。reach 未判定（reach: null），reach 级是判断，靠放开成员核对。（合表：同一成员集只跑一次，= sonnet/x1-9-reach）"
+    },
+    {
+      "name": "haiku/k2-12m-direct-reach",
+      "params": {
+        "period_types": [
+          "1:1:1:3 x2 direct"
+        ],
+        "levels": [
+          "reach"
+        ],
+        "type_rank": "plans"
+      },
+      "note": "12 台、k=2，直插（types[6]），精确产率里机器第二少；与 k1-9m 比，检验 k=1 的 9 台是否真的省面积（事实里无面积，由实测定）。"
+    },
+    {
+      "name": "haiku/k2-12m-lanes-reach",
+      "params": {
+        "period_types": [
+          "1:1:1:3 x2 lanes=inserter+transport-belt",
+          "1:1:1:3 x2 lanes=inserter+transport-belt+iron-gear-wheel"
+        ],
+        "levels": [
+          "reach"
+        ]
+      },
+      "note": "12 台、k=2，同比例的两种上道（types[7]、types[8]）；与直插成对，看上道在 k=2 下是否胜出。"
+    },
+    {
+      "name": "haiku/k3-15m-direct-reach",
+      "params": {
+        "period_types": [
+          "1:1:1:2 x3 direct"
+        ],
+        "levels": [
+          "reach"
+        ],
+        "type_rank": "plans"
+      },
+      "note": "15 台、k=3，直插（types[16]）；k=3 的直插代表，检验机器更多的拆分在面积上有无补偿。"
+    },
+    {
+      "name": "haiku/exact-8-no-underground",
+      "params": {
+        "period_types": [
+          "1:1:1:6 x1 lanes=inserter+transport-belt",
+          "1:1:1:6 x1 lanes=inserter+transport-belt+iron-gear-wheel",
+          "1:1:1:3 x2 direct",
+          "1:1:1:3 x2 lanes=inserter+transport-belt",
+          "1:1:1:3 x2 lanes=inserter+transport-belt+iron-gear-wheel",
+          "1:1:1:2 x3 direct",
+          "1:1:1:2 x3 lanes=inserter+transport-belt",
+          "1:1:1:2 x3 lanes=inserter+transport-belt+iron-gear-wheel"
+        ],
+        "levels": [
+          "reach",
+          "no-underground"
+        ]
+      },
+      "note": "精确产率的 ×1、×2、×3 共 8 型；排除 ×6 三型（24 台，为 9 台的 2.7 倍，k 为全表最大）。reach 与 no-underground 两级，按单元 fewest 比。"
+    },
+    {
+      "name": "haiku/k1-9m-full",
+      "params": {
+        "period_types": [
+          "1:1:1:6 x1 lanes=inserter+transport-belt"
+        ],
+        "levels": [
+          "full"
+        ],
+        "type_rank": "plans"
+      },
+      "note": "k1-9m-reach 的 types[0] 放在 full 级：检验 reach 窄调色板是否丢了 9 台的解（梯子另一端）。"
+    },
+    {
+      "name": "sonnet/x1-9-nounder",
+      "params": {
+        "period_types": [
+          "1:1:1:6 x1"
+        ],
+        "levels": [
+          "no-underground"
+        ]
+      },
+      "note": "同类型换宽一级，防 reach 无解（合表：同一成员集只跑一次，= opus/g2-6x1-nounder）"
+    },
+    {
+      "name": "sonnet/x2-12-reach",
+      "params": {
+        "period_types": [
+          "1:1:1:3 x2"
+        ],
+        "levels": [
+          "reach"
+        ]
+      },
+      "note": "拆成 2 个 6 台周期，共 12 台、over_target=0；周期比 9 台的小，对冲单周期求解难；直插 / 上道三种都开（合表：同一成员集只跑一次，= opus/g3-3x2-reach）"
+    },
+    {
+      "name": "sonnet/x2-12-nounder",
+      "params": {
+        "period_types": [
+          "1:1:1:3 x2"
+        ],
+        "levels": [
+          "no-underground"
+        ]
+      },
+      "note": "x2 换宽一级（合表：同一成员集只跑一次，= opus/g4-3x2-nounder）"
+    },
+    {
+      "name": "sonnet/x3-15-reach",
+      "params": {
+        "period_types": [
+          "1:1:1:2 x3"
+        ],
+        "levels": [
+          "reach"
+        ]
+      },
+      "note": "每周期 5 台、共 15 台、over_target=0 的更小拆分，保底；机器数比 x1 多 6 台（合表：同一成员集只跑一次，= opus/g5-2x3-reach）"
+    },
+    {
+      "name": "opus/g1-6x1-lanes2-reach",
+      "params": {
+        "members": [
+          "1:1:1:6 x1 lanes=inserter+transport-belt reach"
+        ]
+      },
+      "note": "机器最少且不超产（9 台，k=1，over 0）；只把爪与带上道（各占 0.067 道），齿轮走机器直插（富余 0.33），道最少；铁板占一道黄带 0.300、电路 0.067，reach 的黄带够；排除全部超产族（1:1:1:7/8 x1、1:1:2:9–12 x1、1:1:1:4/5 x2：10–16 台，富余 0.17–1.0）"
+    },
+    {
+      "name": "open-fewest",
+      "params": {},
+      "note": "放开对照：全类型、全级别，type_rank=fewest（合并 haiku/open-all-fewest、sonnet/open-all、opus/open-fewest）"
+    },
+    {
+      "name": "open-plans",
+      "params": {
+        "type_rank": "plans"
+      },
+      "note": "放开对照：全类型、全级别，默认 plans 序（opus/open-plans）"
+    }
+  ],
+  "rank": "fewest",
+  "asked_by": {
+    "who": "claude-fable (phase9/e2-heuristics), merging haiku / sonnet / opus",
+    "date": "2026-11-05",
+    "question": "绿瓶 0.5/s（电路板上带）：三个模型只凭事实文件写的限制成员，对放开对照的键、首解与错排除（plan-phase9 §10 E2）"
+  }
+}

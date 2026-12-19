@@ -1,0 +1,1 @@
+{"task": "docs/experiments/28-gear", "machine": "assembling-machine-1", "recipe": "iron-gear-wheel", "rate": 7.5, "auto": {"items": {"I": "iron-plate"}, "product": "G", "pure": true}}

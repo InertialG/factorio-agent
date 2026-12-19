@@ -1,0 +1,87 @@
+{
+  "name": "logistic-science-pack-1",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "logistic-science-pack",
+    "target_rate": 1.0,
+    "backend": "cpsat",
+    "time_limit": 60,
+    "belt_inputs": [
+      "electronic-circuit"
+    ],
+    "type_rank": "fewest"
+  },
+  "variants": [
+    {
+      "name": "x2-18-reach",
+      "params": {
+        "period_types": [
+          "1:1:1:6 x2"
+        ],
+        "levels": [
+          "reach"
+        ]
+      },
+      "note": "每周期 9 台（与 0.5/s 的 9 台单周期同规模）、共 18 台、over_target=0 的 2 拆分；齿轮直插或上道都开"
+    },
+    {
+      "name": "x2-18-nounder",
+      "params": {
+        "period_types": [
+          "1:1:1:6 x2"
+        ],
+        "levels": [
+          "no-underground"
+        ]
+      },
+      "note": "同类型换宽一级，防 reach 无解"
+    },
+    {
+      "name": "x3-21-reach",
+      "params": {
+        "period_types": [
+          "1:1:1:4 x3"
+        ],
+        "levels": [
+          "reach"
+        ]
+      },
+      "note": "每周期 7 台、共 21 台、over_target=0 的 3 拆分；周期更小，比 18 台多 3 台"
+    },
+    {
+      "name": "x4-24-reach",
+      "params": {
+        "period_types": [
+          "1:1:1:3 x4"
+        ],
+        "levels": [
+          "reach"
+        ]
+      },
+      "note": "每周期 6 台、共 24 台的 4 拆分；机器数最多的保底"
+    },
+    {
+      "name": "x1-16-reach",
+      "params": {
+        "period_types": [
+          "1:1:2:12 x1"
+        ],
+        "levels": [
+          "reach"
+        ]
+      },
+      "note": "单周期 16 台是机器数最少（over_target=0），但周期是 0.5/s 单周期（9 台）的近两倍：测'大周期是否仍能在 reach 出解'，预期慢"
+    },
+    {
+      "name": "open-all",
+      "params": {},
+      "note": "放开对照：全部类型、全部级别，type_rank=fewest"
+    }
+  ],
+  "rank": "fewest",
+  "asked_by": {
+    "who": "sonnet",
+    "date": "2026-11-05",
+    "question": "绿瓶 1/s（电路板上带）：整族排除 x1 之外 over_target>0 的类型与 x6/x12，只试 x2~x4 拆分加一个 16 台单周期，是否命中放开对照的键且更早出解。"
+  }
+}

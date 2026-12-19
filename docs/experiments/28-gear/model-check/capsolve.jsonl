@@ -1,0 +1,13 @@
+{"rate": 5.0, "cap": 0.866, "stack": "0IMI1", "width": 17, "status": "INFEASIBLE"}
+{"rate": 5.0, "cap": 0.866, "stack": "0IMI1", "width": 18, "status": "OPTIMAL"}
+{"rate": 7.5, "cap": 0.866, "stack": "0IMI1", "width": 26, "status": "INFEASIBLE"}
+{"rate": 7.5, "cap": 0.866, "stack": "0IMI1", "width": 27, "status": "OPTIMAL"}
+{"rate": 10.0, "cap": 0.866, "stack": "0IMI2IMI1", "width": 17, "status": "INFEASIBLE"}
+{"rate": 10.0, "cap": 0.866, "stack": "0IMI2IMI1", "width": 18, "status": "OPTIMAL"}
+{"rate": 12.0, "cap": 0.866, "stack": "0IMI2IMI1", "width": 20, "status": "INFEASIBLE"}
+{"rate": 12.0, "cap": 0.866, "stack": "0IMI2IMI1", "width": 21, "status": "OPTIMAL"}
+{"rate": 7.5, "cap": 0.938, "stack": "0IMI1", "width": 23, "status": "INFEASIBLE"}
+{"rate": 7.5, "cap": 0.938, "stack": "0IMI1", "width": 24, "status": "OPTIMAL"}
+{"rate": 15.0, "cap": 0.938, "stack": "0IMI2IMI1", "width": 23, "status": "INFEASIBLE"}
+{"rate": 15.0, "cap": 0.938, "stack": "0IMI2IMI1", "width": 24, "status": "OPTIMAL"}
+{"rate": 7.5, "cap": 0.9, "stack": "0IMI1", "width": 26, "status": "OPTIMAL"}

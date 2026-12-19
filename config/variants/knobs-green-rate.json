@@ -1,0 +1,86 @@
+{
+  "name": "knobs-green-rate",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "logistic-science-pack",
+    "target_rate": 0.5,
+    "backend": "cpsat",
+    "time_limit": 60,
+    "belt_inputs": [
+      "electronic-circuit"
+    ]
+  },
+  "variants": [
+    {
+      "name": "machines-12@0.25",
+      "params": {
+        "max_machines": 12,
+        "target_rate": 0.25
+      },
+      "note": "机器数上限 12 下的最大产率"
+    },
+    {
+      "name": "machines-12@0.5",
+      "params": {
+        "max_machines": 12,
+        "target_rate": 0.5
+      },
+      "note": "机器数上限 12 下的最大产率"
+    },
+    {
+      "name": "machines-12@0.75",
+      "params": {
+        "max_machines": 12,
+        "target_rate": 0.75
+      },
+      "note": "机器数上限 12 下的最大产率"
+    },
+    {
+      "name": "machines-12@1",
+      "params": {
+        "max_machines": 12,
+        "target_rate": 1.0
+      },
+      "note": "机器数上限 12 下的最大产率"
+    },
+    {
+      "name": "area-300@0.25",
+      "params": {
+        "max_area": 300,
+        "target_rate": 0.25
+      },
+      "note": "面积预算 300 下的最大产率"
+    },
+    {
+      "name": "area-300@0.5",
+      "params": {
+        "max_area": 300,
+        "target_rate": 0.5
+      },
+      "note": "面积预算 300 下的最大产率"
+    },
+    {
+      "name": "area-300@0.75",
+      "params": {
+        "max_area": 300,
+        "target_rate": 0.75
+      },
+      "note": "面积预算 300 下的最大产率"
+    },
+    {
+      "name": "area-300@1",
+      "params": {
+        "max_area": 300,
+        "target_rate": 1.0
+      },
+      "note": "面积预算 300 下的最大产率"
+    }
+  ],
+  "rank": "rate",
+  "library_rerank": true,
+  "asked_by": {
+    "who": "claude-fable (phase9/knobs)",
+    "date": "2026-11-05",
+    "question": "绿瓶：给定机器数或面积上限，最大可行产率"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "plastic-site",
+  "family": "site",
+  "base": {
+    "terrain": "config/terrain/ore-map-r600.json.gz",
+    "product": "plastic-bar",
+    "rate": 0.5,
+    "resources": ["crude-oil"]
+  },
+  "grid": {
+    "chains": [
+      {"name": "default", "value": {}},
+      {"name": "given-5a", "value": {"plastic-bar": {"extra_inserters": ["long-handed-inserter"], "palette": "given"}, "petroleum-gas": {"palette": "given"}}}
+    ]
+  },
+  "rank": "compact",
+  "asked_by": {"who": "claude-opus-5.5 (phase10/oil)", "date": "2026-11-05", "question": "塑料站 0.5/s（plan-phase10 10B）：最近的油田 -> 抽油机锚定单元 -> 炼油厂单元（基础炼油）-> 化工厂单元（塑料）-> 汇，煤与电是夹具（10C）；链参数取默认（全调色板）与 5a 的 given 调色板（快速 + 长臂爪）两种。地形是 `fgen ask site --product plastic-bar --rate 0.5 --resources crude-oil --radius 600 --snapshot-out config/terrain/ore-map-r600.json.gz` 写的半径 600 快照（油田在出生点 557 格外）"}
+}

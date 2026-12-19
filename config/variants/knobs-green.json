@@ -1,0 +1,140 @@
+{
+  "name": "knobs-green",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "logistic-science-pack",
+    "target_rate": 0.5,
+    "backend": "cpsat",
+    "time_limit": 60,
+    "belt_inputs": [
+      "electronic-circuit"
+    ]
+  },
+  "variants": [
+    {
+      "name": "c0-free/compact",
+      "params": {},
+      "note": "无约束（全调色板，组合驱动）；默认目标：周期预设 compact，类型按 plans() 序（任务 A 的行为）"
+    },
+    {
+      "name": "c0-free/cheap",
+      "params": {
+        "preset": "cheap"
+      },
+      "note": "无约束（全调色板，组合驱动）；周期预设 cheap（成本先）"
+    },
+    {
+      "name": "c0-free/fewest",
+      "params": {
+        "type_rank": "fewest"
+      },
+      "note": "无约束（全调色板，组合驱动）；单元预设 fewest：每个类型都跑，按单元的机器数、面积…取最小"
+    },
+    {
+      "name": "c1-area/compact",
+      "params": {
+        "max_area": 232
+      },
+      "note": "面积预算 232：= compare/green-chain 选中的 pinned-4b（7abbb7dd66f26e83）的 29x8；默认目标：周期预设 compact，类型按 plans() 序（任务 A 的行为）"
+    },
+    {
+      "name": "c1-area/cheap",
+      "params": {
+        "max_area": 232,
+        "preset": "cheap"
+      },
+      "note": "面积预算 232：= compare/green-chain 选中的 pinned-4b（7abbb7dd66f26e83）的 29x8；周期预设 cheap（成本先）"
+    },
+    {
+      "name": "c1-area/fewest",
+      "params": {
+        "max_area": 232,
+        "type_rank": "fewest"
+      },
+      "note": "面积预算 232：= compare/green-chain 选中的 pinned-4b（7abbb7dd66f26e83）的 29x8；单元预设 fewest：每个类型都跑，按单元的机器数、面积…取最小"
+    },
+    {
+      "name": "c2-area+machines/compact",
+      "params": {
+        "max_area": 232,
+        "max_machines": 9
+      },
+      "note": "再加机器数上限 9：只剩 1:1:1:6 x1 的两种上道型；默认目标：周期预设 compact，类型按 plans() 序（任务 A 的行为）"
+    },
+    {
+      "name": "c2-area+machines/cheap",
+      "params": {
+        "max_area": 232,
+        "max_machines": 9,
+        "preset": "cheap"
+      },
+      "note": "再加机器数上限 9：只剩 1:1:1:6 x1 的两种上道型；周期预设 cheap（成本先）"
+    },
+    {
+      "name": "c2-area+machines/fewest",
+      "params": {
+        "max_area": 232,
+        "max_machines": 9,
+        "type_rank": "fewest"
+      },
+      "note": "再加机器数上限 9：只剩 1:1:1:6 x1 的两种上道型；单元预设 fewest：每个类型都跑，按单元的机器数、面积…取最小"
+    },
+    {
+      "name": "c3-area+machines+allowed/compact",
+      "params": {
+        "max_area": 232,
+        "max_machines": 9,
+        "allowed_entities": [
+          "inserter",
+          "long-handed-inserter",
+          "fast-inserter",
+          "small-electric-pole",
+          "transport-belt",
+          "underground-belt"
+        ]
+      },
+      "note": "再加组件清单（早期，含长臂爪：GREEN_CHAIN 钉的那一种）；默认目标：周期预设 compact，类型按 plans() 序（任务 A 的行为）"
+    },
+    {
+      "name": "c3-area+machines+allowed/cheap",
+      "params": {
+        "max_area": 232,
+        "max_machines": 9,
+        "allowed_entities": [
+          "inserter",
+          "long-handed-inserter",
+          "fast-inserter",
+          "small-electric-pole",
+          "transport-belt",
+          "underground-belt"
+        ],
+        "preset": "cheap"
+      },
+      "note": "再加组件清单（早期，含长臂爪：GREEN_CHAIN 钉的那一种）；周期预设 cheap（成本先）"
+    },
+    {
+      "name": "c3-area+machines+allowed/fewest",
+      "params": {
+        "max_area": 232,
+        "max_machines": 9,
+        "allowed_entities": [
+          "inserter",
+          "long-handed-inserter",
+          "fast-inserter",
+          "small-electric-pole",
+          "transport-belt",
+          "underground-belt"
+        ],
+        "type_rank": "fewest"
+      },
+      "note": "再加组件清单（早期，含长臂爪：GREEN_CHAIN 钉的那一种）；单元预设 fewest：每个类型都跑，按单元的机器数、面积…取最小"
+    }
+  ],
+  "rank": "fewest",
+  "library_rerank": true,
+  "asked_by": {
+    "who": "claude-fable (phase9/knobs)",
+    "date": "2026-11-05",
+    "question": "绿瓶 0.5/s：约束逐步收紧 × 目标；最难的一个配方上约束是帮了求解（范围小）还是害了（可行域小）"
+  }
+}

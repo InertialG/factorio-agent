@@ -1,0 +1,7 @@
+{"stacks": 74, "no_width": 71, "bound_seconds": 0.1, "solves": 6, "unknown": 0, "seconds": 6.0, "best_area": 273, "best": "0IMI2IMI1 @ 21"}
+{"stack": "0IMI2IMI1", "width": 24, "height": 13, "bound": 18, "status": "OPTIMAL", "seconds": 0.62}
+{"stack": "0IMI2IMI1", "width": 23, "height": 13, "bound": 18, "status": "OPTIMAL", "seconds": 0.39}
+{"stack": "0IMI2IMI1", "width": 22, "height": 13, "bound": 18, "status": "OPTIMAL", "seconds": 0.47}
+{"stack": "0IMI2IMI1", "width": 21, "height": 13, "bound": 18, "status": "OPTIMAL", "seconds": 0.98}
+{"stack": "0IMI2IMI1M", "width": 20, "height": 16, "bound": 18, "status": "INFEASIBLE", "seconds": 4.41}
+{"stack": "0IMI2IMI1", "width": 20, "height": 13, "bound": 18, "status": "INFEASIBLE", "seconds": 3.44}

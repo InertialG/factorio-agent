@@ -1,0 +1,18 @@
+{
+  "name": "knobs-smoke",
+  "family": "direct-chain",
+  "base": {"recipe": "electronic-circuit", "target_rate": 2.0, "backend": "exhaustive", "palette": "given", "prove": true},
+  "variants": [
+    {"name": "unconstrained", "params": {}, "note": "不加约束：穷尽搜索的证明最小 19x7 = 133 格（circuit-smoke 的 solver 行）"},
+    {"name": "area-133", "params": {"max_area": 133}, "note": "面积预算恰好等于证明最小：不起作用，与 unconstrained 同一个蓝图"},
+    {"name": "area-120", "params": {"max_area": 120}, "note": "预算低于证明最小：constraint（已证明），不默默放宽"},
+    {"name": "area-40", "params": {"max_area": 40}, "note": "预算低于机器占地（5 台 x 9 格）：求解前就是 constraint，不开搜索"},
+    {"name": "machines-4", "params": {"max_machines": 4}, "note": "每个类型至少 5 台：全部类型被机器数上限排除"},
+    {"name": "allowed-no-fast", "params": {"allowed_entities": ["inserter", "small-electric-pole", "transport-belt"]}, "note": "给定调色板的爪是 fast-inserter，清单里没有：constraint"},
+    {"name": "allowed-typo", "params": {"allowed_entities": ["fast-inserterr"]}, "note": "清单里写错名字：rejected（列出可选名），不是 constraint"}
+  ],
+  "grid": {"target_rate": [1.0, 2.0, 3.0], "max_machines": [6]},
+  "rank": "rate",
+  "library_rerank": true,
+  "asked_by": {"who": "claude-fable (phase9/knobs)", "date": "2026-11-05", "question": "两个旋钮的冒烟：每个约束的过滤与诚实失败（constraint / rejected），机器数上限下的产率扫与可行最大产率；穷尽后端，秒级，不需要 OR-Tools"}
+}

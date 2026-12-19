@@ -1,0 +1,18 @@
+{
+  "name": "haiku-advanced-circuit-0.5",
+  "family": "direct-chain",
+  "base": {"recipe": "advanced-circuit", "target_rate": 0.5, "backend": "cpsat", "time_limit": 60, "belt_inputs": []},
+  "variants": [
+    {"name": "k1-10m-reach", "params": {"period_types": ["1:3:6 x1 lanes=electronic-circuit+copper-cable"], "levels": ["reach"]},
+     "note": "10 台、k=1，全部类型里机器最少（types[0]），精确产率；电路与线缆同上道，线缆是最大的中间流（需求 5.0/s）。reach 未判定（reach: null），reach 级是判断。"},
+    {"name": "k2k3-12m-reach", "params": {"period_types": ["1:2:3 x2 direct", "1:2:3 x2 lanes=electronic-circuit+copper-cable", "1:1:2 x3 direct", "1:1:2 x3 lanes=electronic-circuit+copper-cable"], "levels": ["reach"], "type_rank": "fewest"},
+     "note": "12 台、k=2 或 3，精确产率（types[1]、types[4]、types[2]、types[5]）：四型都是 12 台，看拆分与上道在 0.5/s 下哪个面积更小；fewest 比单元，平手按 plans() 序。"},
+    {"name": "k1-10m-no-underground", "params": {"period_types": ["1:3:6 x1 lanes=electronic-circuit+copper-cable"], "levels": ["no-underground"]},
+     "note": "k1-10m-reach 的同一类型放在 no-underground 级：梯子中间一级，看 reach 与 no-underground 之间的差。"},
+    {"name": "k1-10m-full", "params": {"period_types": ["1:3:6 x1 lanes=electronic-circuit+copper-cable"], "levels": ["full"]},
+     "note": "k1-10m-reach 的同一类型放在 full 级：梯子另一端，检验窄调色板是否丢了解。"},
+    {"name": "open-all-fewest", "params": {"type_rank": "fewest"}, "note": "放开对照：全部 16 型、全级别，按单元 fewest 比。检验排除的 ×6 两型（18 台，为 10 台的 1.8 倍）与超产类型（rate > 0.5）是否被证明更好。"}
+  ],
+  "rank": "fewest",
+  "asked_by": {"who": "haiku", "date": "2026-11-05", "question": "高级电路 0.5/s（从未特征化）：在精确产率、机器最少的单元里，按 fewest 比哪一型最好，线缆上道与否、reach 级是否够用？"}
+}

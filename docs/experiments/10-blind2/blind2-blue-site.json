@@ -1,0 +1,69 @@
+{
+  "name": "blind2-blue-site",
+  "family": "site",
+  "base": {
+    "product": "chemical-science-pack",
+    "rate": 0.5,
+    "headroom": 0.1,
+    "resources": [
+      "coal",
+      "copper-ore",
+      "crude-oil",
+      "iron-ore"
+    ],
+    "power": "steam",
+    "water": "pump",
+    "chains": {
+      "chemical-science-pack": {
+        "belt_inputs": [
+          "engine-unit",
+          "advanced-circuit"
+        ],
+        "machine": "assembling-machine-3"
+      },
+      "engine-unit": {
+        "machine": "assembling-machine-3"
+      },
+      "advanced-circuit": {
+        "machine": "assembling-machine-2"
+      }
+    },
+    "terrain": "docs/experiments/10-blind2/terrain-blue.json.gz"
+  },
+  "variants": [],
+  "grid": {
+    "decisions": [
+      {
+        "name": "blind2-oil",
+        "value": "docs/experiments/10-blind2/blind2-oil.json"
+      },
+      {
+        "name": "blind2-oil-pipe4",
+        "value": "docs/experiments/10-blind2/blind2-oil-pipe4.json"
+      }
+    ]
+  },
+  "rank": "fewest",
+  "asked_by": {
+    "who": "claude-blind2",
+    "date": "2026-11-07",
+    "question": "化学包 0.5/s 整站（余量 10%：顶层 0.55/s）在真实地图油田旁那组矿上（q-site-blue.json 的 default_check 判掉了出生点那组），默认放置权重与管道权重 4 哪个放得通、路由更短；链机器取 blind2-blue-chain / blind2-engine-chain / blind2-advanced-circuit-chain 的 chosen 行（AM3 / AM3 / AM2）"
+  },
+  "chosen": {
+    "variant": "decisions=blind2-oil-pipe4",
+    "blueprint_sha": "83af7390feb2063b",
+    "table": "compare/blind2-blue-site.jsonl",
+    "question": "化学包 0.5/s 整站（余量 10%：顶层 0.55/s）在真实地图油田旁那组矿上（q-site-blue.json 的 default_check 判掉了出生点那组），默认放置权重与管道权重 4 哪个放得通、路由更短；链机器取 blind2-blue-chain / blind2-engine-chain / blind2-advanced-circuit-chain 的 chosen 行（AM3 / AM3 / AM2）",
+    "rank": 1,
+    "key": [
+      77,
+      118560,
+      233,
+      194
+    ],
+    "measured_rate": 0.5888888888888889,
+    "by": "claude-blind2",
+    "date": "2026-11-07",
+    "why": "唯一放通的一行（默认权重那行硫的气管 343 > 320 格）；实测 0.5889/s，掉电采样 0，只有成品汇一个夹具"
+  }
+}

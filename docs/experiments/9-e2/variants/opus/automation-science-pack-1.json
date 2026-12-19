@@ -1,0 +1,23 @@
+{
+  "name": "e2-opus-red-1",
+  "family": "direct-chain",
+  "base": {"recipe": "automation-science-pack", "target_rate": 1.0, "backend": "cpsat", "time_limit": 60, "belt_inputs": [], "type_rank": "fewest"},
+  "variants": [
+    {"name": "r1-10x1-reach", "params": {"members": ["1:10 x1 reach"]},
+     "note": "机器最少（11 台，k=1）；齿轮供需 1.0/1.0、齿轮占一道黄带 0.133、铁板 0.267，黄带够用，先开最窄的 reach 级；排除了全部超产族（1:6/1:7/1:8/1:9 x2、1:4 x3、1:3 x4，富余 0.2–0.8、14–20 台）"},
+    {"name": "r2-10x1-nounder", "params": {"members": ["1:10 x1 no-underground"]},
+     "note": "同一类型放宽到 no-underground：每周期 11 台、齿轮富余 0（surplus 0.0）、10 个消费者挤在一条齿轮道上（上限 max_lane_consumers=12），reach 只有黄带与快爪 / 长臂，怕 reach 级无解时留一级"},
+    {"name": "r3-5x2-reach", "params": {"members": ["1:5 x2 reach"]},
+     "note": "12 台只比 1:10 x1 多 1 台，但每周期只有 6 台、齿轮富余 1.0、每周期齿轮只占 0.067 道，模型小得多，预计首解最快；fewest 下若 1:10 x1 有解则输 1 台机器"},
+    {"name": "r4-5x2-nounder", "params": {"members": ["1:5 x2 no-underground"]},
+     "note": "1:5 x2 放宽一级，看更全的爪 / 带能不能换来更小面积（同一类型内按 fewest 的面积项比）"},
+    {"name": "r5-2x5-reach", "params": {"period_types": ["1:2 x5"], "levels": ["reach"]},
+     "note": "保底：每周期 3 台（15 台、富余 0），direct 与 lanes 两种都开；比 12 台多 3 台，只在前两族都无解时有用；排除 1:1 x10（20 台，每台齿轮机供 10.0 需 1.0，浪费 9 倍）"},
+    {"name": "open-fewest", "params": {},
+     "note": "放开对照：全部 14 个类型、全部级别，type_rank=fewest"},
+    {"name": "open-plans", "params": {"type_rank": "plans"},
+     "note": "放开对照：全部类型、全部级别，默认 plans 序（plans() 里最早有解的类型）"}
+  ],
+  "rank": "fewest",
+  "asked_by": {"who": "opus", "date": "2026-11-05", "question": "红瓶 1/s：只凭事实把候选收窄到 1:10 x1 与 1:5 x2（加 1:2 x5 保底），能否以更快的首解命中放开对照按 fewest 选出的单元？"}
+}

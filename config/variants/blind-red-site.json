@@ -1,0 +1,56 @@
+{
+  "name": "blind-red-site",
+  "family": "site",
+  "base": {
+    "terrain": "config/terrain/ore-map-r300.json.gz",
+    "product": "automation-science-pack",
+    "rate": 1.0,
+    "resources": [
+      "iron-ore",
+      "copper-ore",
+      "coal"
+    ],
+    "power": "steam",
+    "chains": {
+      "automation-science-pack": {
+        "machine": "assembling-machine-2"
+      }
+    }
+  },
+  "variants": [],
+  "grid": {
+    "decisions": [
+      {
+        "name": "default",
+        "value": null
+      },
+      {
+        "name": "blind-red",
+        "value": "config/decisions/blind-red.json"
+      }
+    ]
+  },
+  "rank": "compact",
+  "asked_by": {
+    "who": "Fable 5.1 (phase10/blind 10F)",
+    "date": "2026-11-06",
+    "question": "红瓶 1/s 整站（10F 第一轮）：电从蒸汽电厂单元来、煤从煤矿上带，只剩成品汇一个夹具；链参数指向 blind-red-chain am2-plans 44e45af2285f4caf（AM2 1:7 x1，预测 1.05/s）；答案：默认 vs blind-red（同一组最近矿区，resource 4）。决赛 --measure 1"
+  },
+  "chosen": {
+    "variant": "decisions=default",
+    "blueprint_sha": "3233ded5030bd760",
+    "table": "compare/blind-red-site.jsonl",
+    "question": "红瓶 1/s 整站（10F 第一轮）：电从蒸汽电厂单元来、煤从煤矿上带，只剩成品汇一个夹具；链参数指向 blind-red-chain am2-plans 44e45af2285f4caf（AM2 1:7 x1，预测 1.05/s）；答案：默认 vs blind-red（同一组最近矿区，resource 4）。决赛 --measure 1",
+    "rank": 1,
+    "key": [
+      8284,
+      52,
+      49,
+      null
+    ],
+    "measured_rate": 1.05,
+    "by": "Fable 5.1 (phase10/blind 10F)",
+    "date": "2026-11-06",
+    "why": "measured 1.05/s (= prediction, >= 1/s target), sink the only fixture (1 container + 1 loader; 3 boilers / 6 steam engines, coal mined), low_power samples all 0; blind-red planned the identical blueprint 3233ded5030bd760"
+  }
+}

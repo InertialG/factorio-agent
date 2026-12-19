@@ -1,0 +1,33 @@
+{
+  "name": "max-rate-circuit",
+  "family": "direct-chain",
+  "base": {
+    "recipe": "electronic-circuit",
+    "target_rate": 1.0,
+    "backend": "cpsat",
+    "time_limit": 60,
+    "maximize_rate": true
+  },
+  "variants": [
+    {
+      "name": "machines-10",
+      "params": {
+        "max_machines": 10
+      },
+      "note": "机器数上限 10 下的最大产率（最大产率模式：候选从数据算出，自上而下生成）；对照 knobs-circuit-rate 的 machines-10@1..6 扫产率（exact 4/s，3:2 x2 = 10 台）"
+    },
+    {
+      "name": "area-280",
+      "params": {
+        "max_area": 280
+      },
+      "note": "面积预算 280 下的最大产率；对照 knobs-circuit-rate 的 area-280@1..6（4/s 可行，5、6/s time-box：lower bound）"
+    }
+  ],
+  "rank": "rate",
+  "asked_by": {
+    "who": "claude-fable (phase10/constraints)",
+    "date": "2026-11-05",
+    "question": "电路：给定机器数或面积上限，最大产率模式（产率作目标项，plan-phase10 10A）给的最大产率、是否精确、墙钟与扫产率比"
+  }
+}
